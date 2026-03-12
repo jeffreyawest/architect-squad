@@ -1,0 +1,76 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://architecture-squad/schemas/decision-log",
+  "title": "Decision Log",
+  "description": "Scribe's maintained artifact. An append-only log of every decision, concept change, and challenge resolution across all sessions. This is the institutional memory of the squad.",
+
+  "type": "object",
+  "properties": {
+
+    "log_version": {
+      "type": "string",
+      "pattern": "^\\d+\\.\\d+\\.\\d+$"
+    },
+
+    "last_updated": {
+      "type": "string",
+      "format": "date-time"
+    },
+
+    "entries": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "entry_id": {
+            "type": "string",
+            "pattern": "^LOG-\\d{6}$",
+            "description": "Monotonically increasing entry ID."
+          },
+          "timestamp": { "type": "string", "format": "date-time" },
+          "session_id": { "type": "string", "format": "uuid" },
+          "produced_by": { "$ref": "common.schema.json#/$defs/memberId" },
+          "entry_type": {
+            "type": "string",
+            "enum": [
+              "concept_added",
+              "concept_modified",
+              "concept_removed",
+              "concept_merged",
+              "decision_made",
+              "decision_reversed",
+              "conflict_resolved",
+              "challenge_raised",
+              "challenge_resolved",
+              "risk_identified",
+              "risk_mitigated",
+              "external_input",
+              "session_started",
+              "session_completed"
+            ]
+          },
+          "summary": {
+            "type": "string",
+            "maxLength": 500,
+            "description": "Human-readable summary of what happened."
+          },
+          "details": {
+            "type": "object",
+            "description": "Entry-type-specific details.",
+            "additionalProperties": true
+          },
+          "related_artifact_ids": {
+            "type": "array",
+            "items": { "type": "string", "format": "uuid" }
+          },
+          "related_concept_ids": {
+            "type": "array",
+            "items": { "$ref": "common.schema.json#/$defs/conceptId" }
+          }
+        },
+        "required": ["entry_id", "timestamp", "session_id", "produced_by", "entry_type", "summary"]
+      }
+    }
+  },
+  "required": ["log_version", "last_updated", "entries"]
+}

@@ -1,0 +1,118 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://architecture-squad/schemas/challenge-report",
+  "title": "Challenge Report",
+  "description": "Feynman's output. An adversarial review of Oppenheimer's rationalized architecture. Stress-tests assumptions, identifies contradictions with prior decisions, and surfaces risks. Oppenheimer must resolve all critical/high challenges before the architecture is considered stable.",
+
+  "type": "object",
+  "allOf": [{ "$ref": "common.schema.json#/$defs/artifactEnvelope" }],
+  "properties": {
+
+    "review_metadata": {
+      "type": "object",
+      "properties": {
+        "reviewed_artifact_id": {
+          "type": "string",
+          "format": "uuid",
+          "description": "Artifact ID of the rationalized architecture under review."
+        },
+        "iteration": {
+          "type": "integer",
+          "minimum": 1,
+          "description": "Which pass of the Oppenheimer ↔ Feynman loop this is."
+        },
+        "verdict": {
+          "type": "string",
+          "enum": ["approved", "revise", "blocked"],
+          "description": "approved = proceed to Turing. revise = return to Oppenheimer. blocked = fundamental issue requiring external input."
+        },
+        "verdict_rationale": { "type": "string" },
+        "challenges_total": { "type": "integer" },
+        "challenges_critical": { "type": "integer" },
+        "challenges_resolved_from_prior": {
+          "type": "integer",
+          "description": "How many challenges from the previous iteration Oppenheimer successfully resolved."
+        }
+      },
+      "required": ["reviewed_artifact_id", "iteration", "verdict", "challenges_total"]
+    },
+
+    "challenges": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "challenge_id": { "type": "string" },
+          "type": {
+            "type": "string",
+            "enum": [
+              "unexamined_assumption",
+              "internal_contradiction",
+              "prior_decision_conflict",
+              "missing_concept",
+              "over_specification",
+              "under_specification",
+              "scalability_concern",
+              "security_concern",
+              "feasibility_doubt",
+              "single_point_of_failure",
+              "circular_dependency",
+              "terminology_inconsistency"
+            ]
+          },
+          "severity": { "$ref": "common.schema.json#/$defs/severity" },
+          "target_concepts": {
+            "type": "array",
+            "items": { "$ref": "common.schema.json#/$defs/conceptId" },
+            "description": "Which concepts this challenge applies to."
+          },
+          "description": {
+            "type": "string",
+            "description": "What the problem is."
+          },
+          "question": {
+            "type": "string",
+            "description": "The specific question Oppenheimer must answer to resolve this."
+          },
+          "evidence_for": {
+            "type": "string",
+            "description": "What supports the current approach."
+          },
+          "evidence_against": {
+            "type": "string",
+            "description": "What undermines the current approach."
+          },
+          "prior_decision_ref": {
+            "type": ["string", "null"],
+            "description": "If type = prior_decision_conflict, reference to the decision ID in the decision log."
+          },
+          "suggested_resolution": {
+            "type": ["string", "null"],
+            "description": "Feynman's recommendation, if he has one. Optional — his job is to question, not solve."
+          },
+          "status": {
+            "type": "string",
+            "enum": ["open", "resolved", "accepted_risk", "deferred"],
+            "description": "Tracks resolution across loop iterations."
+          }
+        },
+        "required": ["challenge_id", "type", "severity", "target_concepts", "description", "question", "status"]
+      }
+    },
+
+    "consistency_checks": {
+      "type": "array",
+      "description": "Automated-style checks Feynman runs against the decision log and prior artifacts.",
+      "items": {
+        "type": "object",
+        "properties": {
+          "check_name": { "type": "string" },
+          "passed": { "type": "boolean" },
+          "details": { "type": "string" }
+        },
+        "required": ["check_name", "passed"]
+      }
+    }
+  },
+  "required": ["review_metadata", "challenges"]
+}

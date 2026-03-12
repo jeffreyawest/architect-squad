@@ -1,0 +1,124 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://architecture-squad/schemas/pipeline-manifest",
+  "title": "Architecture Squad Pipeline Manifest",
+  "description": "Defines the squad composition, pipeline stages, routing rules, and convergence conditions. This is the configuration artifact that makes the squad portable across contexts.",
+
+  "type": "object",
+  "properties": {
+
+    "squad": {
+      "type": "object",
+      "properties": {
+        "name": { "type": "string" },
+        "version": { "type": "string" },
+        "description": { "type": "string" }
+      },
+      "required": ["name", "version"]
+    },
+
+    "members": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": { "$ref": "common.schema.json#/$defs/memberId" },
+          "name": {
+            "type": "string",
+            "description": "Display name (e.g. 'Hawking')."
+          },
+          "role": {
+            "type": "string",
+            "description": "Short role label (e.g. 'Concept Cartographer')."
+          },
+          "purpose": {
+            "type": "string",
+            "description": "One-paragraph purpose statement. This goes into the member's system prompt."
+          },
+          "consumes": {
+            "type": "array",
+            "items": { "type": "string" },
+            "description": "Schema $id values this member reads as input."
+          },
+          "produces": {
+            "type": "string",
+            "description": "Schema $id of the artifact this member outputs."
+          },
+          "reads_shared": {
+            "type": "array",
+            "items": { "type": "string" },
+            "description": "Shared artifacts this member has read access to (e.g. decision-log)."
+          },
+          "writes_shared": {
+            "type": "array",
+            "items": { "type": "string" },
+            "description": "Shared artifacts this member can append to."
+          }
+        },
+        "required": ["id", "name", "role", "purpose", "consumes", "produces"]
+      }
+    },
+
+    "pipeline": {
+      "type": "object",
+      "properties": {
+        "stages": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "stage_id": { "type": "string" },
+              "name": { "type": "string" },
+              "member_id": { "$ref": "common.schema.json#/$defs/memberId" },
+              "input_from": {
+                "type": "array",
+                "items": { "type": "string" },
+                "description": "stage_ids that feed into this stage."
+              },
+              "output_to": {
+                "type": "array",
+                "items": { "type": "string" },
+                "description": "stage_ids that receive this stage's output."
+              }
+            },
+            "required": ["stage_id", "name", "member_id"]
+          }
+        },
+
+        "loops": {
+          "type": "array",
+          "description": "Iterative loops in the pipeline (e.g. Oppenheimer ↔ Feynman).",
+          "items": {
+            "type": "object",
+            "properties": {
+              "loop_id": { "type": "string" },
+              "stages": {
+                "type": "array",
+                "items": { "type": "string" },
+                "description": "stage_ids that participate in this loop."
+              },
+              "max_iterations": {
+                "type": "integer",
+                "minimum": 1,
+                "description": "Safety valve. Pipeline proceeds after this many iterations regardless."
+              },
+              "convergence_condition": {
+                "type": "string",
+                "description": "Expression or rule that determines when the loop exits. e.g. 'feynman.verdict == approved'"
+              }
+            },
+            "required": ["loop_id", "stages", "max_iterations", "convergence_condition"]
+          }
+        },
+
+        "always_on": {
+          "type": "array",
+          "items": { "$ref": "common.schema.json#/$defs/memberId" },
+          "description": "Members that run alongside every stage (e.g. scribe)."
+        }
+      },
+      "required": ["stages"]
+    }
+  },
+  "required": ["squad", "members", "pipeline"]
+}

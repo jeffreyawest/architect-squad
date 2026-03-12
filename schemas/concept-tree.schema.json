@@ -1,0 +1,169 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://architecture-squad/schemas/concept-tree",
+  "title": "Concept Tree",
+  "description": "Hawking's output. A structured tree of concepts extracted from normalized input, maintaining intellectual coherence. Concepts may be added, refined, or marked obsolete as the input is processed.",
+
+  "type": "object",
+  "allOf": [{ "$ref": "common.schema.json#/$defs/artifactEnvelope" }],
+  "properties": {
+
+    "tree_metadata": {
+      "type": "object",
+      "properties": {
+        "root_concept_id": {
+          "$ref": "common.schema.json#/$defs/conceptId",
+          "description": "The top-level concept that anchors the entire tree."
+        },
+        "total_concepts": { "type": "integer", "minimum": 1 },
+        "max_depth": { "type": "integer", "minimum": 1 },
+        "coherence_score": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1,
+          "description": "Hawking's self-assessed coherence of the tree. Below 0.6 signals unresolved contradictions."
+        },
+        "processing_notes": {
+          "type": "string",
+          "description": "Hawking's narrative about the extraction process — ambiguities encountered, judgment calls made."
+        }
+      },
+      "required": ["root_concept_id", "total_concepts", "coherence_score"]
+    },
+
+    "concepts": {
+      "type": "array",
+      "description": "All concepts in the tree. Order is depth-first from root.",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": { "$ref": "common.schema.json#/$defs/conceptId" },
+          "label": {
+            "type": "string",
+            "maxLength": 120,
+            "description": "Human-readable name. Should be noun-phrase form."
+          },
+          "description": {
+            "type": "string",
+            "maxLength": 1000,
+            "description": "What this concept means in the context of this input."
+          },
+          "parent_id": {
+            "oneOf": [
+              { "$ref": "common.schema.json#/$defs/conceptId" },
+              { "type": "null" }
+            ],
+            "description": "Parent in the tree hierarchy. Null only for root."
+          },
+          "depth": {
+            "type": "integer",
+            "minimum": 0,
+            "description": "Distance from root. Root = 0."
+          },
+          "concept_type": {
+            "type": "string",
+            "enum": [
+              "domain",
+              "component",
+              "capability",
+              "constraint",
+              "quality_attribute",
+              "decision",
+              "assumption",
+              "risk",
+              "interface",
+              "data_entity",
+              "pattern",
+              "requirement"
+            ],
+            "description": "Classification of what kind of architectural concept this represents."
+          },
+          "lifecycle": {
+            "type": "string",
+            "enum": ["introduced", "refined", "stable", "questioned", "obsolete"],
+            "description": "How this concept evolved during processing of the input. 'introduced' = first appearance. 'refined' = modified after initial extraction. 'questioned' = contradicted or uncertain. 'obsolete' = superseded by another concept."
+          },
+          "evidence": {
+            "type": "array",
+            "items": { "$ref": "common.schema.json#/$defs/evidenceRef" },
+            "description": "Source chunks that support this concept."
+          },
+          "attributes": {
+            "type": "object",
+            "description": "Concept-type-specific attributes. Flexible key-value pairs.",
+            "additionalProperties": {
+              "oneOf": [
+                { "type": "string" },
+                { "type": "number" },
+                { "type": "boolean" },
+                { "type": "array", "items": { "type": "string" } }
+              ]
+            }
+          }
+        },
+        "required": ["id", "label", "description", "concept_type", "lifecycle", "evidence"]
+      }
+    },
+
+    "relationships": {
+      "type": "array",
+      "description": "Typed edges between concepts beyond the parent-child tree hierarchy.",
+      "items": {
+        "type": "object",
+        "properties": {
+          "source_id": { "$ref": "common.schema.json#/$defs/conceptId" },
+          "target_id": { "$ref": "common.schema.json#/$defs/conceptId" },
+          "type": {
+            "type": "string",
+            "enum": [
+              "depends_on",
+              "enables",
+              "constrains",
+              "contradicts",
+              "extends",
+              "implements",
+              "alternative_to",
+              "precedes",
+              "requires",
+              "mitigates"
+            ]
+          },
+          "description": {
+            "type": "string",
+            "maxLength": 500,
+            "description": "Why this relationship exists."
+          },
+          "strength": {
+            "type": "string",
+            "enum": ["strong", "moderate", "weak", "speculative"],
+            "description": "How well-supported this relationship is by evidence."
+          }
+        },
+        "required": ["source_id", "target_id", "type"]
+      }
+    },
+
+    "coherence_issues": {
+      "type": "array",
+      "description": "Unresolved tensions Hawking identified but could not reconcile from the input alone.",
+      "items": {
+        "type": "object",
+        "properties": {
+          "issue_id": { "type": "string" },
+          "type": {
+            "type": "string",
+            "enum": ["contradiction", "ambiguity", "gap", "circular_dependency", "scope_creep"]
+          },
+          "involved_concepts": {
+            "type": "array",
+            "items": { "$ref": "common.schema.json#/$defs/conceptId" }
+          },
+          "description": { "type": "string" },
+          "severity": { "$ref": "common.schema.json#/$defs/severity" }
+        },
+        "required": ["issue_id", "type", "involved_concepts", "description", "severity"]
+      }
+    }
+  },
+  "required": ["tree_metadata", "concepts"]
+}

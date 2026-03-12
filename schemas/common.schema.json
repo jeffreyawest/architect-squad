@@ -1,0 +1,99 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://architecture-squad/schemas/common",
+  "title": "Common Types",
+  "description": "Shared type definitions used across all Architecture Squad member schemas.",
+
+  "$defs": {
+
+    "memberId": {
+      "type": "string",
+      "enum": ["rosalind", "hawking", "oppenheimer", "feynman", "turing", "von-braun", "scribe"],
+      "description": "Identifier for the squad member that produced or is referenced by this artifact."
+    },
+
+    "artifactEnvelope": {
+      "type": "object",
+      "description": "Standard wrapper for every artifact produced by any squad member.",
+      "properties": {
+        "schema_version": {
+          "type": "string",
+          "pattern": "^\\d+\\.\\d+\\.\\d+$",
+          "description": "Semver of the schema this artifact conforms to."
+        },
+        "artifact_id": {
+          "type": "string",
+          "format": "uuid",
+          "description": "Unique ID for this artifact instance."
+        },
+        "produced_by": { "$ref": "#/$defs/memberId" },
+        "produced_at": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "input_artifact_ids": {
+          "type": "array",
+          "items": { "type": "string", "format": "uuid" },
+          "description": "IDs of upstream artifacts this was derived from. Establishes provenance chain."
+        },
+        "session_id": {
+          "type": "string",
+          "format": "uuid",
+          "description": "Groups artifacts produced within a single processing run."
+        },
+        "tags": {
+          "type": "array",
+          "items": { "type": "string" },
+          "description": "Freeform tags for filtering and retrieval."
+        }
+      },
+      "required": ["schema_version", "artifact_id", "produced_by", "produced_at", "session_id"]
+    },
+
+    "evidenceRef": {
+      "type": "object",
+      "description": "A pointer back to the source material that supports a claim or concept.",
+      "properties": {
+        "source_artifact_id": {
+          "type": "string",
+          "format": "uuid",
+          "description": "The Rosalind normalized-input artifact this references."
+        },
+        "chunk_id": {
+          "type": "string",
+          "description": "ID of the specific chunk within the normalized input."
+        },
+        "excerpt": {
+          "type": "string",
+          "maxLength": 500,
+          "description": "Short verbatim or paraphrased excerpt for quick reference."
+        },
+        "confidence": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1,
+          "description": "How strongly the evidence supports the linked concept."
+        }
+      },
+      "required": ["source_artifact_id", "chunk_id"]
+    },
+
+    "conceptId": {
+      "type": "string",
+      "pattern": "^C-[a-z0-9-]+$",
+      "description": "Stable identifier for a concept. Format: C-{kebab-case-label}. Must be unique within a concept tree."
+    },
+
+    "severity": {
+      "type": "string",
+      "enum": ["critical", "high", "medium", "low", "info"],
+      "description": "Impact severity classification."
+    },
+
+    "status": {
+      "type": "string",
+      "enum": ["draft", "proposed", "accepted", "superseded", "rejected"],
+      "description": "Lifecycle status of an artifact or decision."
+    }
+  }
+}

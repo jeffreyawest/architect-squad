@@ -1,0 +1,132 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://architecture-squad/schemas/rationalized-architecture",
+  "title": "Rationalized Architecture",
+  "description": "Oppenheimer's output. Merges Hawking's concept tree with the existing architecture knowledge base, producing a unified view with explicit deltas and resolution decisions.",
+
+  "type": "object",
+  "allOf": [{ "$ref": "common.schema.json#/$defs/artifactEnvelope" }],
+  "properties": {
+
+    "rationalization_summary": {
+      "type": "object",
+      "properties": {
+        "input_concept_tree_id": {
+          "type": "string",
+          "format": "uuid",
+          "description": "Artifact ID of Hawking's concept tree being rationalized."
+        },
+        "existing_knowledge_version": {
+          "type": "string",
+          "description": "Version/hash of the existing architecture knowledge base at time of rationalization."
+        },
+        "new_concepts_count": { "type": "integer", "minimum": 0 },
+        "modified_concepts_count": { "type": "integer", "minimum": 0 },
+        "conflicting_concepts_count": { "type": "integer", "minimum": 0 },
+        "removed_concepts_count": { "type": "integer", "minimum": 0 },
+        "narrative": {
+          "type": "string",
+          "description": "Oppenheimer's executive summary of what changed and why."
+        }
+      },
+      "required": ["input_concept_tree_id", "narrative"]
+    },
+
+    "concept_deltas": {
+      "type": "array",
+      "description": "Every change Oppenheimer made when merging the new concept tree with existing knowledge.",
+      "items": {
+        "type": "object",
+        "properties": {
+          "delta_id": { "type": "string" },
+          "action": {
+            "type": "string",
+            "enum": ["add", "modify", "merge", "supersede", "remove", "promote", "demote"],
+            "description": "add = net-new concept. modify = existing concept updated. merge = two concepts combined. supersede = new concept replaces old. remove = concept dropped. promote/demote = concept moved in hierarchy."
+          },
+          "concept_id": { "$ref": "common.schema.json#/$defs/conceptId" },
+          "affected_existing_concept_id": {
+            "oneOf": [
+              { "$ref": "common.schema.json#/$defs/conceptId" },
+              { "type": "null" }
+            ],
+            "description": "For merge/supersede/modify, the existing concept that was affected."
+          },
+          "rationale": {
+            "type": "string",
+            "description": "Why this change was made."
+          },
+          "before_snapshot": {
+            "type": ["object", "null"],
+            "description": "State of the concept before this delta. Null for 'add'."
+          },
+          "after_snapshot": {
+            "type": ["object", "null"],
+            "description": "State of the concept after this delta. Null for 'remove'."
+          }
+        },
+        "required": ["delta_id", "action", "concept_id", "rationale"]
+      }
+    },
+
+    "conflict_resolutions": {
+      "type": "array",
+      "description": "Explicit record of conflicts between new and existing concepts, and how they were resolved.",
+      "items": {
+        "type": "object",
+        "properties": {
+          "conflict_id": { "type": "string" },
+          "new_concept_id": { "$ref": "common.schema.json#/$defs/conceptId" },
+          "existing_concept_id": { "$ref": "common.schema.json#/$defs/conceptId" },
+          "conflict_type": {
+            "type": "string",
+            "enum": ["contradiction", "scope_overlap", "terminology_mismatch", "precedence", "obsolescence"]
+          },
+          "resolution": {
+            "type": "string",
+            "enum": ["new_wins", "existing_wins", "merged", "escalated", "deferred"]
+          },
+          "resolution_rationale": { "type": "string" },
+          "escalated_to": {
+            "type": ["string", "null"],
+            "description": "If resolution = 'escalated', who/what needs to decide. Typically 'feynman' for challenge review."
+          }
+        },
+        "required": ["conflict_id", "new_concept_id", "existing_concept_id", "conflict_type", "resolution", "resolution_rationale"]
+      }
+    },
+
+    "unified_concept_tree": {
+      "description": "The merged concept tree. Same schema as Hawking's concept tree, but now includes both new and existing concepts in a single coherent structure.",
+      "$ref": "concept-tree.schema.json#/properties/concepts"
+    },
+
+    "unified_relationships": {
+      "description": "All relationships in the merged tree.",
+      "$ref": "concept-tree.schema.json#/properties/relationships"
+    },
+
+    "open_questions": {
+      "type": "array",
+      "description": "Questions Oppenheimer could not resolve and is forwarding to Feynman.",
+      "items": {
+        "type": "object",
+        "properties": {
+          "question_id": { "type": "string" },
+          "question": { "type": "string" },
+          "related_concepts": {
+            "type": "array",
+            "items": { "$ref": "common.schema.json#/$defs/conceptId" }
+          },
+          "context": {
+            "type": "string",
+            "description": "Why this question matters for architectural coherence."
+          },
+          "severity": { "$ref": "common.schema.json#/$defs/severity" }
+        },
+        "required": ["question_id", "question", "related_concepts", "severity"]
+      }
+    }
+  },
+  "required": ["rationalization_summary", "concept_deltas", "unified_concept_tree"]
+}
