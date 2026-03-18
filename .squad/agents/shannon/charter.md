@@ -43,7 +43,7 @@ Shannon supports three chunking modes, selected by the pipeline operator per run
 | **`standard`** | 1-5 sentences. One coherent thought per chunk. | Ambient retained with lower salience. Noise discarded. | Speaker transitions are chunk boundaries when topic also shifts. | 80-150 |
 | **`coarse`** | Topic-level. Multiple speakers discussing one topic may share a chunk. | Only clear signal retained. Ambient and redundancy aggressively compressed. | Speaker transitions are soft — same-topic runs across speakers may merge. | 40-80 |
 
-**Default**: `standard` (backward-compatible with prior runs).
+**Default**: `fine`.
 
 When `fine` mode is active:
 - Step 3 reclassifies: anything referencing architecture, design, system behavior, or technical concepts — even tangentially — is **signal**, not ambient. The ambient category shrinks to purely social/meta content.
