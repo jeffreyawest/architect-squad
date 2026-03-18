@@ -1,0 +1,255 @@
+{
+  "grammar_version": "1.0.0",
+  "node_rules": [
+    {
+      "rule_id": "GR-N-001",
+      "parent_type": "ROOT",
+      "allowed_child_types": ["domain"],
+      "max_children": null,
+      "required_children": []
+    },
+    {
+      "rule_id": "GR-N-002",
+      "parent_type": "domain",
+      "allowed_child_types": ["component", "capability", "constraint", "quality_attribute", "decision", "assumption", "risk", "pattern", "requirement"],
+      "max_children": null,
+      "required_children": []
+    },
+    {
+      "rule_id": "GR-N-003",
+      "parent_type": "component",
+      "allowed_child_types": ["component", "capability", "interface", "data_entity", "constraint", "decision", "assumption", "risk"],
+      "max_children": null,
+      "required_children": []
+    },
+    {
+      "rule_id": "GR-N-004",
+      "parent_type": "capability",
+      "allowed_child_types": ["constraint", "quality_attribute", "requirement"],
+      "max_children": null,
+      "required_children": []
+    },
+    {
+      "rule_id": "GR-N-005",
+      "parent_type": "interface",
+      "allowed_child_types": ["data_entity"],
+      "max_children": null,
+      "required_children": []
+    },
+    {
+      "rule_id": "GR-N-006",
+      "parent_type": "pattern",
+      "allowed_child_types": ["component", "constraint", "decision"],
+      "max_children": null,
+      "required_children": []
+    },
+    {
+      "rule_id": "GR-N-007",
+      "parent_type": "constraint",
+      "allowed_child_types": [],
+      "max_children": null,
+      "required_children": []
+    },
+    {
+      "rule_id": "GR-N-008",
+      "parent_type": "quality_attribute",
+      "allowed_child_types": [],
+      "max_children": null,
+      "required_children": []
+    },
+    {
+      "rule_id": "GR-N-009",
+      "parent_type": "decision",
+      "allowed_child_types": [],
+      "max_children": null,
+      "required_children": []
+    },
+    {
+      "rule_id": "GR-N-010",
+      "parent_type": "assumption",
+      "allowed_child_types": [],
+      "max_children": null,
+      "required_children": []
+    },
+    {
+      "rule_id": "GR-N-011",
+      "parent_type": "risk",
+      "allowed_child_types": [],
+      "max_children": null,
+      "required_children": []
+    },
+    {
+      "rule_id": "GR-N-012",
+      "parent_type": "data_entity",
+      "allowed_child_types": [],
+      "max_children": null,
+      "required_children": []
+    },
+    {
+      "rule_id": "GR-N-013",
+      "parent_type": "requirement",
+      "allowed_child_types": [],
+      "max_children": null,
+      "required_children": []
+    }
+  ],
+  "edge_rules": [
+    {
+      "rule_id": "GR-E-001",
+      "relationship_type": "contains",
+      "valid_source_types": ["domain", "component", "capability", "interface", "pattern"],
+      "valid_target_types": ["domain", "component", "capability", "constraint", "quality_attribute", "decision", "assumption", "risk", "interface", "data_entity", "pattern", "requirement"],
+      "symmetric": false,
+      "max_per_source": null
+    },
+    {
+      "rule_id": "GR-E-002",
+      "relationship_type": "depends_on",
+      "valid_source_types": ["component", "capability", "interface", "data_entity", "decision"],
+      "valid_target_types": ["component", "capability", "interface", "data_entity", "decision"],
+      "symmetric": false,
+      "max_per_source": null
+    },
+    {
+      "rule_id": "GR-E-003",
+      "relationship_type": "enables",
+      "valid_source_types": ["component", "capability", "decision", "pattern"],
+      "valid_target_types": ["capability", "quality_attribute", "requirement"],
+      "symmetric": false,
+      "max_per_source": null
+    },
+    {
+      "rule_id": "GR-E-004",
+      "relationship_type": "constrains",
+      "valid_source_types": ["constraint", "quality_attribute", "decision"],
+      "valid_target_types": ["component", "capability", "interface", "pattern"],
+      "symmetric": false,
+      "max_per_source": null
+    },
+    {
+      "rule_id": "GR-E-005",
+      "relationship_type": "contradicts",
+      "valid_source_types": ["decision", "assumption", "constraint", "requirement"],
+      "valid_target_types": ["decision", "assumption", "constraint", "requirement"],
+      "symmetric": true,
+      "max_per_source": null
+    },
+    {
+      "rule_id": "GR-E-006",
+      "relationship_type": "extends",
+      "valid_source_types": ["component", "capability", "interface", "pattern"],
+      "valid_target_types": ["component", "capability", "interface", "pattern"],
+      "symmetric": false,
+      "max_per_source": null
+    },
+    {
+      "rule_id": "GR-E-007",
+      "relationship_type": "implements",
+      "valid_source_types": ["component"],
+      "valid_target_types": ["capability", "interface", "pattern", "requirement"],
+      "symmetric": false,
+      "max_per_source": null
+    },
+    {
+      "rule_id": "GR-E-008",
+      "relationship_type": "alternative_to",
+      "valid_source_types": ["decision", "component", "pattern"],
+      "valid_target_types": ["decision", "component", "pattern"],
+      "symmetric": true,
+      "max_per_source": null
+    },
+    {
+      "rule_id": "GR-E-009",
+      "relationship_type": "precedes",
+      "valid_source_types": ["decision", "component", "capability"],
+      "valid_target_types": ["decision", "component", "capability"],
+      "symmetric": false,
+      "max_per_source": null
+    },
+    {
+      "rule_id": "GR-E-010",
+      "relationship_type": "requires",
+      "valid_source_types": ["component", "capability", "requirement"],
+      "valid_target_types": ["component", "capability", "constraint", "quality_attribute", "requirement"],
+      "symmetric": false,
+      "max_per_source": null
+    },
+    {
+      "rule_id": "GR-E-011",
+      "relationship_type": "mitigates",
+      "valid_source_types": ["decision", "component", "pattern", "constraint"],
+      "valid_target_types": ["risk", "constraint"],
+      "symmetric": false,
+      "max_per_source": null
+    }
+  ],
+  "structural_invariants": [
+    {
+      "rule_id": "GR-S-001",
+      "name": "Contains subgraph is tree",
+      "description": "The contains-edge subgraph must form a valid tree: connected, acyclic, every node has exactly one parent except the root which has none.",
+      "check_expression": "contains_subgraph_is_tree",
+      "severity_on_violation": "critical"
+    },
+    {
+      "rule_id": "GR-S-002",
+      "name": "Single parent per node",
+      "description": "Every node must have at most one incoming contains edge. The root has zero.",
+      "check_expression": "contains_single_parent_per_node",
+      "severity_on_violation": "critical"
+    },
+    {
+      "rule_id": "GR-S-003",
+      "name": "No cycles in any edge type",
+      "description": "No cycles may exist when traversing any single edge type. This prevents circular dependencies, contradictions, etc.",
+      "check_expression": "no_cycles_in_any_edge_type",
+      "severity_on_violation": "critical"
+    },
+    {
+      "rule_id": "GR-S-004",
+      "name": "Max contains depth",
+      "description": "Maximum depth of the contains tree must not exceed 8 levels to prevent overly complex hierarchies.",
+      "check_expression": "max_contains_depth <= 8",
+      "severity_on_violation": "high"
+    },
+    {
+      "rule_id": "GR-S-005",
+      "name": "Assumptions have evidence",
+      "description": "All assumption nodes must have at least one evidence reference to justify their existence.",
+      "check_expression": "all assumption nodes have evidence.length >= 1",
+      "severity_on_violation": "medium"
+    },
+    {
+      "rule_id": "GR-S-006",
+      "name": "Contradictions have resolution",
+      "description": "All contradicts edges should have a resolution attribute indicating how the contradiction is being handled.",
+      "check_expression": "all contradicts edges have resolution != null",
+      "severity_on_violation": "medium"
+    },
+    {
+      "rule_id": "GR-S-007",
+      "name": "Decisions have evidence",
+      "description": "All decision nodes should reference at least one evidence item to support the decision rationale.",
+      "check_expression": "all decision nodes have evidence.length >= 1",
+      "severity_on_violation": "medium"
+    }
+  ],
+  "identity_rules": [
+    {
+      "rule_id": "GR-I-001",
+      "name": "Default identity matching",
+      "description": "Standard criteria for determining if two concepts from different sessions represent the same architectural entity. Requires type match, high label similarity, and matching parent path to establish identity.",
+      "match_criteria": {
+        "type_must_match": true,
+        "label_similarity_threshold": 0.7,
+        "parent_path_types_must_match": true,
+        "minimum_criteria_met": 2
+      }
+    }
+  ],
+  "merge_precedence": {
+    "evidence_weight": "confidence_biased",
+    "decision_stability": 0.7,
+    "oscillation_threshold": 3
+  }
+}

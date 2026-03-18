@@ -1,99 +1,158 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$id": "https://architecture-squad/schemas/common",
-  "title": "Common Types",
-  "description": "Shared type definitions used across all Architecture Squad member schemas.",
+  "title": "Common Types — v2 Temporal Coherence Model",
+  "description": "Shared type definitions. v2 introduces anchor-based identity, tree edit algebra, composite coherence scoring, and the Noether role.",
 
   "$defs": {
 
     "memberId": {
       "type": "string",
-      "enum": ["rosalind", "hawking", "oppenheimer", "feynman", "turing", "von-braun", "scribe"],
-      "description": "Identifier for the squad member that produced or is referenced by this artifact."
+      "enum": ["shannon", "faraday", "hawking", "dijkstra", "noether", "feynman", "turing", "von-braun", "scribe"]
     },
 
     "artifactEnvelope": {
       "type": "object",
-      "description": "Standard wrapper for every artifact produced by any squad member.",
       "properties": {
-        "schema_version": {
-          "type": "string",
-          "pattern": "^\\d+\\.\\d+\\.\\d+$",
-          "description": "Semver of the schema this artifact conforms to."
-        },
-        "artifact_id": {
-          "type": "string",
-          "format": "uuid",
-          "description": "Unique ID for this artifact instance."
-        },
+        "schema_version": { "type": "string", "pattern": "^\\d+\\.\\d+\\.\\d+$" },
+        "artifact_id": { "type": "string", "format": "uuid" },
         "produced_by": { "$ref": "#/$defs/memberId" },
-        "produced_at": {
-          "type": "string",
-          "format": "date-time"
-        },
+        "produced_at": { "type": "string", "format": "date-time" },
         "input_artifact_ids": {
           "type": "array",
-          "items": { "type": "string", "format": "uuid" },
-          "description": "IDs of upstream artifacts this was derived from. Establishes provenance chain."
+          "items": { "type": "string", "format": "uuid" }
         },
-        "session_id": {
-          "type": "string",
-          "format": "uuid",
-          "description": "Groups artifacts produced within a single processing run."
+        "session_id": { "type": "string", "format": "uuid" },
+        "hct_version": {
+          "type": "integer", "minimum": 0,
+          "description": "Global HCT version this artifact was produced against. Monotonically increasing."
         },
-        "tags": {
-          "type": "array",
-          "items": { "type": "string" },
-          "description": "Freeform tags for filtering and retrieval."
-        }
+        "tags": { "type": "array", "items": { "type": "string" } }
       },
-      "required": ["schema_version", "artifact_id", "produced_by", "produced_at", "session_id"]
+      "required": ["schema_version", "artifact_id", "produced_by", "produced_at", "session_id", "hct_version"]
     },
 
     "evidenceRef": {
       "type": "object",
-      "description": "A pointer back to the source material that supports a claim or concept.",
+      "description": "Pointer to source material with source reliability indicators. Evidence accumulates across sessions. Reliability fields degrade gracefully — at enrichment Level 1, speaker fields may be 'unknown' or 'inferred'.",
       "properties": {
-        "source_artifact_id": {
-          "type": "string",
-          "format": "uuid",
-          "description": "The Rosalind normalized-input artifact this references."
-        },
-        "chunk_id": {
-          "type": "string",
-          "description": "ID of the specific chunk within the normalized input."
-        },
-        "excerpt": {
-          "type": "string",
-          "maxLength": 500,
-          "description": "Short verbatim or paraphrased excerpt for quick reference."
-        },
+        "source_artifact_id": { "type": "string", "format": "uuid" },
+        "session_id": { "type": "string", "format": "uuid" },
+        "chunk_id": { "type": "string" },
+        "excerpt": { "type": "string", "maxLength": 500 },
+        "collected_at": { "type": "string", "format": "date-time" },
         "confidence": {
-          "type": "number",
-          "minimum": 0,
-          "maximum": 1,
-          "description": "How strongly the evidence supports the linked concept."
+          "type": "number", "minimum": 0, "maximum": 1,
+          "description": "Composite confidence. Influenced by source_reliability and information_quality."
+        },
+        "source_reliability": {
+          "type": "string",
+          "enum": ["confirmed_authority", "confirmed_contributor", "inferred_authority", "inferred_contributor", "unattributed", "unknown"],
+          "description": "How reliable the source (speaker/author) is on this topic. confirmed_*: role was provided in metadata. inferred_*: Shannon determined role from behavioral signals. unattributed: group source with no individual attribution. unknown: cannot determine."
+        },
+        "information_quality": {
+          "type": "string",
+          "enum": ["definitive", "authoritative", "contributing", "questioning", "speculative"],
+          "description": "How confidently the information was delivered. Derived from Shannon's inferred_authority on the source chunk."
+        },
+        "perspective": {
+          "type": ["string", "null"],
+          "description": "The viewpoint this evidence represents (security, performance, delivery, etc.). Null if no perspective signal detected."
+        },
+        "enrichment_level_at_collection": {
+          "type": "integer", "enum": [1, 2, 3],
+          "description": "What enrichment level the source input had when this evidence was collected. Downstream members use this to weight evidence appropriately."
         }
       },
-      "required": ["source_artifact_id", "chunk_id"]
+      "required": ["source_artifact_id", "session_id", "chunk_id", "collected_at", "source_reliability", "information_quality", "enrichment_level_at_collection"]
     },
 
     "conceptId": {
       "type": "string",
-      "pattern": "^C-[a-z0-9-]+$",
-      "description": "Stable identifier for a concept. Format: C-{kebab-case-label}. Must be unique within a concept tree."
+      "pattern": "^C-[a-f0-9]{8}$",
+      "description": "Anchor-based identity. 8-char hex hash assigned on first insertion via the identity registry. Never changes regardless of label, description, or position changes."
+    },
+
+    "conceptType": {
+      "type": "string",
+      "enum": [
+        "domain", "component", "capability", "constraint",
+        "quality_attribute", "decision", "assumption", "risk",
+        "interface", "data_entity", "pattern", "requirement"
+      ]
+    },
+
+    "editOperation": {
+      "type": "object",
+      "description": "Atomic edit to the global HCT graph. All mutations are expressed as sequences of these operations. Node operations and edge operations are both first-class.",
+      "properties": {
+        "op_id": { "type": "string", "pattern": "^OP-\\d{6}$" },
+        "op_type": {
+          "type": "string",
+          "enum": ["INSERT_NODE", "UPDATE_NODE", "REPARENT", "MERGE_NODES", "SPLIT_NODE", "DEPRECATE_NODE", "ADD_EDGE", "UPDATE_EDGE", "REMOVE_EDGE", "CONFLICT"],
+          "description": "INSERT_NODE: new node + its contains edge. UPDATE_NODE: field change on node. REPARENT: move contains edge. MERGE_NODES: two nodes become one, edges consolidated. SPLIT_NODE: one node becomes two, edges partitioned. DEPRECATE_NODE: remove node and its edges. ADD_EDGE: new cross-cutting edge. UPDATE_EDGE: change edge field. REMOVE_EDGE: remove cross-cutting edge. CONFLICT: unresolvable."
+        },
+        "target_concept_id": {
+          "$ref": "#/$defs/conceptId",
+          "description": "For node ops: the target node. For edge ops: the source node of the edge."
+        },
+        "secondary_concept_id": {
+          "oneOf": [{ "$ref": "#/$defs/conceptId" }, { "type": "null" }],
+          "description": "MERGE_NODES: absorbed node. REPARENT: old parent. ADD_EDGE/UPDATE_EDGE/REMOVE_EDGE: target node of the edge."
+        },
+        "payload": {
+          "type": "object",
+          "description": "Operation-specific data. INSERT_NODE: {node, contains_edge}. UPDATE_NODE: {field, old, new}. REPARENT: {new_parent_id}. MERGE_NODES: {surviving_id, absorbed_id, merged_evidence[], edge_consolidation[]}. SPLIT_NODE: {new_node_ids[], edge_partition}. DEPRECATE_NODE: {superseded_by, reason}. ADD_EDGE: {edge_type, description, strength}. UPDATE_EDGE: {field, old, new}. REMOVE_EDGE: {edge_type, reason}. CONFLICT: {reason, proposed_resolutions[]}.",
+          "additionalProperties": true
+        },
+        "preconditions": {
+          "type": "array",
+          "items": { "type": "string" },
+          "description": "Grammar rule IDs that must hold. For contains-edge mutations, includes 'contains_subgraph_is_tree'."
+        },
+        "preconditions_met": { "type": "boolean" },
+        "evidence": {
+          "type": "array",
+          "items": { "$ref": "#/$defs/evidenceRef" }
+        },
+        "rationale": { "type": "string" }
+      },
+      "required": ["op_id", "op_type", "target_concept_id", "preconditions_met", "rationale"]
+    },
+
+    "coherenceScore": {
+      "type": "object",
+      "description": "Composite coherence metric. Overall score must be non-decreasing across merges — any merge that would decrease it triggers a CONFLICT.",
+      "properties": {
+        "overall": { "type": "number", "minimum": 0, "maximum": 1 },
+        "structural": {
+          "type": "number", "minimum": 0, "maximum": 1,
+          "description": "No orphans, no cycles, grammar rules satisfied, depth within bounds."
+        },
+        "evidence": {
+          "type": "number", "minimum": 0, "maximum": 1,
+          "description": "Evidence refs valid, no contradicting evidence on same concept, adequate coverage."
+        },
+        "temporal": {
+          "type": "number", "minimum": 0, "maximum": 1,
+          "description": "No oscillating concepts, deprecated not referenced by active, stable identity chains."
+        },
+        "semantic": {
+          "type": "number", "minimum": 0, "maximum": 1,
+          "description": "No overlapping descriptions beyond threshold, all contradicts relationships have resolution."
+        }
+      },
+      "required": ["overall", "structural", "evidence", "temporal", "semantic"]
     },
 
     "severity": {
       "type": "string",
-      "enum": ["critical", "high", "medium", "low", "info"],
-      "description": "Impact severity classification."
+      "enum": ["critical", "high", "medium", "low", "info"]
     },
 
     "status": {
       "type": "string",
-      "enum": ["draft", "proposed", "accepted", "superseded", "rejected"],
-      "description": "Lifecycle status of an artifact or decision."
+      "enum": ["draft", "proposed", "accepted", "superseded", "rejected"]
     }
   }
 }

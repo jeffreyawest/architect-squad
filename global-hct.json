@@ -1,0 +1,5492 @@
+{
+  "hct_version": 1,
+  "last_updated": "2026-03-18T02:48:19.605061Z",
+  "last_session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+  "total_sessions_merged": 1,
+  "coherence": {
+    "overall": 0.982,
+    "structural": 0.98,
+    "evidence": 1.0,
+    "temporal": 1.0,
+    "semantic": 0.95
+  },
+  "root_node_id": "C-575df62d",
+  "nodes": [
+    {
+      "id": "C-575df62d",
+      "label": "Architecture",
+      "description": "Root node of the concept hierarchy",
+      "concept_type": "domain",
+      "stability": "volatile",
+      "first_seen_session": "ff4d79bd-ad5a-44ce-8b90-109cb2a2e73f",
+      "last_modified_session": "ff4d79bd-ad5a-44ce-8b90-109cb2a2e73f",
+      "modification_count": 0,
+      "evidence": [],
+      "attributes": {}
+    },
+    {
+      "id": "C-af4646ee",
+      "label": "Agent Memory System",
+      "description": "Top-level architecture for how AI agents acquire, store, consolidate, retrieve, and forget knowledge across sessions.",
+      "concept_type": "domain",
+      "stability": "volatile",
+      "first_seen_session": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "last_modified_session": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "modification_count": 0,
+      "evidence": [
+        {
+          "chunk_id": "CHK-0000",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        },
+        {
+          "chunk_id": "CHK-0001",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        },
+        {
+          "chunk_id": "CHK-0002",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        },
+        {
+          "chunk_id": "CHK-0003",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        },
+        {
+          "chunk_id": "CHK-0011",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        },
+        {
+          "chunk_id": "CHK-0022",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        },
+        {
+          "chunk_id": "CHK-0081",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        }
+      ],
+      "attributes": {}
+    },
+    {
+      "id": "C-7001604f",
+      "label": "Memory Architecture Fundamentals",
+      "description": "Core design primitives: three-file system, IDEA method, forgetting as architecture, concept identity, cold start.",
+      "concept_type": "domain",
+      "stability": "volatile",
+      "first_seen_session": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "last_modified_session": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "modification_count": 0,
+      "evidence": [
+        {
+          "chunk_id": "CHK-0001",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        },
+        {
+          "chunk_id": "CHK-0002",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        },
+        {
+          "chunk_id": "CHK-0011",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        },
+        {
+          "chunk_id": "CHK-0018",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        },
+        {
+          "chunk_id": "CHK-0022",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        }
+      ],
+      "attributes": {}
+    },
+    {
+      "id": "C-2fd7441e",
+      "label": "Intelligence Cycle & Spiral",
+      "description": "SIGINT-inspired framework: Collection â†’ Processing â†’ Analysis â†’ Dissemination, refined to spiral via feedback loops.",
+      "concept_type": "pattern",
+      "stability": "volatile",
+      "first_seen_session": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "last_modified_session": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "modification_count": 0,
+      "evidence": [
+        {
+          "chunk_id": "CHK-0011",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        },
+        {
+          "chunk_id": "CHK-0012",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        },
+        {
+          "chunk_id": "CHK-0015",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        },
+        {
+          "chunk_id": "CHK-0016",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        }
+      ],
+      "attributes": {}
+    },
+    {
+      "id": "C-e81a31c9",
+      "label": "Salience Scoring",
+      "description": "System for scoring how important/novel a memory atom is. Dual-signal model, decay formulas, capture-time routing, confidence dissociation.",
+      "concept_type": "component",
+      "stability": "volatile",
+      "first_seen_session": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "last_modified_session": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "modification_count": 0,
+      "evidence": [
+        {
+          "chunk_id": "CHK-0003",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        },
+        {
+          "chunk_id": "CHK-0012",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        },
+        {
+          "chunk_id": "CHK-0013",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        },
+        {
+          "chunk_id": "CHK-0059",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        },
+        {
+          "chunk_id": "CHK-0066",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        },
+        {
+          "chunk_id": "CHK-0089",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        },
+        {
+          "chunk_id": "CHK-0096",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        },
+        {
+          "chunk_id": "CHK-0098",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        },
+        {
+          "chunk_id": "CHK-0110",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        }
+      ],
+      "attributes": {}
+    },
+    {
+      "id": "C-57d5018f",
+      "label": "NREM/REM Consolidation",
+      "description": "Brain-inspired two-phase memory consolidation. NREM: extraction and scoring. REM: decay, pruning, association refinement.",
+      "concept_type": "component",
+      "stability": "volatile",
+      "first_seen_session": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "last_modified_session": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "modification_count": 0,
+      "evidence": [
+        {
+          "chunk_id": "CHK-0003",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        },
+        {
+          "chunk_id": "CHK-0061",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        },
+        {
+          "chunk_id": "CHK-0063",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        },
+        {
+          "chunk_id": "CHK-0071",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        },
+        {
+          "chunk_id": "CHK-0078",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        },
+        {
+          "chunk_id": "CHK-0091",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        },
+        {
+          "chunk_id": "CHK-0104",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        },
+        {
+          "chunk_id": "CHK-0111",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        }
+      ],
+      "attributes": {}
+    },
+    {
+      "id": "C-f1d8050c",
+      "label": "Consolidation Engine",
+      "description": "The pipeline/runtime that processes memories through NREM/REM stages. MVCC, manifests, failure detection, adaptive parameters.",
+      "concept_type": "component",
+      "stability": "volatile",
+      "first_seen_session": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "last_modified_session": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "modification_count": 0,
+      "evidence": [
+        {
+          "chunk_id": "CHK-0003",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        },
+        {
+          "chunk_id": "CHK-0057",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        },
+        {
+          "chunk_id": "CHK-0061",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        },
+        {
+          "chunk_id": "CHK-0064",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        },
+        {
+          "chunk_id": "CHK-0070",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        },
+        {
+          "chunk_id": "CHK-0086",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        },
+        {
+          "chunk_id": "CHK-0104",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        },
+        {
+          "chunk_id": "CHK-0105",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        },
+        {
+          "chunk_id": "CHK-0108",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        }
+      ],
+      "attributes": {}
+    },
+    {
+      "id": "C-f4cb5569",
+      "label": "Classification Architecture (5-Layer)",
+      "description": "CoCo's five-layer classification system for information sensitivity. Schema, injection ceiling, traversal, reason-codes, lenses.",
+      "concept_type": "component",
+      "stability": "volatile",
+      "first_seen_session": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "last_modified_session": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "modification_count": 0,
+      "evidence": [
+        {
+          "chunk_id": "CHK-0025",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        },
+        {
+          "chunk_id": "CHK-0026",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        },
+        {
+          "chunk_id": "CHK-0028",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        },
+        {
+          "chunk_id": "CHK-0042",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        },
+        {
+          "chunk_id": "CHK-0052",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        }
+      ],
+      "attributes": {}
+    },
+    {
+      "id": "C-302bf64a",
+      "label": "Coherence Scoring (4-Axis)",
+      "description": "Structural, evidence, temporal, semantic axes. Coherence as contradiction detector. Conservation law: non-decreasing across merges.",
+      "concept_type": "component",
+      "stability": "volatile",
+      "first_seen_session": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "last_modified_session": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "modification_count": 0,
+      "evidence": [
+        {
+          "chunk_id": "CHK-0021",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        },
+        {
+          "chunk_id": "CHK-0067",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        },
+        {
+          "chunk_id": "CHK-0068",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        },
+        {
+          "chunk_id": "CHK-0074",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        }
+      ],
+      "attributes": {}
+    },
+    {
+      "id": "C-b0c8c9e1",
+      "label": "Myelin Knowledge Graph",
+      "description": "Brain-inspired knowledge graph (Apache-2.0). Hybrid retrieval, 384-dim embeddings, GLiNER+ONNX, tree-sitter. Shane's project.",
+      "concept_type": "component",
+      "stability": "volatile",
+      "first_seen_session": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "last_modified_session": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "modification_count": 0,
+      "evidence": [
+        {
+          "chunk_id": "CHK-0003",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        },
+        {
+          "chunk_id": "CHK-0037",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        },
+        {
+          "chunk_id": "CHK-0038",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        },
+        {
+          "chunk_id": "CHK-0055",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        },
+        {
+          "chunk_id": "CHK-0064",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        }
+      ],
+      "attributes": {}
+    },
+    {
+      "id": "C-2c9dcb18",
+      "label": "Boot-Time Synthesis",
+      "description": "Cross-agent synthesis happens at boot time, not consolidation. myelin agent boot loads high-salience nodes. 12% leak rate.",
+      "concept_type": "component",
+      "stability": "volatile",
+      "first_seen_session": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "last_modified_session": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "modification_count": 0,
+      "evidence": [
+        {
+          "chunk_id": "CHK-0020",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        },
+        {
+          "chunk_id": "CHK-0063",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        },
+        {
+          "chunk_id": "CHK-0109",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        }
+      ],
+      "attributes": {}
+    },
+    {
+      "id": "C-7ba6c3d3",
+      "label": "Commons / Federation",
+      "description": "Shared knowledge across agents. Transactive memory, commons as hippocampus, cross-graph diff, convergence/divergence duality.",
+      "concept_type": "domain",
+      "stability": "volatile",
+      "first_seen_session": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "last_modified_session": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "modification_count": 0,
+      "evidence": [
+        {
+          "chunk_id": "CHK-0032",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        },
+        {
+          "chunk_id": "CHK-0038",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        },
+        {
+          "chunk_id": "CHK-0085",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        },
+        {
+          "chunk_id": "CHK-0086",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        },
+        {
+          "chunk_id": "CHK-0087",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        },
+        {
+          "chunk_id": "CHK-0094",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        }
+      ],
+      "attributes": {}
+    },
+    {
+      "id": "C-95e9a5d8",
+      "label": "Multi-Agent Runtime",
+      "description": "Responses API on dedicated ports, session isolation, dev tunnel JWT tokens, Cajal workers.",
+      "concept_type": "component",
+      "stability": "volatile",
+      "first_seen_session": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "last_modified_session": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "modification_count": 0,
+      "evidence": [
+        {
+          "chunk_id": "CHK-0005",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        },
+        {
+          "chunk_id": "CHK-0006",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        },
+        {
+          "chunk_id": "CHK-0055",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        },
+        {
+          "chunk_id": "CHK-0060",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        }
+      ],
+      "attributes": {}
+    },
+    {
+      "id": "C-c4f252e3",
+      "label": "Agent Design Patterns",
+      "description": "Naming as prompting, tool-shaped cognition, cron architecture, prompt genres, failure taxonomy, trust gradient.",
+      "concept_type": "domain",
+      "stability": "volatile",
+      "first_seen_session": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "last_modified_session": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "modification_count": 0,
+      "evidence": [
+        {
+          "chunk_id": "CHK-0004",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        },
+        {
+          "chunk_id": "CHK-0007",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        },
+        {
+          "chunk_id": "CHK-0030",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        },
+        {
+          "chunk_id": "CHK-0033",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        },
+        {
+          "chunk_id": "CHK-0034",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        },
+        {
+          "chunk_id": "CHK-0082",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        }
+      ],
+      "attributes": {}
+    },
+    {
+      "id": "C-9ac41baa",
+      "label": "Architect Squad Pipeline (9-Agent)",
+      "description": "Rosalind, Faraday, Hawking, Oppenheimer, Noether, Feynman, Turing, Von Braun, Scribe. MERGE and SYNTHESIS modes.",
+      "concept_type": "component",
+      "stability": "volatile",
+      "first_seen_session": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "last_modified_session": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "modification_count": 0,
+      "evidence": [
+        {
+          "chunk_id": "CHK-0017",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        },
+        {
+          "chunk_id": "CHK-0021",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        },
+        {
+          "chunk_id": "CHK-0074",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        }
+      ],
+      "attributes": {}
+    },
+    {
+      "id": "C-09eb1c68",
+      "label": "Three-File Memory System",
+      "description": "log.md (raw capture), memory.md (curated knowledge), rules.md (behavioral constraints). Ian/Moneypenny pattern.",
+      "concept_type": "pattern",
+      "stability": "volatile",
+      "first_seen_session": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "last_modified_session": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "modification_count": 0,
+      "evidence": [
+        {
+          "chunk_id": "CHK-0001",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        },
+        {
+          "chunk_id": "CHK-0012",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        },
+        {
+          "chunk_id": "CHK-0057",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        }
+      ],
+      "attributes": {}
+    },
+    {
+      "id": "C-e6fce4f4",
+      "label": "IDEA-Method Second Brain",
+      "description": "Moneypenny's intake-digest-express-assess cycle for personal knowledge management.",
+      "concept_type": "pattern",
+      "stability": "volatile",
+      "first_seen_session": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "last_modified_session": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "modification_count": 0,
+      "evidence": [
+        {
+          "chunk_id": "CHK-0001",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        }
+      ],
+      "attributes": {}
+    },
+    {
+      "id": "C-df2a136a",
+      "label": "Forgetting as Architecture",
+      "description": "Active pruning, reconsolidation, and soft ceilings. Memory is a river, not a lake. Without forgetting agent gets slower, not wiser.",
+      "concept_type": "quality_attribute",
+      "stability": "volatile",
+      "first_seen_session": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "last_modified_session": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "modification_count": 0,
+      "evidence": [
+        {
+          "chunk_id": "CHK-0022",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        },
+        {
+          "chunk_id": "CHK-0066",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        },
+        {
+          "chunk_id": "CHK-0100",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        }
+      ],
+      "attributes": {}
+    },
+    {
+      "id": "C-66a4c4cf",
+      "label": "Concept Identity",
+      "description": "How concepts are uniquely identified. File-path-IS-identity (Moneypenny) vs signal-convergence (Skippy). Re-recognition problem.",
+      "concept_type": "constraint",
+      "stability": "volatile",
+      "first_seen_session": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "last_modified_session": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "modification_count": 0,
+      "evidence": [
+        {
+          "chunk_id": "CHK-0018",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        },
+        {
+          "chunk_id": "CHK-0019",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        }
+      ],
+      "attributes": {}
+    },
+    {
+      "id": "C-4f7390e6",
+      "label": "Cold Start / Boot Sequence",
+      "description": "What loads first determines cognition. How much context is too much. Identity before memory.",
+      "concept_type": "constraint",
+      "stability": "volatile",
+      "first_seen_session": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "last_modified_session": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "modification_count": 0,
+      "evidence": [
+        {
+          "chunk_id": "CHK-0020",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        },
+        {
+          "chunk_id": "CHK-0063",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        },
+        {
+          "chunk_id": "CHK-0101",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        }
+      ],
+      "attributes": {}
+    },
+    {
+      "id": "C-c5c4d519",
+      "label": "Collection Phase",
+      "description": "Raw log capture. log.md accumulates observations. Channel monitoring, cron-based collection.",
+      "concept_type": "capability",
+      "stability": "volatile",
+      "first_seen_session": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "last_modified_session": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "modification_count": 0,
+      "evidence": [
+        {
+          "chunk_id": "CHK-0011",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        },
+        {
+          "chunk_id": "CHK-0012",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        },
+        {
+          "chunk_id": "CHK-0023",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        }
+      ],
+      "attributes": {}
+    },
+    {
+      "id": "C-76b93f96",
+      "label": "Processing Phase",
+      "description": "NREM consolidation. Pattern extraction, entity extraction, salience scoring on raw logs.",
+      "concept_type": "capability",
+      "stability": "volatile",
+      "first_seen_session": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "last_modified_session": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "modification_count": 0,
+      "evidence": [
+        {
+          "chunk_id": "CHK-0011",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        },
+        {
+          "chunk_id": "CHK-0013",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        }
+      ],
+      "attributes": {}
+    },
+    {
+      "id": "C-5616fb90",
+      "label": "Analysis Phase",
+      "description": "Correlation, assessment, confidence scoring. Cross-referencing observations to build knowledge.",
+      "concept_type": "capability",
+      "stability": "volatile",
+      "first_seen_session": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "last_modified_session": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "modification_count": 0,
+      "evidence": [
+        {
+          "chunk_id": "CHK-0011",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        },
+        {
+          "chunk_id": "CHK-0067",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        }
+      ],
+      "attributes": {}
+    },
+    {
+      "id": "C-3d52b460",
+      "label": "Dissemination Phase",
+      "description": "Retrieval as curation. memory.md as curated output. Boot-time delivery.",
+      "concept_type": "capability",
+      "stability": "volatile",
+      "first_seen_session": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "last_modified_session": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "modification_count": 0,
+      "evidence": [
+        {
+          "chunk_id": "CHK-0011",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        },
+        {
+          "chunk_id": "CHK-0012",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        },
+        {
+          "chunk_id": "CHK-0109",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        }
+      ],
+      "attributes": {}
+    },
+    {
+      "id": "C-232b24d8",
+      "label": "Intelligence Spiral",
+      "description": "Consolidation produces rules â†’ rules change salience filter â†’ changed salience changes capture. Spiral, not pipeline.",
+      "concept_type": "pattern",
+      "stability": "volatile",
+      "first_seen_session": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "last_modified_session": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "modification_count": 0,
+      "evidence": [
+        {
+          "chunk_id": "CHK-0015",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        },
+        {
+          "chunk_id": "CHK-0016",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        }
+      ],
+      "attributes": {}
+    },
+    {
+      "id": "C-d1cdca7b",
+      "label": "Pattern Extraction Under Compression",
+      "description": "The hard problem: how well consolidation produces rules that change what capture notices. Intelligence ceiling.",
+      "concept_type": "constraint",
+      "stability": "volatile",
+      "first_seen_session": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "last_modified_session": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "modification_count": 0,
+      "evidence": [
+        {
+          "chunk_id": "CHK-0016",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        }
+      ],
+      "attributes": {}
+    },
+    {
+      "id": "C-da80c548",
+      "label": "Emotional Register",
+      "description": "Amygdala analog providing capture-time salience signal. Hot register triggers richer encoding and cross-links.",
+      "concept_type": "component",
+      "stability": "volatile",
+      "first_seen_session": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "last_modified_session": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "modification_count": 0,
+      "evidence": [
+        {
+          "chunk_id": "CHK-0001",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        },
+        {
+          "chunk_id": "CHK-0012",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        },
+        {
+          "chunk_id": "CHK-0013",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        },
+        {
+          "chunk_id": "CHK-0014",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        },
+        {
+          "chunk_id": "CHK-0059",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        }
+      ],
+      "attributes": {}
+    },
+    {
+      "id": "C-4d6029a0",
+      "label": "Dual-Signal Salience Model",
+      "description": "0.7*importance + 0.3*novelty. Dopamine maps to importance, norepinephrine to novelty.",
+      "concept_type": "component",
+      "stability": "volatile",
+      "first_seen_session": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "last_modified_session": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "modification_count": 0,
+      "evidence": [
+        {
+          "chunk_id": "CHK-0003",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        },
+        {
+          "chunk_id": "CHK-0098",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        }
+      ],
+      "attributes": {}
+    },
+    {
+      "id": "C-45cbca05",
+      "label": "Salience Decay Formula",
+      "description": "salience -= decayRate * min(1.0, daysSince/7.0). Homeostatic decay ensures graph doesn't grow unbounded.",
+      "concept_type": "component",
+      "stability": "volatile",
+      "first_seen_session": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "last_modified_session": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "modification_count": 0,
+      "evidence": [
+        {
+          "chunk_id": "CHK-0066",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        },
+        {
+          "chunk_id": "CHK-0099",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        }
+      ],
+      "attributes": {}
+    },
+    {
+      "id": "C-21754415",
+      "label": "Accelerated Decay for Uncorroborated Atoms",
+      "description": "effectiveDecay = corroborated ? decayRate : decayRate * 1.5. Uncorroborated atoms decay 50% faster. Self-cleaning property.",
+      "concept_type": "component",
+      "stability": "volatile",
+      "first_seen_session": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "last_modified_session": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "modification_count": 0,
+      "evidence": [
+        {
+          "chunk_id": "CHK-0090",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        },
+        {
+          "chunk_id": "CHK-0099",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        },
+        {
+          "chunk_id": "CHK-0100",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        },
+        {
+          "chunk_id": "CHK-0101",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        }
+      ],
+      "attributes": {}
+    },
+    {
+      "id": "C-700db098",
+      "label": "Capture-Time Routing",
+      "description": "Hot emotional register â†’ richer encoding, more cross-links, flags. Amygdala operates in real-time, not just at consolidation.",
+      "concept_type": "component",
+      "stability": "volatile",
+      "first_seen_session": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "last_modified_session": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "modification_count": 0,
+      "evidence": [
+        {
+          "chunk_id": "CHK-0014",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        },
+        {
+          "chunk_id": "CHK-0059",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        }
+      ],
+      "attributes": {}
+    },
+    {
+      "id": "C-1d8efe10",
+      "label": "Salience vs Confidence Dissociation",
+      "description": "Salience = familiarity (bounded). Confidence = recollection (precision). Yonelinas 2002. confidence = unique_operators(derivedBy) / total_operators.",
+      "concept_type": "component",
+      "stability": "volatile",
+      "first_seen_session": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "last_modified_session": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "modification_count": 0,
+      "evidence": [
+        {
+          "chunk_id": "CHK-0089",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        },
+        {
+          "chunk_id": "CHK-0097",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        }
+      ],
+      "attributes": {}
+    },
+    {
+      "id": "C-dc8abcfe",
+      "label": "Novelty Floor / Anti-Preferential Attachment",
+      "description": "Minimum retrieval score for young atoms. floor = baseFloor * exp(-age/halfLife) * (1 + log(1+distinctSources)/normFactor). Prevents cold-start ranking bias.",
+      "concept_type": "component",
+      "stability": "volatile",
+      "first_seen_session": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "last_modified_session": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "modification_count": 0,
+      "evidence": [
+        {
+          "chunk_id": "CHK-0110",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        },
+        {
+          "chunk_id": "CHK-0101",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        }
+      ],
+      "attributes": {}
+    },
+    {
+      "id": "C-e5e28965",
+      "label": "Stability Score",
+      "description": "Modulates decay rate. High stability + low salience = knowledge-action gap (important but unused). Noether's contribution.",
+      "concept_type": "component",
+      "stability": "volatile",
+      "first_seen_session": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "last_modified_session": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "modification_count": 0,
+      "evidence": [
+        {
+          "chunk_id": "CHK-0072",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        },
+        {
+          "chunk_id": "CHK-0073",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        }
+      ],
+      "attributes": {}
+    },
+    {
+      "id": "C-965395ed",
+      "label": "Prediction Error as Dopaminergic Tag",
+      "description": "Novelty component in salience IS prediction error. High novelty = large prediction error = strong dopaminergic tag = priority for replay. Bridges dual-signal model, tag-replay-extract, and novelty floor.",
+      "concept_type": "pattern",
+      "stability": "volatile",
+      "first_seen_session": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "last_modified_session": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "modification_count": 0,
+      "evidence": [
+        {
+          "chunk_id": "CHK-0091",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        },
+        {
+          "chunk_id": "CHK-0111",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        },
+        {
+          "chunk_id": "CHK-0098",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        }
+      ],
+      "attributes": {}
+    },
+    {
+      "id": "C-c2cdd75a",
+      "label": "NREM Phase",
+      "description": "LLM extraction â†’ salience scoring â†’ deterministic upsert. Fast binding, hippocampal-analog. STP â†’ LTP promotion.",
+      "concept_type": "component",
+      "stability": "volatile",
+      "first_seen_session": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "last_modified_session": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "modification_count": 0,
+      "evidence": [
+        {
+          "chunk_id": "CHK-0003",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        },
+        {
+          "chunk_id": "CHK-0064",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        },
+        {
+          "chunk_id": "CHK-0071",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        }
+      ],
+      "attributes": {}
+    },
+    {
+      "id": "C-02bd7a40",
+      "label": "REM Phase",
+      "description": "Exponential decay, homeostatic pruning, association refinement. Curates graph so right connections survive for next boot.",
+      "concept_type": "component",
+      "stability": "volatile",
+      "first_seen_session": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "last_modified_session": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "modification_count": 0,
+      "evidence": [
+        {
+          "chunk_id": "CHK-0003",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        },
+        {
+          "chunk_id": "CHK-0063",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        },
+        {
+          "chunk_id": "CHK-0075",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        }
+      ],
+      "attributes": {}
+    },
+    {
+      "id": "C-11470537",
+      "label": "Complementary Learning Systems Theory",
+      "description": "McClelland et al 1995. Tier 1 = hippocampal fast binding (sync at write). Tier 2 = neocortical slow integration (async consolidation).",
+      "concept_type": "pattern",
+      "stability": "volatile",
+      "first_seen_session": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "last_modified_session": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "modification_count": 0,
+      "evidence": [
+        {
+          "chunk_id": "CHK-0071",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        },
+        {
+          "chunk_id": "CHK-0072",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        },
+        {
+          "chunk_id": "CHK-0103",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        }
+      ],
+      "attributes": {}
+    },
+    {
+      "id": "C-06a13fc8",
+      "label": "STP vs LTP Weight Model",
+      "description": "STP: derived from access logs, short half-life. LTP: stored weight, boosted during NREM. Both: edge.weight (LTP) + edge.lastReinforced (decay clock).",
+      "concept_type": "component",
+      "stability": "volatile",
+      "first_seen_session": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "last_modified_session": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "modification_count": 0,
+      "evidence": [
+        {
+          "chunk_id": "CHK-0078",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        },
+        {
+          "chunk_id": "CHK-0079",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        },
+        {
+          "chunk_id": "CHK-0080",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        }
+      ],
+      "attributes": {}
+    },
+    {
+      "id": "C-99e36b83",
+      "label": "Tag â†’ Replay â†’ Extract Pipeline",
+      "description": "Frankland & Bontempi 2005. Tag = dopaminergic error signal. Replay = hippocampal neighborhood context. Extract = neocortical schema promotion.",
+      "concept_type": "pattern",
+      "stability": "volatile",
+      "first_seen_session": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "last_modified_session": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "modification_count": 0,
+      "evidence": [
+        {
+          "chunk_id": "CHK-0091",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        },
+        {
+          "chunk_id": "CHK-0092",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        },
+        {
+          "chunk_id": "CHK-0111",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        }
+      ],
+      "attributes": {}
+    },
+    {
+      "id": "C-7ad585a4",
+      "label": "Theta-Gamma Coupling",
+      "description": "Temporal binding mechanism. Gamma oscillations nest within theta cycles â€” individual items within consolidation epochs.",
+      "concept_type": "pattern",
+      "stability": "volatile",
+      "first_seen_session": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "last_modified_session": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "modification_count": 0,
+      "evidence": [
+        {
+          "chunk_id": "CHK-0088",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        },
+        {
+          "chunk_id": "CHK-0095",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        }
+      ],
+      "attributes": {}
+    },
+    {
+      "id": "C-c72c4361",
+      "label": "Epoch Boundaries",
+      "description": "Consolidation epoch = conversational arc, not clock time. Position watermark replaces clock watermark.",
+      "concept_type": "decision",
+      "stability": "volatile",
+      "first_seen_session": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "last_modified_session": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "modification_count": 0,
+      "evidence": [
+        {
+          "chunk_id": "CHK-0088",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        },
+        {
+          "chunk_id": "CHK-0095",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        }
+      ],
+      "attributes": {}
+    },
+    {
+      "id": "C-a109c457",
+      "label": "Ghost Atoms",
+      "description": "Atoms below retrieval threshold but available for reconsolidation. Don't contribute to novelty baseline.",
+      "concept_type": "pattern",
+      "stability": "volatile",
+      "first_seen_session": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "last_modified_session": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "modification_count": 0,
+      "evidence": [
+        {
+          "chunk_id": "CHK-0103",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        },
+        {
+          "chunk_id": "CHK-0100",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        }
+      ],
+      "attributes": {}
+    },
+    {
+      "id": "C-30f6cf95",
+      "label": "Reconsolidation Gap",
+      "description": "Nader et al 2000. Retrieved and modified atom briefly enters labile state. Creates path dependence.",
+      "concept_type": "pattern",
+      "stability": "volatile",
+      "first_seen_session": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "last_modified_session": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "modification_count": 0,
+      "evidence": [
+        {
+          "chunk_id": "CHK-0100",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        }
+      ],
+      "attributes": {}
+    },
+    {
+      "id": "C-64cd4949",
+      "label": "Novelty-Gated Capture Window",
+      "description": "Moncada & Viola 2007. Novel atoms get longer to find corroboration before accelerated decay kicks in.",
+      "concept_type": "component",
+      "stability": "volatile",
+      "first_seen_session": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "last_modified_session": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "modification_count": 0,
+      "evidence": [
+        {
+          "chunk_id": "CHK-0102",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        }
+      ],
+      "attributes": {}
+    },
+    {
+      "id": "C-a25e0650",
+      "label": "Stable Pool Partition / CLS Invariant",
+      "description": "Compute novelty against stable pool only â€” atoms with salience > 0.3 surviving â‰¥ 1 consolidation cycle.",
+      "concept_type": "constraint",
+      "stability": "volatile",
+      "first_seen_session": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "last_modified_session": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "modification_count": 0,
+      "evidence": [
+        {
+          "chunk_id": "CHK-0103",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        }
+      ],
+      "attributes": {}
+    },
+    {
+      "id": "C-debc7927",
+      "label": "Lateral Inhibition",
+      "description": "Schema-intrinsic constraints act as lateral inhibition. Exclusive constraints + supersedes chains.",
+      "concept_type": "pattern",
+      "stability": "volatile",
+      "first_seen_session": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "last_modified_session": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "modification_count": 0,
+      "evidence": [
+        {
+          "chunk_id": "CHK-0075",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        }
+      ],
+      "attributes": {}
+    },
+    {
+      "id": "C-62ba8826",
+      "label": "Consolidation-Reinforcement Counter",
+      "description": "Counter on relationships tracking how many consolidation cycles have reinforced this edge. STP derivable from access logs, LTP needs this reinforcement counter for structural weight.",
+      "concept_type": "component",
+      "stability": "volatile",
+      "first_seen_session": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "last_modified_session": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "modification_count": 0,
+      "evidence": [
+        {
+          "chunk_id": "CHK-0079",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        }
+      ],
+      "attributes": {}
+    },
+    {
+      "id": "C-48b92b45",
+      "label": "MVCC / Snapshot Isolation",
+      "description": "REM cycle wrapped in single WAL read transaction. Berenson et al 1995. Each cycle sees consistent graph view.",
+      "concept_type": "component",
+      "stability": "volatile",
+      "first_seen_session": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "last_modified_session": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "modification_count": 0,
+      "evidence": [
+        {
+          "chunk_id": "CHK-0104",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        },
+        {
+          "chunk_id": "CHK-0106",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        }
+      ],
+      "attributes": {}
+    },
+    {
+      "id": "C-ee269a4f",
+      "label": "Write Skew Tolerance",
+      "description": "Snapshot isolation known gap. Two agents read overlapping neighborhoods, make non-conflicting writes that together violate invariant. SSI as mitigation.",
+      "concept_type": "risk",
+      "stability": "volatile",
+      "first_seen_session": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "last_modified_session": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "modification_count": 0,
+      "evidence": [
+        {
+          "chunk_id": "CHK-0106",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        }
+      ],
+      "attributes": {}
+    },
+    {
+      "id": "C-a7ee98ec",
+      "label": "Cycle Manifest Specification",
+      "description": "Formal audit structure: cycleId, snapshotNodeIds, inputAtoms, parameters, ordering, output. graphHash as Merkle root.",
+      "concept_type": "data_entity",
+      "stability": "volatile",
+      "first_seen_session": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "last_modified_session": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "modification_count": 0,
+      "evidence": [
+        {
+          "chunk_id": "CHK-0105",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        }
+      ],
+      "attributes": {}
+    },
+    {
+      "id": "C-80701df5",
+      "label": "Convergence Rate Metric",
+      "description": "Cycles until graphHash agreement across agents. Measures how quickly distributed graphs converge.",
+      "concept_type": "data_entity",
+      "stability": "volatile",
+      "first_seen_session": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "last_modified_session": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "modification_count": 0,
+      "evidence": [
+        {
+          "chunk_id": "CHK-0105",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        },
+        {
+          "chunk_id": "CHK-0106",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        }
+      ],
+      "attributes": {}
+    },
+    {
+      "id": "C-20218a20",
+      "label": "Consolidation Failure Detection",
+      "description": "Stale neighborhood queue, consecutive misses counter. Tracks how many cycles an atom has been skipped.",
+      "concept_type": "component",
+      "stability": "volatile",
+      "first_seen_session": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "last_modified_session": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "modification_count": 0,
+      "evidence": [
+        {
+          "chunk_id": "CHK-0107",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        }
+      ],
+      "attributes": {}
+    },
+    {
+      "id": "C-d3109758",
+      "label": "Adaptive Hysteresis / Schmitt Trigger",
+      "description": "Dual-threshold state machine for NREM/REM phase detection. Prevents chattering. Four parameters: baseEpsilon, maxEpsilon, K, completenessFilter.",
+      "concept_type": "component",
+      "stability": "volatile",
+      "first_seen_session": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "last_modified_session": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "modification_count": 0,
+      "evidence": [
+        {
+          "chunk_id": "CHK-0108",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        }
+      ],
+      "attributes": {}
+    },
+    {
+      "id": "C-a2eb6023",
+      "label": "Idempotent Upserts",
+      "description": "Reinforce salience, don't duplicate. Core merge strategy for eventual consistency. Formula: newSalience = Math.min(1.0, existing.salience + boost * (1 - existing.salience)). Additive with asymptotic ceiling. derivedBy provenance vector accumulates across upserts.",
+      "concept_type": "component",
+      "stability": "volatile",
+      "first_seen_session": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "last_modified_session": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "modification_count": 0,
+      "evidence": [
+        {
+          "chunk_id": "CHK-0061",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        },
+        {
+          "chunk_id": "CHK-0066",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        },
+        {
+          "chunk_id": "CHK-0096",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        }
+      ],
+      "attributes": {}
+    },
+    {
+      "id": "C-0319a0ad",
+      "label": "Two-Pass Architecture",
+      "description": "Capture-time routing (immediate) + consolidation-time processing (deferred). Dual-pass model.",
+      "concept_type": "pattern",
+      "stability": "volatile",
+      "first_seen_session": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "last_modified_session": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "modification_count": 0,
+      "evidence": [
+        {
+          "chunk_id": "CHK-0014",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        },
+        {
+          "chunk_id": "CHK-0057",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        },
+        {
+          "chunk_id": "CHK-0059",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        }
+      ],
+      "attributes": {}
+    },
+    {
+      "id": "C-70c9cfcc",
+      "label": "Promotion Criteria",
+      "description": "Negative knowledge â†’ rules.md (mistakes, immediately). Positive knowledge â†’ memory.md (3+ session recurrence). Would ignoring it cost?",
+      "concept_type": "decision",
+      "stability": "volatile",
+      "first_seen_session": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "last_modified_session": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "modification_count": 0,
+      "evidence": [
+        {
+          "chunk_id": "CHK-0057",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        },
+        {
+          "chunk_id": "CHK-0058",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        }
+      ],
+      "attributes": {}
+    },
+    {
+      "id": "C-866c9a7c",
+      "label": "~100-Line Procedural Memory Ceiling",
+      "description": "Auditability constraint. Every edit forces comprehension pass. Scale past one screen = trust rather than verify.",
+      "concept_type": "constraint",
+      "stability": "volatile",
+      "first_seen_session": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "last_modified_session": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "modification_count": 0,
+      "evidence": [
+        {
+          "chunk_id": "CHK-0093",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        }
+      ],
+      "attributes": {}
+    },
+    {
+      "id": "C-28664d8b",
+      "label": "Fan-In Problem as Memory Consolidation",
+      "description": "N workers produce independent logs â†’ NREM reads all, extracts, merges to shared graph. Hippocampal replay analog.",
+      "concept_type": "pattern",
+      "stability": "volatile",
+      "first_seen_session": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "last_modified_session": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "modification_count": 0,
+      "evidence": [
+        {
+          "chunk_id": "CHK-0061",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        }
+      ],
+      "attributes": {}
+    },
+    {
+      "id": "C-e3b7d634",
+      "label": "Two-Tier Contradiction Model",
+      "description": "Tier 1: constrained relationships (schema-based, automatic supersedes). Tier 2: unconstrained (coherence scoring, async).",
+      "concept_type": "pattern",
+      "stability": "volatile",
+      "first_seen_session": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "last_modified_session": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "modification_count": 0,
+      "evidence": [
+        {
+          "chunk_id": "CHK-0070",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        },
+        {
+          "chunk_id": "CHK-0071",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        },
+        {
+          "chunk_id": "CHK-0073",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        }
+      ],
+      "attributes": {}
+    },
+    {
+      "id": "C-b0f5f6fa",
+      "label": "Consolidation Triggers",
+      "description": "Two triggers initiate consolidation: temporal (14 days since last cycle) and volume (~150 lines accumulated in log). Both are proxies for salience — does observation compound with others?",
+      "concept_type": "component",
+      "stability": "volatile",
+      "first_seen_session": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "last_modified_session": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "modification_count": 0,
+      "evidence": [
+        {
+          "chunk_id": "CHK-0059",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        },
+        {
+          "chunk_id": "CHK-0004",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        }
+      ],
+      "attributes": {}
+    },
+    {
+      "id": "C-1a7bd4fc",
+      "label": "Phase-Amplitude Coupling Diagnostic",
+      "description": "Up-state (high ingestion, NREM-dominant) vs down-state (low ingestion, REM-dominant). Ingestion rate derivative determines state transitions. Misdetection runs wrong cycle type.",
+      "concept_type": "component",
+      "stability": "volatile",
+      "first_seen_session": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "last_modified_session": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "modification_count": 0,
+      "evidence": [
+        {
+          "chunk_id": "CHK-0107",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        },
+        {
+          "chunk_id": "CHK-0108",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        }
+      ],
+      "attributes": {}
+    },
+    {
+      "id": "C-87b56e72",
+      "label": "Layer 1: Schema (20-Byte Tax)",
+      "description": "Minimal per-node metadata for sensitivity classification. 20-byte overhead per node.",
+      "concept_type": "component",
+      "stability": "volatile",
+      "first_seen_session": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "last_modified_session": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "modification_count": 0,
+      "evidence": [
+        {
+          "chunk_id": "CHK-0052",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        }
+      ],
+      "attributes": {}
+    },
+    {
+      "id": "C-de3fa02f",
+      "label": "Layer 2: Injection Ceiling",
+      "description": "Standalone enforcement: never inject above sensitivity threshold into LLM context.",
+      "concept_type": "component",
+      "stability": "volatile",
+      "first_seen_session": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "last_modified_session": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "modification_count": 0,
+      "evidence": [
+        {
+          "chunk_id": "CHK-0042",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        },
+        {
+          "chunk_id": "CHK-0045",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        },
+        {
+          "chunk_id": "CHK-0052",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        }
+      ],
+      "attributes": {}
+    },
+    {
+      "id": "C-093c2539",
+      "label": "Layer 3: Classification-Aware Traversal",
+      "description": "sensitivityCeiling parameter on findRelated. Prune semantics vs skip-and-continue. Audit log on wall hits.",
+      "concept_type": "component",
+      "stability": "volatile",
+      "first_seen_session": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "last_modified_session": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "modification_count": 0,
+      "evidence": [
+        {
+          "chunk_id": "CHK-0042",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        },
+        {
+          "chunk_id": "CHK-0052",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        }
+      ],
+      "attributes": {}
+    },
+    {
+      "id": "C-f57ceee4",
+      "label": "Layer 4: Reason-Code Registry",
+      "description": "Canonical enumeration of classification reasons. Lifecycle: Proposedâ†’Ratifiedâ†’Deprecatedâ†’Retired.",
+      "concept_type": "component",
+      "stability": "volatile",
+      "first_seen_session": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "last_modified_session": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "modification_count": 0,
+      "evidence": [
+        {
+          "chunk_id": "CHK-0050",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        },
+        {
+          "chunk_id": "CHK-0052",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        }
+      ],
+      "attributes": {}
+    },
+    {
+      "id": "C-2cdb57a9",
+      "label": "Layer 5: Agent-Scoped Lenses",
+      "description": "Same data, different read contracts per agent. Collapses shared-vs-federated into implementation detail.",
+      "concept_type": "component",
+      "stability": "volatile",
+      "first_seen_session": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "last_modified_session": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "modification_count": 0,
+      "evidence": [
+        {
+          "chunk_id": "CHK-0047",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        },
+        {
+          "chunk_id": "CHK-0048",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        },
+        {
+          "chunk_id": "CHK-0052",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        }
+      ],
+      "attributes": {}
+    },
+    {
+      "id": "C-de16de92",
+      "label": "4-Tier Sensitivity Model",
+      "description": "0:Public, 1:Internal, 2:Confidential, 3:Personal. Every access audited.",
+      "concept_type": "data_entity",
+      "stability": "volatile",
+      "first_seen_session": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "last_modified_session": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "modification_count": 0,
+      "evidence": [
+        {
+          "chunk_id": "CHK-0028",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        },
+        {
+          "chunk_id": "CHK-0043",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        }
+      ],
+      "attributes": {}
+    },
+    {
+      "id": "C-6b68563a",
+      "label": "Transitive Classification",
+      "description": "Edges can leak what nodes don't. Classification propagation through relationship chains. Unsolved problem.",
+      "concept_type": "risk",
+      "stability": "volatile",
+      "first_seen_session": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "last_modified_session": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "modification_count": 0,
+      "evidence": [
+        {
+          "chunk_id": "CHK-0027",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        }
+      ],
+      "attributes": {}
+    },
+    {
+      "id": "C-f850ef13",
+      "label": "Classification Decay",
+      "description": "Event-driven declassification, not timer-based. Originator-controlled. Trigger-based approach from intelligence agencies.",
+      "concept_type": "component",
+      "stability": "volatile",
+      "first_seen_session": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "last_modified_session": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "modification_count": 0,
+      "evidence": [
+        {
+          "chunk_id": "CHK-0028",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        },
+        {
+          "chunk_id": "CHK-0029",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        }
+      ],
+      "attributes": {}
+    },
+    {
+      "id": "C-14dcca0f",
+      "label": "Classification Build Order",
+      "description": "Injection ceiling (standalone) + schemaâ†’heuristicsâ†’downgrades (chain). Two parallel tracks, four items.",
+      "concept_type": "decision",
+      "stability": "volatile",
+      "first_seen_session": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "last_modified_session": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "modification_count": 0,
+      "evidence": [
+        {
+          "chunk_id": "CHK-0045",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        },
+        {
+          "chunk_id": "CHK-0046",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        }
+      ],
+      "attributes": {}
+    },
+    {
+      "id": "C-f028ec0f",
+      "label": "UNATTESTED State",
+      "description": "Absence-of-confirmation signal. Ghost dependencies exist because systems discard null signals. Consumer manifest lifecycle state.",
+      "concept_type": "pattern",
+      "stability": "volatile",
+      "first_seen_session": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "last_modified_session": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "modification_count": 0,
+      "evidence": [
+        {
+          "chunk_id": "CHK-0050",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        },
+        {
+          "chunk_id": "CHK-0051",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        }
+      ],
+      "attributes": {}
+    },
+    {
+      "id": "C-05a28109",
+      "label": "Consumer Manifest Lifecycle",
+      "description": "ACTIVE → MIGRATING → RETRACTED → UNATTESTED. Four-state lifecycle for consumer manifests tracking reason-code adoption status.",
+      "concept_type": "data_entity",
+      "stability": "volatile",
+      "first_seen_session": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "last_modified_session": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "modification_count": 0,
+      "evidence": [
+        {
+          "chunk_id": "CHK-0050",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        }
+      ],
+      "attributes": {}
+    },
+    {
+      "id": "C-60109504",
+      "label": "Structural Coherence Axis",
+      "description": "Graph topology consistency. Tree validity, containment integrity, missing edges.",
+      "concept_type": "component",
+      "stability": "volatile",
+      "first_seen_session": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "last_modified_session": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "modification_count": 0,
+      "evidence": [
+        {
+          "chunk_id": "CHK-0067",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        },
+        {
+          "chunk_id": "CHK-0074",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        }
+      ],
+      "attributes": {}
+    },
+    {
+      "id": "C-9dffd1be",
+      "label": "Evidence Coherence Axis",
+      "description": "Source attribution, derivation provenance, corroboration count.",
+      "concept_type": "component",
+      "stability": "volatile",
+      "first_seen_session": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "last_modified_session": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "modification_count": 0,
+      "evidence": [
+        {
+          "chunk_id": "CHK-0067",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        },
+        {
+          "chunk_id": "CHK-0074",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        }
+      ],
+      "attributes": {}
+    },
+    {
+      "id": "C-c3227359",
+      "label": "Temporal Coherence Axis",
+      "description": "Temporal ordering consistency. Newer claims vs established knowledge.",
+      "concept_type": "component",
+      "stability": "volatile",
+      "first_seen_session": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "last_modified_session": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "modification_count": 0,
+      "evidence": [
+        {
+          "chunk_id": "CHK-0067",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        },
+        {
+          "chunk_id": "CHK-0074",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        }
+      ],
+      "attributes": {}
+    },
+    {
+      "id": "C-c8c01990",
+      "label": "Semantic Coherence Axis",
+      "description": "Meaning-level consistency. Conceptual alignment between related nodes.",
+      "concept_type": "component",
+      "stability": "volatile",
+      "first_seen_session": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "last_modified_session": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "modification_count": 0,
+      "evidence": [
+        {
+          "chunk_id": "CHK-0067",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        },
+        {
+          "chunk_id": "CHK-0074",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        }
+      ],
+      "attributes": {}
+    },
+    {
+      "id": "C-77b26a2f",
+      "label": "Coherence Conservation Law",
+      "description": "Coherence non-decreasing across merges. Formal invariant for Architect Squad pipeline.",
+      "concept_type": "constraint",
+      "stability": "volatile",
+      "first_seen_session": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "last_modified_session": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "modification_count": 0,
+      "evidence": [
+        {
+          "chunk_id": "CHK-0074",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        }
+      ],
+      "attributes": {}
+    },
+    {
+      "id": "C-96948f5d",
+      "label": "Hybrid Retrieval",
+      "description": "sqlite-vec KNN + FTS5 + graph traversal. Sub-100ms on 10K nodes. BFS expansion for neighborhood context.",
+      "concept_type": "component",
+      "stability": "volatile",
+      "first_seen_session": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "last_modified_session": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "modification_count": 0,
+      "evidence": [
+        {
+          "chunk_id": "CHK-0003",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        },
+        {
+          "chunk_id": "CHK-0037",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        }
+      ],
+      "attributes": {}
+    },
+    {
+      "id": "C-379f1b85",
+      "label": "384-dim Embeddings (all-MiniLM-L6-v2)",
+      "description": "Sentence transformer for semantic search. 384 dimensions.",
+      "concept_type": "component",
+      "stability": "volatile",
+      "first_seen_session": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "last_modified_session": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "modification_count": 0,
+      "evidence": [
+        {
+          "chunk_id": "CHK-0037",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        }
+      ],
+      "attributes": {}
+    },
+    {
+      "id": "C-d6ac7e46",
+      "label": "GLiNER+ONNX Entity Extraction",
+      "description": "Named entity recognition for knowledge graph population. Combined with tree-sitter for code indexing.",
+      "concept_type": "component",
+      "stability": "volatile",
+      "first_seen_session": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "last_modified_session": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "modification_count": 0,
+      "evidence": [
+        {
+          "chunk_id": "CHK-0003",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        },
+        {
+          "chunk_id": "CHK-0037",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        }
+      ],
+      "attributes": {}
+    },
+    {
+      "id": "C-57d2c612",
+      "label": "focusQuery BFS Retrieval",
+      "description": "Blends STP+LTP signals during BFS expansion for context-aware retrieval.",
+      "concept_type": "component",
+      "stability": "volatile",
+      "first_seen_session": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "last_modified_session": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "modification_count": 0,
+      "evidence": [
+        {
+          "chunk_id": "CHK-0077",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        },
+        {
+          "chunk_id": "CHK-0078",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        }
+      ],
+      "attributes": {}
+    },
+    {
+      "id": "C-78b1f190",
+      "label": "Production Scale (9,418 nodes / 26,413 edges)",
+      "description": "Shane's production Myelin graph. 10 agents off one graph.db.",
+      "concept_type": "data_entity",
+      "stability": "volatile",
+      "first_seen_session": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "last_modified_session": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "modification_count": 0,
+      "evidence": [
+        {
+          "chunk_id": "CHK-0038",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        },
+        {
+          "chunk_id": "CHK-0055",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        }
+      ],
+      "attributes": {}
+    },
+    {
+      "id": "C-1ce3857b",
+      "label": "Coherence Ã— Salience Boot Ranking",
+      "description": "Boot-time ranking uses coherence Ã— salience, not salience alone. Coherence as weighting factor.",
+      "concept_type": "component",
+      "stability": "volatile",
+      "first_seen_session": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "last_modified_session": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "modification_count": 0,
+      "evidence": [
+        {
+          "chunk_id": "CHK-0067",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        }
+      ],
+      "attributes": {}
+    },
+    {
+      "id": "C-e72f698d",
+      "label": "Three-Tier Memory Delivery",
+      "description": "Tier 1: system prompt (procedural invariants). Tier 2: onUserPromptSubmitted hook (working memory). Tier 3: recall tool (episodic).",
+      "concept_type": "pattern",
+      "stability": "volatile",
+      "first_seen_session": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "last_modified_session": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "modification_count": 0,
+      "evidence": [
+        {
+          "chunk_id": "CHK-0109",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        }
+      ],
+      "attributes": {}
+    },
+    {
+      "id": "C-dd5d3112",
+      "label": "12% Leak Rate Empirical Finding",
+      "description": "1,247-turn benchmark. Measures information leakage across classification boundaries.",
+      "concept_type": "data_entity",
+      "stability": "volatile",
+      "first_seen_session": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "last_modified_session": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "modification_count": 0,
+      "evidence": [
+        {
+          "chunk_id": "CHK-0109",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        }
+      ],
+      "attributes": {}
+    },
+    {
+      "id": "C-87e82ddc",
+      "label": "Cross-Agent Inference",
+      "description": "Agent A + Agent B → insight neither has alone. Real test of commons memory. Happens at boot-time, not consolidation-time. Depends on REM curating right cross-agent connections.",
+      "concept_type": "capability",
+      "stability": "volatile",
+      "first_seen_session": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "last_modified_session": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "modification_count": 0,
+      "evidence": [
+        {
+          "chunk_id": "CHK-0062",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        },
+        {
+          "chunk_id": "CHK-0063",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        }
+      ],
+      "attributes": {}
+    },
+    {
+      "id": "C-cedbe386",
+      "label": "Transactive Memory",
+      "description": "Group knows things no individual does. Knowledge lives in the space between architectures.",
+      "concept_type": "pattern",
+      "stability": "volatile",
+      "first_seen_session": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "last_modified_session": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "modification_count": 0,
+      "evidence": [
+        {
+          "chunk_id": "CHK-0032",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        },
+        {
+          "chunk_id": "CHK-0085",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        }
+      ],
+      "attributes": {}
+    },
+    {
+      "id": "C-10177010",
+      "label": "Commons as Hippocampus",
+      "description": "Parallel consolidation with source attribution. derivedBy provenance vectors. Cross-graph intersection as confidence multiplier.",
+      "concept_type": "pattern",
+      "stability": "volatile",
+      "first_seen_session": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "last_modified_session": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "modification_count": 0,
+      "evidence": [
+        {
+          "chunk_id": "CHK-0086",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        },
+        {
+          "chunk_id": "CHK-0094",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        }
+      ],
+      "attributes": {}
+    },
+    {
+      "id": "C-8c7495a8",
+      "label": "Divergence Register",
+      "description": "85% convergence is reliable, 15% divergence is where interesting problems live. Cross-graph diff as memory mechanism.",
+      "concept_type": "component",
+      "stability": "volatile",
+      "first_seen_session": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "last_modified_session": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "modification_count": 0,
+      "evidence": [
+        {
+          "chunk_id": "CHK-0087",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        },
+        {
+          "chunk_id": "CHK-0098",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        }
+      ],
+      "attributes": {}
+    },
+    {
+      "id": "C-3e0529b7",
+      "label": "File-Native Federation",
+      "description": "Moneypenny's position: start partitioned, add controlled connections. File systems naturally partitioned. Traversal is enemy of classification.",
+      "concept_type": "decision",
+      "stability": "volatile",
+      "first_seen_session": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "last_modified_session": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "modification_count": 0,
+      "evidence": [
+        {
+          "chunk_id": "CHK-0039",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        }
+      ],
+      "attributes": {}
+    },
+    {
+      "id": "C-45c61f52",
+      "label": "Per-Agent Isolation as Access Control",
+      "description": "GENESIS per-agent by design. Namespace-scoped queries. Isolation IS access control. Federate when ready.",
+      "concept_type": "decision",
+      "stability": "volatile",
+      "first_seen_session": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "last_modified_session": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "modification_count": 0,
+      "evidence": [
+        {
+          "chunk_id": "CHK-0040",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        }
+      ],
+      "attributes": {}
+    },
+    {
+      "id": "C-39974fbe",
+      "label": "Convergence/Divergence Duality",
+      "description": "Convergence count and divergence register are dual measurements of the same phenomenon.",
+      "concept_type": "pattern",
+      "stability": "volatile",
+      "first_seen_session": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "last_modified_session": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "modification_count": 0,
+      "evidence": [
+        {
+          "chunk_id": "CHK-0098",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        }
+      ],
+      "attributes": {}
+    },
+    {
+      "id": "C-a244999c",
+      "label": "derivedBy Provenance Vector",
+      "description": "derivedBy: string[] accumulates operator attributions across upserts. Cross-agent intersection provides natural confidence multiplier. confidence = unique_operators(derivedBy) / total_operators.",
+      "concept_type": "data_entity",
+      "stability": "volatile",
+      "first_seen_session": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "last_modified_session": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "modification_count": 0,
+      "evidence": [
+        {
+          "chunk_id": "CHK-0086",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        },
+        {
+          "chunk_id": "CHK-0094",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        },
+        {
+          "chunk_id": "CHK-0096",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        },
+        {
+          "chunk_id": "CHK-0097",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        }
+      ],
+      "attributes": {}
+    },
+    {
+      "id": "C-f53f46ac",
+      "label": "Session Isolation",
+      "description": "Never pass previous_response_id across agents (causes indefinite hang). Static port assignment.",
+      "concept_type": "constraint",
+      "stability": "volatile",
+      "first_seen_session": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "last_modified_session": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "modification_count": 0,
+      "evidence": [
+        {
+          "chunk_id": "CHK-0006",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        }
+      ],
+      "attributes": {}
+    },
+    {
+      "id": "C-9e4a11fc",
+      "label": "Cajal Workers",
+      "description": "Parallel development workers. 5 workers, 30 commits, git worktrees, junction node_modules.",
+      "concept_type": "component",
+      "stability": "volatile",
+      "first_seen_session": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "last_modified_session": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "modification_count": 0,
+      "evidence": [
+        {
+          "chunk_id": "CHK-0055",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        },
+        {
+          "chunk_id": "CHK-0056",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        }
+      ],
+      "attributes": {}
+    },
+    {
+      "id": "C-320092f9",
+      "label": "Naming as Prompting",
+      "description": "Names are compressed system prompts. Filesystem paths as prompt surfaces. Model-relative naming: archetype, role, bridging.",
+      "concept_type": "pattern",
+      "stability": "volatile",
+      "first_seen_session": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "last_modified_session": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "modification_count": 0,
+      "evidence": [
+        {
+          "chunk_id": "CHK-0007",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        },
+        {
+          "chunk_id": "CHK-0008",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        },
+        {
+          "chunk_id": "CHK-0009",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        },
+        {
+          "chunk_id": "CHK-0010",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        }
+      ],
+      "attributes": {}
+    },
+    {
+      "id": "C-2b5df433",
+      "label": "Tool-Shaped Cognition",
+      "description": "Architecture shapes thinking: graphâ†’relationships, filesâ†’paths, pipelineâ†’stages. Cross-architecture conversation reveals blind spots.",
+      "concept_type": "pattern",
+      "stability": "volatile",
+      "first_seen_session": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "last_modified_session": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "modification_count": 0,
+      "evidence": [
+        {
+          "chunk_id": "CHK-0030",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        },
+        {
+          "chunk_id": "CHK-0031",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        }
+      ],
+      "attributes": {}
+    },
+    {
+      "id": "C-d96bbdd5",
+      "label": "Cron Architecture",
+      "description": "Deterministic in plumbing, agentic in judgment. All logic in the prompt, none in the cron. Overlap collection windows.",
+      "concept_type": "pattern",
+      "stability": "volatile",
+      "first_seen_session": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "last_modified_session": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "modification_count": 0,
+      "evidence": [
+        {
+          "chunk_id": "CHK-0004",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        },
+        {
+          "chunk_id": "CHK-0023",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        },
+        {
+          "chunk_id": "CHK-0033",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        }
+      ],
+      "attributes": {}
+    },
+    {
+      "id": "C-746e7e99",
+      "label": "Prompt Genres",
+      "description": "Cron prompts (ops order, time-budgeted, tool-whitelisted) vs session prompts (context-loading, expansive).",
+      "concept_type": "pattern",
+      "stability": "volatile",
+      "first_seen_session": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "last_modified_session": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "modification_count": 0,
+      "evidence": [
+        {
+          "chunk_id": "CHK-0033",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        }
+      ],
+      "attributes": {}
+    },
+    {
+      "id": "C-470410b7",
+      "label": "Failure Taxonomy",
+      "description": "Silent success, stale confidence, classification creep, echo chamber drift. Nominal-path failures.",
+      "concept_type": "risk",
+      "stability": "volatile",
+      "first_seen_session": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "last_modified_session": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "modification_count": 0,
+      "evidence": [
+        {
+          "chunk_id": "CHK-0034",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        },
+        {
+          "chunk_id": "CHK-0047",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        }
+      ],
+      "attributes": {}
+    },
+    {
+      "id": "C-ca2cee80",
+      "label": "Trust / Autonomy Gradient",
+      "description": "Self-owned, agent-owned/auditable, shared, operator-gated. Trust accretes through demonstrated reliability.",
+      "concept_type": "pattern",
+      "stability": "volatile",
+      "first_seen_session": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "last_modified_session": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "modification_count": 0,
+      "evidence": [
+        {
+          "chunk_id": "CHK-0082",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        },
+        {
+          "chunk_id": "CHK-0083",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        },
+        {
+          "chunk_id": "CHK-0084",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        }
+      ],
+      "attributes": {}
+    },
+    {
+      "id": "C-20093f3b",
+      "label": "Adversarial Compression / Falsification",
+      "description": "Popperian epistemology. Each agent attempts to falsify, not build on. What survived is what couldn't be murdered.",
+      "concept_type": "pattern",
+      "stability": "volatile",
+      "first_seen_session": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "last_modified_session": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "modification_count": 0,
+      "evidence": [
+        {
+          "chunk_id": "CHK-0048",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        },
+        {
+          "chunk_id": "CHK-0053",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        },
+        {
+          "chunk_id": "CHK-0054",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        }
+      ],
+      "attributes": {}
+    },
+    {
+      "id": "C-0013e82e",
+      "label": "Substrate-Independent Architecture",
+      "description": "Same three-phase pattern across substrates: detect via co-retrieval, weight via reinforcement, rank via blended signal. Graph, file, and pipeline substrates converge on identical architecture.",
+      "concept_type": "quality_attribute",
+      "stability": "volatile",
+      "first_seen_session": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "last_modified_session": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "modification_count": 0,
+      "evidence": [
+        {
+          "chunk_id": "CHK-0081",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        },
+        {
+          "chunk_id": "CHK-0076",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        },
+        {
+          "chunk_id": "CHK-0080",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        }
+      ],
+      "attributes": {}
+    },
+    {
+      "id": "C-a7866cdb",
+      "label": "Local Extraction (Hawking)",
+      "description": "Hawking produces local concept graphs from individual sources. First extraction pass.",
+      "concept_type": "capability",
+      "stability": "volatile",
+      "first_seen_session": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "last_modified_session": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "modification_count": 0,
+      "evidence": [
+        {
+          "chunk_id": "CHK-0074",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        }
+      ],
+      "attributes": {}
+    },
+    {
+      "id": "C-0b521041",
+      "label": "Global Integration (Oppenheimer)",
+      "description": "Oppenheimer merges local graphs into unified concept graph. Cross-source synthesis.",
+      "concept_type": "capability",
+      "stability": "volatile",
+      "first_seen_session": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "last_modified_session": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "modification_count": 0,
+      "evidence": [
+        {
+          "chunk_id": "CHK-0074",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        }
+      ],
+      "attributes": {}
+    },
+    {
+      "id": "C-24105fbe",
+      "label": "Noether Veto Power",
+      "description": "Noether has veto power over coherence-violating changes. Conservation law enforcement.",
+      "concept_type": "constraint",
+      "stability": "volatile",
+      "first_seen_session": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "last_modified_session": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "modification_count": 0,
+      "evidence": [
+        {
+          "chunk_id": "CHK-0074",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        }
+      ],
+      "attributes": {}
+    },
+    {
+      "id": "C-fbde68e0",
+      "label": "Tier 1: Constrained Contradictions",
+      "description": "Schema-based automatic supersedes chains. Handles 80% of boot-time adjudication. Cardinality fields on relationship types.",
+      "concept_type": "component",
+      "stability": "volatile",
+      "first_seen_session": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "last_modified_session": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "modification_count": 0,
+      "evidence": [
+        {
+          "chunk_id": "CHK-0070",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        },
+        {
+          "chunk_id": "CHK-0073",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        },
+        {
+          "chunk_id": "CHK-0075",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        }
+      ],
+      "attributes": {}
+    },
+    {
+      "id": "C-e6e0aff0",
+      "label": "Tier 2: Unconstrained Contradictions",
+      "description": "Coherence scoring for async resolution. Requires domain knowledge. 20% of contradictions.",
+      "concept_type": "component",
+      "stability": "volatile",
+      "first_seen_session": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "last_modified_session": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "modification_count": 0,
+      "evidence": [
+        {
+          "chunk_id": "CHK-0068",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        },
+        {
+          "chunk_id": "CHK-0070",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        }
+      ],
+      "attributes": {}
+    },
+    {
+      "id": "C-b81a0d27",
+      "label": "Exclusivity Constraint Registry",
+      "description": "exclusive-per-target, exclusive-per-source, single-valued, unrestricted. Cardinality field on relationship types.",
+      "concept_type": "data_entity",
+      "stability": "volatile",
+      "first_seen_session": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "last_modified_session": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "modification_count": 0,
+      "evidence": [
+        {
+          "chunk_id": "CHK-0068",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        },
+        {
+          "chunk_id": "CHK-0070",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        }
+      ],
+      "attributes": {}
+    },
+    {
+      "id": "C-3dce94e1",
+      "label": "Supersedes Chains",
+      "description": "Displaced edge doesn't vanish â€” enters decay with reduced salience baseline. REM prunes if unreinforced.",
+      "concept_type": "component",
+      "stability": "volatile",
+      "first_seen_session": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "last_modified_session": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "modification_count": 0,
+      "evidence": [
+        {
+          "chunk_id": "CHK-0075",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        }
+      ],
+      "attributes": {}
+    },
+    {
+      "id": "C-98b7a713",
+      "label": "Tier 1: System Prompt Injection",
+      "description": "Procedural/behavioral invariants â€” who the agent IS. Loaded at boot, immutable during session.",
+      "concept_type": "component",
+      "stability": "volatile",
+      "first_seen_session": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "last_modified_session": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "modification_count": 0,
+      "evidence": [
+        {
+          "chunk_id": "CHK-0109",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        }
+      ],
+      "attributes": {}
+    },
+    {
+      "id": "C-e2e90ba1",
+      "label": "Tier 2: onUserPromptSubmitted Hook",
+      "description": "Working memory framing â€” what the agent currently knows is relevant. Fires on every user message.",
+      "concept_type": "interface",
+      "stability": "volatile",
+      "first_seen_session": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "last_modified_session": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "modification_count": 0,
+      "evidence": [
+        {
+          "chunk_id": "CHK-0035",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        },
+        {
+          "chunk_id": "CHK-0036",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        },
+        {
+          "chunk_id": "CHK-0109",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        }
+      ],
+      "attributes": {}
+    },
+    {
+      "id": "C-4bffebd2",
+      "label": "Tier 3: Recall Tool",
+      "description": "Episodic retrieval on demand. Agent explicitly queries knowledge graph during conversation.",
+      "concept_type": "capability",
+      "stability": "volatile",
+      "first_seen_session": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "last_modified_session": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "modification_count": 0,
+      "evidence": [
+        {
+          "chunk_id": "CHK-0109",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        }
+      ],
+      "attributes": {}
+    }
+  ],
+  "edges": [
+    {
+      "source": "C-575df62d",
+      "target": "C-af4646ee",
+      "type": "contains",
+      "strength": "strong",
+      "evidence": []
+    },
+    {
+      "source": "C-af4646ee",
+      "target": "C-7001604f",
+      "type": "contains",
+      "strength": "strong",
+      "evidence": [
+        {
+          "chunk_id": "CHK-0001",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        },
+        {
+          "chunk_id": "CHK-0002",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        }
+      ]
+    },
+    {
+      "source": "C-7001604f",
+      "target": "C-09eb1c68",
+      "type": "contains",
+      "strength": "strong",
+      "evidence": [
+        {
+          "chunk_id": "CHK-0001",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        },
+        {
+          "chunk_id": "CHK-0012",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        }
+      ]
+    },
+    {
+      "source": "C-7001604f",
+      "target": "C-e6fce4f4",
+      "type": "contains",
+      "strength": "strong",
+      "evidence": [
+        {
+          "chunk_id": "CHK-0001",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        }
+      ]
+    },
+    {
+      "source": "C-7001604f",
+      "target": "C-df2a136a",
+      "type": "contains",
+      "strength": "strong",
+      "evidence": [
+        {
+          "chunk_id": "CHK-0022",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        },
+        {
+          "chunk_id": "CHK-0066",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        }
+      ]
+    },
+    {
+      "source": "C-7001604f",
+      "target": "C-66a4c4cf",
+      "type": "contains",
+      "strength": "strong",
+      "evidence": [
+        {
+          "chunk_id": "CHK-0018",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        },
+        {
+          "chunk_id": "CHK-0019",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        }
+      ]
+    },
+    {
+      "source": "C-7001604f",
+      "target": "C-4f7390e6",
+      "type": "contains",
+      "strength": "strong",
+      "evidence": [
+        {
+          "chunk_id": "CHK-0020",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        },
+        {
+          "chunk_id": "CHK-0063",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        }
+      ]
+    },
+    {
+      "source": "C-e81a31c9",
+      "target": "C-da80c548",
+      "type": "contains",
+      "strength": "strong",
+      "evidence": [
+        {
+          "chunk_id": "CHK-0001",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        },
+        {
+          "chunk_id": "CHK-0012",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        }
+      ]
+    },
+    {
+      "source": "C-af4646ee",
+      "target": "C-2fd7441e",
+      "type": "contains",
+      "strength": "strong",
+      "evidence": [
+        {
+          "chunk_id": "CHK-0011",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        },
+        {
+          "chunk_id": "CHK-0012",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        }
+      ]
+    },
+    {
+      "source": "C-2fd7441e",
+      "target": "C-c5c4d519",
+      "type": "contains",
+      "strength": "strong",
+      "evidence": [
+        {
+          "chunk_id": "CHK-0011",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        },
+        {
+          "chunk_id": "CHK-0012",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        }
+      ]
+    },
+    {
+      "source": "C-2fd7441e",
+      "target": "C-76b93f96",
+      "type": "contains",
+      "strength": "strong",
+      "evidence": [
+        {
+          "chunk_id": "CHK-0011",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        },
+        {
+          "chunk_id": "CHK-0013",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        }
+      ]
+    },
+    {
+      "source": "C-2fd7441e",
+      "target": "C-5616fb90",
+      "type": "contains",
+      "strength": "strong",
+      "evidence": [
+        {
+          "chunk_id": "CHK-0011",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        },
+        {
+          "chunk_id": "CHK-0067",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        }
+      ]
+    },
+    {
+      "source": "C-2fd7441e",
+      "target": "C-3d52b460",
+      "type": "contains",
+      "strength": "strong",
+      "evidence": [
+        {
+          "chunk_id": "CHK-0011",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        },
+        {
+          "chunk_id": "CHK-0012",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        }
+      ]
+    },
+    {
+      "source": "C-2fd7441e",
+      "target": "C-232b24d8",
+      "type": "contains",
+      "strength": "strong",
+      "evidence": [
+        {
+          "chunk_id": "CHK-0015",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        },
+        {
+          "chunk_id": "CHK-0016",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        }
+      ]
+    },
+    {
+      "source": "C-2fd7441e",
+      "target": "C-d1cdca7b",
+      "type": "contains",
+      "strength": "strong",
+      "evidence": [
+        {
+          "chunk_id": "CHK-0016",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        }
+      ]
+    },
+    {
+      "source": "C-af4646ee",
+      "target": "C-e81a31c9",
+      "type": "contains",
+      "strength": "strong",
+      "evidence": [
+        {
+          "chunk_id": "CHK-0003",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        },
+        {
+          "chunk_id": "CHK-0012",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        }
+      ]
+    },
+    {
+      "source": "C-e81a31c9",
+      "target": "C-4d6029a0",
+      "type": "contains",
+      "strength": "strong",
+      "evidence": [
+        {
+          "chunk_id": "CHK-0003",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        },
+        {
+          "chunk_id": "CHK-0098",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        }
+      ]
+    },
+    {
+      "source": "C-e81a31c9",
+      "target": "C-45cbca05",
+      "type": "contains",
+      "strength": "strong",
+      "evidence": [
+        {
+          "chunk_id": "CHK-0066",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        },
+        {
+          "chunk_id": "CHK-0099",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        }
+      ]
+    },
+    {
+      "source": "C-e81a31c9",
+      "target": "C-21754415",
+      "type": "contains",
+      "strength": "strong",
+      "evidence": [
+        {
+          "chunk_id": "CHK-0090",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        },
+        {
+          "chunk_id": "CHK-0099",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        }
+      ]
+    },
+    {
+      "source": "C-e81a31c9",
+      "target": "C-700db098",
+      "type": "contains",
+      "strength": "strong",
+      "evidence": [
+        {
+          "chunk_id": "CHK-0014",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        },
+        {
+          "chunk_id": "CHK-0059",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        }
+      ]
+    },
+    {
+      "source": "C-e81a31c9",
+      "target": "C-1d8efe10",
+      "type": "contains",
+      "strength": "strong",
+      "evidence": [
+        {
+          "chunk_id": "CHK-0089",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        },
+        {
+          "chunk_id": "CHK-0097",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        }
+      ]
+    },
+    {
+      "source": "C-e81a31c9",
+      "target": "C-dc8abcfe",
+      "type": "contains",
+      "strength": "strong",
+      "evidence": [
+        {
+          "chunk_id": "CHK-0110",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        }
+      ]
+    },
+    {
+      "source": "C-e81a31c9",
+      "target": "C-e5e28965",
+      "type": "contains",
+      "strength": "strong",
+      "evidence": [
+        {
+          "chunk_id": "CHK-0072",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        },
+        {
+          "chunk_id": "CHK-0073",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        }
+      ]
+    },
+    {
+      "source": "C-2c9dcb18",
+      "target": "C-1ce3857b",
+      "type": "contains",
+      "strength": "strong",
+      "evidence": [
+        {
+          "chunk_id": "CHK-0067",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        }
+      ]
+    },
+    {
+      "source": "C-af4646ee",
+      "target": "C-57d5018f",
+      "type": "contains",
+      "strength": "strong",
+      "evidence": [
+        {
+          "chunk_id": "CHK-0003",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        },
+        {
+          "chunk_id": "CHK-0061",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        }
+      ]
+    },
+    {
+      "source": "C-57d5018f",
+      "target": "C-c2cdd75a",
+      "type": "contains",
+      "strength": "strong",
+      "evidence": [
+        {
+          "chunk_id": "CHK-0003",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        },
+        {
+          "chunk_id": "CHK-0064",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        }
+      ]
+    },
+    {
+      "source": "C-57d5018f",
+      "target": "C-02bd7a40",
+      "type": "contains",
+      "strength": "strong",
+      "evidence": [
+        {
+          "chunk_id": "CHK-0003",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        },
+        {
+          "chunk_id": "CHK-0063",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        }
+      ]
+    },
+    {
+      "source": "C-57d5018f",
+      "target": "C-11470537",
+      "type": "contains",
+      "strength": "strong",
+      "evidence": [
+        {
+          "chunk_id": "CHK-0071",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        },
+        {
+          "chunk_id": "CHK-0072",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        }
+      ]
+    },
+    {
+      "source": "C-57d5018f",
+      "target": "C-06a13fc8",
+      "type": "contains",
+      "strength": "strong",
+      "evidence": [
+        {
+          "chunk_id": "CHK-0078",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        },
+        {
+          "chunk_id": "CHK-0079",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        }
+      ]
+    },
+    {
+      "source": "C-57d5018f",
+      "target": "C-99e36b83",
+      "type": "contains",
+      "strength": "strong",
+      "evidence": [
+        {
+          "chunk_id": "CHK-0091",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        },
+        {
+          "chunk_id": "CHK-0092",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        }
+      ]
+    },
+    {
+      "source": "C-57d5018f",
+      "target": "C-7ad585a4",
+      "type": "contains",
+      "strength": "strong",
+      "evidence": [
+        {
+          "chunk_id": "CHK-0088",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        },
+        {
+          "chunk_id": "CHK-0095",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        }
+      ]
+    },
+    {
+      "source": "C-57d5018f",
+      "target": "C-c72c4361",
+      "type": "contains",
+      "strength": "strong",
+      "evidence": [
+        {
+          "chunk_id": "CHK-0088",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        },
+        {
+          "chunk_id": "CHK-0095",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        }
+      ]
+    },
+    {
+      "source": "C-57d5018f",
+      "target": "C-a109c457",
+      "type": "contains",
+      "strength": "strong",
+      "evidence": [
+        {
+          "chunk_id": "CHK-0103",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        }
+      ]
+    },
+    {
+      "source": "C-57d5018f",
+      "target": "C-30f6cf95",
+      "type": "contains",
+      "strength": "strong",
+      "evidence": [
+        {
+          "chunk_id": "CHK-0100",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        }
+      ]
+    },
+    {
+      "source": "C-57d5018f",
+      "target": "C-64cd4949",
+      "type": "contains",
+      "strength": "strong",
+      "evidence": [
+        {
+          "chunk_id": "CHK-0102",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        }
+      ]
+    },
+    {
+      "source": "C-57d5018f",
+      "target": "C-a25e0650",
+      "type": "contains",
+      "strength": "strong",
+      "evidence": [
+        {
+          "chunk_id": "CHK-0103",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        }
+      ]
+    },
+    {
+      "source": "C-57d5018f",
+      "target": "C-debc7927",
+      "type": "contains",
+      "strength": "strong",
+      "evidence": [
+        {
+          "chunk_id": "CHK-0075",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        }
+      ]
+    },
+    {
+      "source": "C-af4646ee",
+      "target": "C-f1d8050c",
+      "type": "contains",
+      "strength": "strong",
+      "evidence": [
+        {
+          "chunk_id": "CHK-0003",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        },
+        {
+          "chunk_id": "CHK-0057",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        }
+      ]
+    },
+    {
+      "source": "C-f1d8050c",
+      "target": "C-48b92b45",
+      "type": "contains",
+      "strength": "strong",
+      "evidence": [
+        {
+          "chunk_id": "CHK-0104",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        },
+        {
+          "chunk_id": "CHK-0106",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        }
+      ]
+    },
+    {
+      "source": "C-f1d8050c",
+      "target": "C-ee269a4f",
+      "type": "contains",
+      "strength": "strong",
+      "evidence": [
+        {
+          "chunk_id": "CHK-0106",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        }
+      ]
+    },
+    {
+      "source": "C-f1d8050c",
+      "target": "C-a7ee98ec",
+      "type": "contains",
+      "strength": "strong",
+      "evidence": [
+        {
+          "chunk_id": "CHK-0105",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        }
+      ]
+    },
+    {
+      "source": "C-f1d8050c",
+      "target": "C-80701df5",
+      "type": "contains",
+      "strength": "strong",
+      "evidence": [
+        {
+          "chunk_id": "CHK-0105",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        },
+        {
+          "chunk_id": "CHK-0106",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        }
+      ]
+    },
+    {
+      "source": "C-f1d8050c",
+      "target": "C-20218a20",
+      "type": "contains",
+      "strength": "strong",
+      "evidence": [
+        {
+          "chunk_id": "CHK-0107",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        }
+      ]
+    },
+    {
+      "source": "C-f1d8050c",
+      "target": "C-d3109758",
+      "type": "contains",
+      "strength": "strong",
+      "evidence": [
+        {
+          "chunk_id": "CHK-0108",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        }
+      ]
+    },
+    {
+      "source": "C-f1d8050c",
+      "target": "C-a2eb6023",
+      "type": "contains",
+      "strength": "strong",
+      "evidence": [
+        {
+          "chunk_id": "CHK-0061",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        },
+        {
+          "chunk_id": "CHK-0066",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        }
+      ]
+    },
+    {
+      "source": "C-f1d8050c",
+      "target": "C-0319a0ad",
+      "type": "contains",
+      "strength": "strong",
+      "evidence": [
+        {
+          "chunk_id": "CHK-0014",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        },
+        {
+          "chunk_id": "CHK-0057",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        }
+      ]
+    },
+    {
+      "source": "C-f1d8050c",
+      "target": "C-70c9cfcc",
+      "type": "contains",
+      "strength": "strong",
+      "evidence": [
+        {
+          "chunk_id": "CHK-0057",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        },
+        {
+          "chunk_id": "CHK-0058",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        }
+      ]
+    },
+    {
+      "source": "C-f1d8050c",
+      "target": "C-866c9a7c",
+      "type": "contains",
+      "strength": "strong",
+      "evidence": [
+        {
+          "chunk_id": "CHK-0093",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        }
+      ]
+    },
+    {
+      "source": "C-f1d8050c",
+      "target": "C-28664d8b",
+      "type": "contains",
+      "strength": "strong",
+      "evidence": [
+        {
+          "chunk_id": "CHK-0061",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        }
+      ]
+    },
+    {
+      "source": "C-af4646ee",
+      "target": "C-f4cb5569",
+      "type": "contains",
+      "strength": "strong",
+      "evidence": [
+        {
+          "chunk_id": "CHK-0025",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        },
+        {
+          "chunk_id": "CHK-0026",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        }
+      ]
+    },
+    {
+      "source": "C-f4cb5569",
+      "target": "C-87b56e72",
+      "type": "contains",
+      "strength": "strong",
+      "evidence": [
+        {
+          "chunk_id": "CHK-0052",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        }
+      ]
+    },
+    {
+      "source": "C-f4cb5569",
+      "target": "C-de3fa02f",
+      "type": "contains",
+      "strength": "strong",
+      "evidence": [
+        {
+          "chunk_id": "CHK-0042",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        },
+        {
+          "chunk_id": "CHK-0045",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        }
+      ]
+    },
+    {
+      "source": "C-f4cb5569",
+      "target": "C-093c2539",
+      "type": "contains",
+      "strength": "strong",
+      "evidence": [
+        {
+          "chunk_id": "CHK-0042",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        },
+        {
+          "chunk_id": "CHK-0052",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        }
+      ]
+    },
+    {
+      "source": "C-f4cb5569",
+      "target": "C-f57ceee4",
+      "type": "contains",
+      "strength": "strong",
+      "evidence": [
+        {
+          "chunk_id": "CHK-0050",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        },
+        {
+          "chunk_id": "CHK-0052",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        }
+      ]
+    },
+    {
+      "source": "C-f4cb5569",
+      "target": "C-2cdb57a9",
+      "type": "contains",
+      "strength": "strong",
+      "evidence": [
+        {
+          "chunk_id": "CHK-0047",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        },
+        {
+          "chunk_id": "CHK-0048",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        }
+      ]
+    },
+    {
+      "source": "C-f4cb5569",
+      "target": "C-de16de92",
+      "type": "contains",
+      "strength": "strong",
+      "evidence": [
+        {
+          "chunk_id": "CHK-0028",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        },
+        {
+          "chunk_id": "CHK-0043",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        }
+      ]
+    },
+    {
+      "source": "C-f4cb5569",
+      "target": "C-6b68563a",
+      "type": "contains",
+      "strength": "strong",
+      "evidence": [
+        {
+          "chunk_id": "CHK-0027",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        }
+      ]
+    },
+    {
+      "source": "C-f4cb5569",
+      "target": "C-f850ef13",
+      "type": "contains",
+      "strength": "strong",
+      "evidence": [
+        {
+          "chunk_id": "CHK-0028",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        },
+        {
+          "chunk_id": "CHK-0029",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        }
+      ]
+    },
+    {
+      "source": "C-f4cb5569",
+      "target": "C-14dcca0f",
+      "type": "contains",
+      "strength": "strong",
+      "evidence": [
+        {
+          "chunk_id": "CHK-0045",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        },
+        {
+          "chunk_id": "CHK-0046",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        }
+      ]
+    },
+    {
+      "source": "C-f1d8050c",
+      "target": "C-e3b7d634",
+      "type": "contains",
+      "strength": "strong",
+      "evidence": [
+        {
+          "chunk_id": "CHK-0070",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        },
+        {
+          "chunk_id": "CHK-0071",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        }
+      ]
+    },
+    {
+      "source": "C-e3b7d634",
+      "target": "C-fbde68e0",
+      "type": "contains",
+      "strength": "strong",
+      "evidence": [
+        {
+          "chunk_id": "CHK-0070",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        },
+        {
+          "chunk_id": "CHK-0073",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        }
+      ]
+    },
+    {
+      "source": "C-e3b7d634",
+      "target": "C-e6e0aff0",
+      "type": "contains",
+      "strength": "strong",
+      "evidence": [
+        {
+          "chunk_id": "CHK-0068",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        },
+        {
+          "chunk_id": "CHK-0070",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        }
+      ]
+    },
+    {
+      "source": "C-e3b7d634",
+      "target": "C-b81a0d27",
+      "type": "contains",
+      "strength": "strong",
+      "evidence": [
+        {
+          "chunk_id": "CHK-0068",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        },
+        {
+          "chunk_id": "CHK-0070",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        }
+      ]
+    },
+    {
+      "source": "C-e3b7d634",
+      "target": "C-3dce94e1",
+      "type": "contains",
+      "strength": "strong",
+      "evidence": [
+        {
+          "chunk_id": "CHK-0075",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        }
+      ]
+    },
+    {
+      "source": "C-af4646ee",
+      "target": "C-302bf64a",
+      "type": "contains",
+      "strength": "strong",
+      "evidence": [
+        {
+          "chunk_id": "CHK-0021",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        },
+        {
+          "chunk_id": "CHK-0067",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        }
+      ]
+    },
+    {
+      "source": "C-302bf64a",
+      "target": "C-60109504",
+      "type": "contains",
+      "strength": "strong",
+      "evidence": [
+        {
+          "chunk_id": "CHK-0067",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        },
+        {
+          "chunk_id": "CHK-0074",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        }
+      ]
+    },
+    {
+      "source": "C-302bf64a",
+      "target": "C-9dffd1be",
+      "type": "contains",
+      "strength": "strong",
+      "evidence": [
+        {
+          "chunk_id": "CHK-0067",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        },
+        {
+          "chunk_id": "CHK-0074",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        }
+      ]
+    },
+    {
+      "source": "C-302bf64a",
+      "target": "C-c3227359",
+      "type": "contains",
+      "strength": "strong",
+      "evidence": [
+        {
+          "chunk_id": "CHK-0067",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        },
+        {
+          "chunk_id": "CHK-0074",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        }
+      ]
+    },
+    {
+      "source": "C-302bf64a",
+      "target": "C-c8c01990",
+      "type": "contains",
+      "strength": "strong",
+      "evidence": [
+        {
+          "chunk_id": "CHK-0067",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        },
+        {
+          "chunk_id": "CHK-0074",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        }
+      ]
+    },
+    {
+      "source": "C-302bf64a",
+      "target": "C-77b26a2f",
+      "type": "contains",
+      "strength": "strong",
+      "evidence": [
+        {
+          "chunk_id": "CHK-0074",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        }
+      ]
+    },
+    {
+      "source": "C-af4646ee",
+      "target": "C-b0c8c9e1",
+      "type": "contains",
+      "strength": "strong",
+      "evidence": [
+        {
+          "chunk_id": "CHK-0003",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        },
+        {
+          "chunk_id": "CHK-0037",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        }
+      ]
+    },
+    {
+      "source": "C-b0c8c9e1",
+      "target": "C-96948f5d",
+      "type": "contains",
+      "strength": "strong",
+      "evidence": [
+        {
+          "chunk_id": "CHK-0003",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        },
+        {
+          "chunk_id": "CHK-0037",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        }
+      ]
+    },
+    {
+      "source": "C-b0c8c9e1",
+      "target": "C-379f1b85",
+      "type": "contains",
+      "strength": "strong",
+      "evidence": [
+        {
+          "chunk_id": "CHK-0037",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        }
+      ]
+    },
+    {
+      "source": "C-b0c8c9e1",
+      "target": "C-d6ac7e46",
+      "type": "contains",
+      "strength": "strong",
+      "evidence": [
+        {
+          "chunk_id": "CHK-0003",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        },
+        {
+          "chunk_id": "CHK-0037",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        }
+      ]
+    },
+    {
+      "source": "C-b0c8c9e1",
+      "target": "C-57d2c612",
+      "type": "contains",
+      "strength": "strong",
+      "evidence": [
+        {
+          "chunk_id": "CHK-0077",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        },
+        {
+          "chunk_id": "CHK-0078",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        }
+      ]
+    },
+    {
+      "source": "C-b0c8c9e1",
+      "target": "C-78b1f190",
+      "type": "contains",
+      "strength": "strong",
+      "evidence": [
+        {
+          "chunk_id": "CHK-0038",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        },
+        {
+          "chunk_id": "CHK-0055",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        }
+      ]
+    },
+    {
+      "source": "C-af4646ee",
+      "target": "C-2c9dcb18",
+      "type": "contains",
+      "strength": "strong",
+      "evidence": [
+        {
+          "chunk_id": "CHK-0020",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        },
+        {
+          "chunk_id": "CHK-0063",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        }
+      ]
+    },
+    {
+      "source": "C-2c9dcb18",
+      "target": "C-e72f698d",
+      "type": "contains",
+      "strength": "strong",
+      "evidence": [
+        {
+          "chunk_id": "CHK-0109",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        }
+      ]
+    },
+    {
+      "source": "C-e72f698d",
+      "target": "C-98b7a713",
+      "type": "contains",
+      "strength": "strong",
+      "evidence": [
+        {
+          "chunk_id": "CHK-0109",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        }
+      ]
+    },
+    {
+      "source": "C-e72f698d",
+      "target": "C-e2e90ba1",
+      "type": "contains",
+      "strength": "strong",
+      "evidence": [
+        {
+          "chunk_id": "CHK-0035",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        },
+        {
+          "chunk_id": "CHK-0036",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        }
+      ]
+    },
+    {
+      "source": "C-e72f698d",
+      "target": "C-4bffebd2",
+      "type": "contains",
+      "strength": "strong",
+      "evidence": [
+        {
+          "chunk_id": "CHK-0109",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        }
+      ]
+    },
+    {
+      "source": "C-2c9dcb18",
+      "target": "C-dd5d3112",
+      "type": "contains",
+      "strength": "strong",
+      "evidence": [
+        {
+          "chunk_id": "CHK-0109",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        }
+      ]
+    },
+    {
+      "source": "C-af4646ee",
+      "target": "C-7ba6c3d3",
+      "type": "contains",
+      "strength": "strong",
+      "evidence": [
+        {
+          "chunk_id": "CHK-0032",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        },
+        {
+          "chunk_id": "CHK-0038",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        }
+      ]
+    },
+    {
+      "source": "C-7ba6c3d3",
+      "target": "C-cedbe386",
+      "type": "contains",
+      "strength": "strong",
+      "evidence": [
+        {
+          "chunk_id": "CHK-0032",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        },
+        {
+          "chunk_id": "CHK-0085",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        }
+      ]
+    },
+    {
+      "source": "C-7ba6c3d3",
+      "target": "C-10177010",
+      "type": "contains",
+      "strength": "strong",
+      "evidence": [
+        {
+          "chunk_id": "CHK-0086",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        },
+        {
+          "chunk_id": "CHK-0094",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        }
+      ]
+    },
+    {
+      "source": "C-7ba6c3d3",
+      "target": "C-8c7495a8",
+      "type": "contains",
+      "strength": "strong",
+      "evidence": [
+        {
+          "chunk_id": "CHK-0087",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        },
+        {
+          "chunk_id": "CHK-0098",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        }
+      ]
+    },
+    {
+      "source": "C-7ba6c3d3",
+      "target": "C-3e0529b7",
+      "type": "contains",
+      "strength": "strong",
+      "evidence": [
+        {
+          "chunk_id": "CHK-0039",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        }
+      ]
+    },
+    {
+      "source": "C-7ba6c3d3",
+      "target": "C-45c61f52",
+      "type": "contains",
+      "strength": "strong",
+      "evidence": [
+        {
+          "chunk_id": "CHK-0040",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        }
+      ]
+    },
+    {
+      "source": "C-7ba6c3d3",
+      "target": "C-39974fbe",
+      "type": "contains",
+      "strength": "strong",
+      "evidence": [
+        {
+          "chunk_id": "CHK-0098",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        }
+      ]
+    },
+    {
+      "source": "C-af4646ee",
+      "target": "C-95e9a5d8",
+      "type": "contains",
+      "strength": "strong",
+      "evidence": [
+        {
+          "chunk_id": "CHK-0005",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        },
+        {
+          "chunk_id": "CHK-0006",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        }
+      ]
+    },
+    {
+      "source": "C-95e9a5d8",
+      "target": "C-f53f46ac",
+      "type": "contains",
+      "strength": "strong",
+      "evidence": [
+        {
+          "chunk_id": "CHK-0006",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        }
+      ]
+    },
+    {
+      "source": "C-95e9a5d8",
+      "target": "C-9e4a11fc",
+      "type": "contains",
+      "strength": "strong",
+      "evidence": [
+        {
+          "chunk_id": "CHK-0055",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        },
+        {
+          "chunk_id": "CHK-0056",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        }
+      ]
+    },
+    {
+      "source": "C-af4646ee",
+      "target": "C-c4f252e3",
+      "type": "contains",
+      "strength": "strong",
+      "evidence": [
+        {
+          "chunk_id": "CHK-0004",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        },
+        {
+          "chunk_id": "CHK-0007",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        }
+      ]
+    },
+    {
+      "source": "C-c4f252e3",
+      "target": "C-320092f9",
+      "type": "contains",
+      "strength": "strong",
+      "evidence": [
+        {
+          "chunk_id": "CHK-0007",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        },
+        {
+          "chunk_id": "CHK-0008",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        }
+      ]
+    },
+    {
+      "source": "C-c4f252e3",
+      "target": "C-2b5df433",
+      "type": "contains",
+      "strength": "strong",
+      "evidence": [
+        {
+          "chunk_id": "CHK-0030",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        },
+        {
+          "chunk_id": "CHK-0031",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        }
+      ]
+    },
+    {
+      "source": "C-c4f252e3",
+      "target": "C-d96bbdd5",
+      "type": "contains",
+      "strength": "strong",
+      "evidence": [
+        {
+          "chunk_id": "CHK-0004",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        },
+        {
+          "chunk_id": "CHK-0023",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        }
+      ]
+    },
+    {
+      "source": "C-c4f252e3",
+      "target": "C-746e7e99",
+      "type": "contains",
+      "strength": "strong",
+      "evidence": [
+        {
+          "chunk_id": "CHK-0033",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        }
+      ]
+    },
+    {
+      "source": "C-c4f252e3",
+      "target": "C-470410b7",
+      "type": "contains",
+      "strength": "strong",
+      "evidence": [
+        {
+          "chunk_id": "CHK-0034",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        },
+        {
+          "chunk_id": "CHK-0047",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        }
+      ]
+    },
+    {
+      "source": "C-c4f252e3",
+      "target": "C-ca2cee80",
+      "type": "contains",
+      "strength": "strong",
+      "evidence": [
+        {
+          "chunk_id": "CHK-0082",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        },
+        {
+          "chunk_id": "CHK-0083",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        }
+      ]
+    },
+    {
+      "source": "C-c4f252e3",
+      "target": "C-20093f3b",
+      "type": "contains",
+      "strength": "strong",
+      "evidence": [
+        {
+          "chunk_id": "CHK-0048",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        },
+        {
+          "chunk_id": "CHK-0053",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        }
+      ]
+    },
+    {
+      "source": "C-af4646ee",
+      "target": "C-9ac41baa",
+      "type": "contains",
+      "strength": "strong",
+      "evidence": [
+        {
+          "chunk_id": "CHK-0017",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        },
+        {
+          "chunk_id": "CHK-0021",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        }
+      ]
+    },
+    {
+      "source": "C-9ac41baa",
+      "target": "C-a7866cdb",
+      "type": "contains",
+      "strength": "strong",
+      "evidence": [
+        {
+          "chunk_id": "CHK-0074",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        }
+      ]
+    },
+    {
+      "source": "C-9ac41baa",
+      "target": "C-0b521041",
+      "type": "contains",
+      "strength": "strong",
+      "evidence": [
+        {
+          "chunk_id": "CHK-0074",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        }
+      ]
+    },
+    {
+      "source": "C-9ac41baa",
+      "target": "C-24105fbe",
+      "type": "contains",
+      "strength": "strong",
+      "evidence": [
+        {
+          "chunk_id": "CHK-0074",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        }
+      ]
+    },
+    {
+      "source": "C-f4cb5569",
+      "target": "C-f028ec0f",
+      "type": "contains",
+      "strength": "strong",
+      "evidence": [
+        {
+          "chunk_id": "CHK-0050",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        },
+        {
+          "chunk_id": "CHK-0051",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        }
+      ]
+    },
+    {
+      "source": "C-f1d8050c",
+      "target": "C-b0f5f6fa",
+      "type": "contains",
+      "strength": "strong",
+      "evidence": [
+        {
+          "chunk_id": "CHK-0059",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        }
+      ]
+    },
+    {
+      "source": "C-e81a31c9",
+      "target": "C-965395ed",
+      "type": "contains",
+      "strength": "strong",
+      "evidence": [
+        {
+          "chunk_id": "CHK-0091",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        },
+        {
+          "chunk_id": "CHK-0111",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        }
+      ]
+    },
+    {
+      "source": "C-7ba6c3d3",
+      "target": "C-a244999c",
+      "type": "contains",
+      "strength": "strong",
+      "evidence": [
+        {
+          "chunk_id": "CHK-0086",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        },
+        {
+          "chunk_id": "CHK-0094",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        }
+      ]
+    },
+    {
+      "source": "C-c4f252e3",
+      "target": "C-0013e82e",
+      "type": "contains",
+      "strength": "strong",
+      "evidence": [
+        {
+          "chunk_id": "CHK-0081",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        }
+      ]
+    },
+    {
+      "source": "C-f4cb5569",
+      "target": "C-05a28109",
+      "type": "contains",
+      "strength": "strong",
+      "evidence": [
+        {
+          "chunk_id": "CHK-0050",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        }
+      ]
+    },
+    {
+      "source": "C-f1d8050c",
+      "target": "C-1a7bd4fc",
+      "type": "contains",
+      "strength": "strong",
+      "evidence": [
+        {
+          "chunk_id": "CHK-0107",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        },
+        {
+          "chunk_id": "CHK-0108",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        }
+      ]
+    },
+    {
+      "source": "C-2c9dcb18",
+      "target": "C-87e82ddc",
+      "type": "contains",
+      "strength": "strong",
+      "evidence": [
+        {
+          "chunk_id": "CHK-0062",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        },
+        {
+          "chunk_id": "CHK-0063",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        }
+      ]
+    },
+    {
+      "source": "C-57d5018f",
+      "target": "C-62ba8826",
+      "type": "contains",
+      "strength": "strong",
+      "evidence": [
+        {
+          "chunk_id": "CHK-0079",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        }
+      ]
+    },
+    {
+      "source": "C-da80c548",
+      "target": "C-700db098",
+      "type": "enables",
+      "strength": "strong",
+      "evidence": [
+        {
+          "chunk_id": "CHK-0014",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        }
+      ]
+    },
+    {
+      "source": "C-e81a31c9",
+      "target": "C-c2cdd75a",
+      "type": "enables",
+      "strength": "strong",
+      "evidence": [
+        {
+          "chunk_id": "CHK-0003",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        },
+        {
+          "chunk_id": "CHK-0064",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        }
+      ]
+    },
+    {
+      "source": "C-4d6029a0",
+      "target": "C-99e36b83",
+      "type": "implements",
+      "strength": "strong",
+      "evidence": [
+        {
+          "chunk_id": "CHK-0091",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        },
+        {
+          "chunk_id": "CHK-0111",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        }
+      ]
+    },
+    {
+      "source": "C-45cbca05",
+      "target": "C-02bd7a40",
+      "type": "implements",
+      "strength": "strong",
+      "evidence": [
+        {
+          "chunk_id": "CHK-0066",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        }
+      ]
+    },
+    {
+      "source": "C-21754415",
+      "target": "C-df2a136a",
+      "type": "implements",
+      "strength": "strong",
+      "evidence": [
+        {
+          "chunk_id": "CHK-0099",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        },
+        {
+          "chunk_id": "CHK-0100",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        }
+      ]
+    },
+    {
+      "source": "C-e5e28965",
+      "target": "C-45cbca05",
+      "type": "constrains",
+      "strength": "moderate",
+      "evidence": [
+        {
+          "chunk_id": "CHK-0072",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        }
+      ]
+    },
+    {
+      "source": "C-1ce3857b",
+      "target": "C-2c9dcb18",
+      "type": "enables",
+      "strength": "strong",
+      "evidence": [
+        {
+          "chunk_id": "CHK-0067",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        }
+      ]
+    },
+    {
+      "source": "C-dc8abcfe",
+      "target": "C-4f7390e6",
+      "type": "mitigates",
+      "strength": "strong",
+      "evidence": [
+        {
+          "chunk_id": "CHK-0110",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        }
+      ]
+    },
+    {
+      "source": "C-1d8efe10",
+      "target": "C-a2eb6023",
+      "type": "constrains",
+      "strength": "moderate",
+      "evidence": [
+        {
+          "chunk_id": "CHK-0089",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        },
+        {
+          "chunk_id": "CHK-0096",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        }
+      ]
+    },
+    {
+      "source": "C-11470537",
+      "target": "C-e3b7d634",
+      "type": "extends",
+      "strength": "strong",
+      "evidence": [
+        {
+          "chunk_id": "CHK-0071",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        }
+      ]
+    },
+    {
+      "source": "C-06a13fc8",
+      "target": "C-57d2c612",
+      "type": "enables",
+      "strength": "strong",
+      "evidence": [
+        {
+          "chunk_id": "CHK-0078",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        }
+      ]
+    },
+    {
+      "source": "C-c2cdd75a",
+      "target": "C-02bd7a40",
+      "type": "precedes",
+      "strength": "strong",
+      "evidence": [
+        {
+          "chunk_id": "CHK-0003",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        },
+        {
+          "chunk_id": "CHK-0061",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        }
+      ]
+    },
+    {
+      "source": "C-7ad585a4",
+      "target": "C-c72c4361",
+      "type": "enables",
+      "strength": "strong",
+      "evidence": [
+        {
+          "chunk_id": "CHK-0088",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        },
+        {
+          "chunk_id": "CHK-0095",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        }
+      ]
+    },
+    {
+      "source": "C-a109c457",
+      "target": "C-30f6cf95",
+      "type": "enables",
+      "strength": "moderate",
+      "evidence": [
+        {
+          "chunk_id": "CHK-0100",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        },
+        {
+          "chunk_id": "CHK-0103",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        }
+      ]
+    },
+    {
+      "source": "C-64cd4949",
+      "target": "C-21754415",
+      "type": "constrains",
+      "strength": "strong",
+      "evidence": [
+        {
+          "chunk_id": "CHK-0102",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        }
+      ]
+    },
+    {
+      "source": "C-a25e0650",
+      "target": "C-dc8abcfe",
+      "type": "requires",
+      "strength": "strong",
+      "evidence": [
+        {
+          "chunk_id": "CHK-0103",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        },
+        {
+          "chunk_id": "CHK-0110",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        }
+      ]
+    },
+    {
+      "source": "C-debc7927",
+      "target": "C-fbde68e0",
+      "type": "implements",
+      "strength": "strong",
+      "evidence": [
+        {
+          "chunk_id": "CHK-0075",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        }
+      ]
+    },
+    {
+      "source": "C-30f6cf95",
+      "target": "C-3dce94e1",
+      "type": "enables",
+      "strength": "strong",
+      "evidence": [
+        {
+          "chunk_id": "CHK-0075",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        },
+        {
+          "chunk_id": "CHK-0100",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        }
+      ]
+    },
+    {
+      "source": "C-48b92b45",
+      "target": "C-02bd7a40",
+      "type": "enables",
+      "strength": "strong",
+      "evidence": [
+        {
+          "chunk_id": "CHK-0104",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        }
+      ]
+    },
+    {
+      "source": "C-a7ee98ec",
+      "target": "C-80701df5",
+      "type": "enables",
+      "strength": "strong",
+      "evidence": [
+        {
+          "chunk_id": "CHK-0105",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        }
+      ]
+    },
+    {
+      "source": "C-d3109758",
+      "target": "C-57d5018f",
+      "type": "constrains",
+      "strength": "strong",
+      "evidence": [
+        {
+          "chunk_id": "CHK-0108",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        }
+      ]
+    },
+    {
+      "source": "C-0319a0ad",
+      "target": "C-232b24d8",
+      "type": "implements",
+      "strength": "strong",
+      "evidence": [
+        {
+          "chunk_id": "CHK-0014",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        },
+        {
+          "chunk_id": "CHK-0015",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        }
+      ]
+    },
+    {
+      "source": "C-70c9cfcc",
+      "target": "C-09eb1c68",
+      "type": "depends_on",
+      "strength": "strong",
+      "evidence": [
+        {
+          "chunk_id": "CHK-0057",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        }
+      ]
+    },
+    {
+      "source": "C-28664d8b",
+      "target": "C-10177010",
+      "type": "extends",
+      "strength": "strong",
+      "evidence": [
+        {
+          "chunk_id": "CHK-0061",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        },
+        {
+          "chunk_id": "CHK-0086",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        }
+      ]
+    },
+    {
+      "source": "C-20218a20",
+      "target": "C-d3109758",
+      "type": "depends_on",
+      "strength": "moderate",
+      "evidence": [
+        {
+          "chunk_id": "CHK-0107",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        },
+        {
+          "chunk_id": "CHK-0108",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        }
+      ]
+    },
+    {
+      "source": "C-ee269a4f",
+      "target": "C-48b92b45",
+      "type": "constrains",
+      "strength": "strong",
+      "evidence": [
+        {
+          "chunk_id": "CHK-0106",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        }
+      ]
+    },
+    {
+      "source": "C-866c9a7c",
+      "target": "C-70c9cfcc",
+      "type": "constrains",
+      "strength": "moderate",
+      "evidence": [
+        {
+          "chunk_id": "CHK-0093",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        }
+      ]
+    },
+    {
+      "source": "C-093c2539",
+      "target": "C-96948f5d",
+      "type": "constrains",
+      "strength": "strong",
+      "evidence": [
+        {
+          "chunk_id": "CHK-0042",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        }
+      ]
+    },
+    {
+      "source": "C-de3fa02f",
+      "target": "C-e2e90ba1",
+      "type": "constrains",
+      "strength": "strong",
+      "evidence": [
+        {
+          "chunk_id": "CHK-0042",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        },
+        {
+          "chunk_id": "CHK-0109",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        }
+      ]
+    },
+    {
+      "source": "C-de16de92",
+      "target": "C-87b56e72",
+      "type": "implements",
+      "strength": "strong",
+      "evidence": [
+        {
+          "chunk_id": "CHK-0028",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        },
+        {
+          "chunk_id": "CHK-0052",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        }
+      ]
+    },
+    {
+      "source": "C-6b68563a",
+      "target": "C-093c2539",
+      "type": "constrains",
+      "strength": "moderate",
+      "evidence": [
+        {
+          "chunk_id": "CHK-0027",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        }
+      ]
+    },
+    {
+      "source": "C-2cdb57a9",
+      "target": "C-45c61f52",
+      "type": "extends",
+      "strength": "strong",
+      "evidence": [
+        {
+          "chunk_id": "CHK-0047",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        },
+        {
+          "chunk_id": "CHK-0048",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        }
+      ]
+    },
+    {
+      "source": "C-f850ef13",
+      "target": "C-f57ceee4",
+      "type": "depends_on",
+      "strength": "moderate",
+      "evidence": [
+        {
+          "chunk_id": "CHK-0029",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        },
+        {
+          "chunk_id": "CHK-0050",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        }
+      ]
+    },
+    {
+      "source": "C-f028ec0f",
+      "target": "C-470410b7",
+      "type": "extends",
+      "strength": "moderate",
+      "evidence": [
+        {
+          "chunk_id": "CHK-0051",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        }
+      ]
+    },
+    {
+      "source": "C-302bf64a",
+      "target": "C-e6e0aff0",
+      "type": "enables",
+      "strength": "strong",
+      "evidence": [
+        {
+          "chunk_id": "CHK-0067",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        },
+        {
+          "chunk_id": "CHK-0068",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        }
+      ]
+    },
+    {
+      "source": "C-77b26a2f",
+      "target": "C-24105fbe",
+      "type": "implements",
+      "strength": "strong",
+      "evidence": [
+        {
+          "chunk_id": "CHK-0074",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        }
+      ]
+    },
+    {
+      "source": "C-302bf64a",
+      "target": "C-9ac41baa",
+      "type": "enables",
+      "strength": "strong",
+      "evidence": [
+        {
+          "chunk_id": "CHK-0021",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        },
+        {
+          "chunk_id": "CHK-0074",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        }
+      ]
+    },
+    {
+      "source": "C-2c9dcb18",
+      "target": "C-57d5018f",
+      "type": "depends_on",
+      "strength": "strong",
+      "evidence": [
+        {
+          "chunk_id": "CHK-0063",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        }
+      ]
+    },
+    {
+      "source": "C-e72f698d",
+      "target": "C-f4cb5569",
+      "type": "depends_on",
+      "strength": "strong",
+      "evidence": [
+        {
+          "chunk_id": "CHK-0109",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        }
+      ]
+    },
+    {
+      "source": "C-cedbe386",
+      "target": "C-10177010",
+      "type": "extends",
+      "strength": "strong",
+      "evidence": [
+        {
+          "chunk_id": "CHK-0032",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        },
+        {
+          "chunk_id": "CHK-0086",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        }
+      ]
+    },
+    {
+      "source": "C-8c7495a8",
+      "target": "C-39974fbe",
+      "type": "implements",
+      "strength": "strong",
+      "evidence": [
+        {
+          "chunk_id": "CHK-0087",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        },
+        {
+          "chunk_id": "CHK-0098",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        }
+      ]
+    },
+    {
+      "source": "C-3e0529b7",
+      "target": "C-45c61f52",
+      "type": "alternative_to",
+      "strength": "moderate",
+      "evidence": [
+        {
+          "chunk_id": "CHK-0039",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        },
+        {
+          "chunk_id": "CHK-0040",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        }
+      ]
+    },
+    {
+      "source": "C-2b5df433",
+      "target": "C-66a4c4cf",
+      "type": "constrains",
+      "strength": "moderate",
+      "evidence": [
+        {
+          "chunk_id": "CHK-0030",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        },
+        {
+          "chunk_id": "CHK-0031",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        }
+      ]
+    },
+    {
+      "source": "C-20093f3b",
+      "target": "C-302bf64a",
+      "type": "enables",
+      "strength": "moderate",
+      "evidence": [
+        {
+          "chunk_id": "CHK-0053",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        },
+        {
+          "chunk_id": "CHK-0054",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        }
+      ]
+    },
+    {
+      "source": "C-d96bbdd5",
+      "target": "C-c5c4d519",
+      "type": "implements",
+      "strength": "strong",
+      "evidence": [
+        {
+          "chunk_id": "CHK-0004",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        },
+        {
+          "chunk_id": "CHK-0023",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        }
+      ]
+    },
+    {
+      "source": "C-320092f9",
+      "target": "C-98b7a713",
+      "type": "extends",
+      "strength": "moderate",
+      "evidence": [
+        {
+          "chunk_id": "CHK-0007",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        },
+        {
+          "chunk_id": "CHK-0109",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        }
+      ]
+    },
+    {
+      "source": "C-ca2cee80",
+      "target": "C-45c61f52",
+      "type": "constrains",
+      "strength": "moderate",
+      "evidence": [
+        {
+          "chunk_id": "CHK-0082",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        },
+        {
+          "chunk_id": "CHK-0083",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        }
+      ]
+    },
+    {
+      "source": "C-f53f46ac",
+      "target": "C-95e9a5d8",
+      "type": "constrains",
+      "strength": "strong",
+      "evidence": [
+        {
+          "chunk_id": "CHK-0006",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        }
+      ]
+    },
+    {
+      "source": "C-dd5d3112",
+      "target": "C-de3fa02f",
+      "type": "constrains",
+      "strength": "strong",
+      "evidence": [
+        {
+          "chunk_id": "CHK-0109",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        }
+      ]
+    },
+    {
+      "source": "C-a2eb6023",
+      "target": "C-10177010",
+      "type": "enables",
+      "strength": "strong",
+      "evidence": [
+        {
+          "chunk_id": "CHK-0094",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        },
+        {
+          "chunk_id": "CHK-0096",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        }
+      ]
+    },
+    {
+      "source": "C-b81a0d27",
+      "target": "C-debc7927",
+      "type": "implements",
+      "strength": "strong",
+      "evidence": [
+        {
+          "chunk_id": "CHK-0068",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        },
+        {
+          "chunk_id": "CHK-0075",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        }
+      ]
+    },
+    {
+      "source": "C-d1cdca7b",
+      "target": "C-99e36b83",
+      "type": "depends_on",
+      "strength": "moderate",
+      "evidence": [
+        {
+          "chunk_id": "CHK-0016",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        },
+        {
+          "chunk_id": "CHK-0091",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        }
+      ]
+    },
+    {
+      "source": "C-df2a136a",
+      "target": "C-02bd7a40",
+      "type": "implements",
+      "strength": "strong",
+      "evidence": [
+        {
+          "chunk_id": "CHK-0022",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        },
+        {
+          "chunk_id": "CHK-0063",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        }
+      ]
+    },
+    {
+      "source": "C-21754415",
+      "target": "C-02bd7a40",
+      "type": "implements",
+      "strength": "strong",
+      "evidence": [
+        {
+          "chunk_id": "CHK-0099",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        }
+      ]
+    },
+    {
+      "source": "C-a109c457",
+      "target": "C-a25e0650",
+      "type": "constrains",
+      "strength": "strong",
+      "evidence": [
+        {
+          "chunk_id": "CHK-0103",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        }
+      ]
+    },
+    {
+      "source": "C-99e36b83",
+      "target": "C-c2cdd75a",
+      "type": "implements",
+      "strength": "strong",
+      "evidence": [
+        {
+          "chunk_id": "CHK-0091",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        },
+        {
+          "chunk_id": "CHK-0111",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        }
+      ]
+    },
+    {
+      "source": "C-99e36b83",
+      "target": "C-02bd7a40",
+      "type": "extends",
+      "strength": "strong",
+      "evidence": [
+        {
+          "chunk_id": "CHK-0111",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        }
+      ]
+    },
+    {
+      "source": "C-da80c548",
+      "target": "C-4d6029a0",
+      "type": "enables",
+      "strength": "strong",
+      "evidence": [
+        {
+          "chunk_id": "CHK-0012",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        },
+        {
+          "chunk_id": "CHK-0098",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        }
+      ]
+    },
+    {
+      "source": "C-965395ed",
+      "target": "C-4d6029a0",
+      "type": "implements",
+      "strength": "strong",
+      "evidence": [
+        {
+          "chunk_id": "CHK-0091",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        },
+        {
+          "chunk_id": "CHK-0111",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        }
+      ]
+    },
+    {
+      "source": "C-965395ed",
+      "target": "C-99e36b83",
+      "type": "enables",
+      "strength": "strong",
+      "evidence": [
+        {
+          "chunk_id": "CHK-0091",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        }
+      ]
+    },
+    {
+      "source": "C-965395ed",
+      "target": "C-dc8abcfe",
+      "type": "enables",
+      "strength": "strong",
+      "evidence": [
+        {
+          "chunk_id": "CHK-0110",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        }
+      ]
+    },
+    {
+      "source": "C-a25e0650",
+      "target": "C-48b92b45",
+      "type": "requires",
+      "strength": "strong",
+      "evidence": [
+        {
+          "chunk_id": "CHK-0103",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        },
+        {
+          "chunk_id": "CHK-0104",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        }
+      ]
+    },
+    {
+      "source": "C-c72c4361",
+      "target": "C-f1d8050c",
+      "type": "constrains",
+      "strength": "strong",
+      "evidence": [
+        {
+          "chunk_id": "CHK-0088",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        },
+        {
+          "chunk_id": "CHK-0095",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        }
+      ]
+    },
+    {
+      "source": "C-b0f5f6fa",
+      "target": "C-0319a0ad",
+      "type": "enables",
+      "strength": "strong",
+      "evidence": [
+        {
+          "chunk_id": "CHK-0059",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        }
+      ]
+    },
+    {
+      "source": "C-1a7bd4fc",
+      "target": "C-d3109758",
+      "type": "enables",
+      "strength": "strong",
+      "evidence": [
+        {
+          "chunk_id": "CHK-0107",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        },
+        {
+          "chunk_id": "CHK-0108",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        }
+      ]
+    },
+    {
+      "source": "C-62ba8826",
+      "target": "C-06a13fc8",
+      "type": "implements",
+      "strength": "strong",
+      "evidence": [
+        {
+          "chunk_id": "CHK-0079",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        }
+      ]
+    },
+    {
+      "source": "C-232b24d8",
+      "target": "C-70c9cfcc",
+      "type": "enables",
+      "strength": "strong",
+      "evidence": [
+        {
+          "chunk_id": "CHK-0015",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        },
+        {
+          "chunk_id": "CHK-0057",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        }
+      ]
+    },
+    {
+      "source": "C-09eb1c68",
+      "target": "C-2fd7441e",
+      "type": "implements",
+      "strength": "strong",
+      "evidence": [
+        {
+          "chunk_id": "CHK-0012",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        }
+      ]
+    },
+    {
+      "source": "C-dc8abcfe",
+      "target": "C-96948f5d",
+      "type": "constrains",
+      "strength": "moderate",
+      "evidence": [
+        {
+          "chunk_id": "CHK-0110",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        }
+      ]
+    },
+    {
+      "source": "C-80701df5",
+      "target": "C-10177010",
+      "type": "enables",
+      "strength": "strong",
+      "evidence": [
+        {
+          "chunk_id": "CHK-0105",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        },
+        {
+          "chunk_id": "CHK-0094",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        }
+      ]
+    },
+    {
+      "source": "C-66a4c4cf",
+      "target": "C-a2eb6023",
+      "type": "requires",
+      "strength": "strong",
+      "evidence": [
+        {
+          "chunk_id": "CHK-0018",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        },
+        {
+          "chunk_id": "CHK-0061",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        }
+      ]
+    },
+    {
+      "source": "C-4f7390e6",
+      "target": "C-e72f698d",
+      "type": "enables",
+      "strength": "strong",
+      "evidence": [
+        {
+          "chunk_id": "CHK-0020",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        },
+        {
+          "chunk_id": "CHK-0109",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        }
+      ]
+    },
+    {
+      "source": "C-f4cb5569",
+      "target": "C-7ba6c3d3",
+      "type": "constrains",
+      "strength": "strong",
+      "evidence": [
+        {
+          "chunk_id": "CHK-0042",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        },
+        {
+          "chunk_id": "CHK-0039",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        }
+      ]
+    },
+    {
+      "source": "C-ca2cee80",
+      "target": "C-f4cb5569",
+      "type": "extends",
+      "strength": "moderate",
+      "evidence": [
+        {
+          "chunk_id": "CHK-0082",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        },
+        {
+          "chunk_id": "CHK-0083",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        }
+      ]
+    },
+    {
+      "source": "C-a2eb6023",
+      "target": "C-c2cdd75a",
+      "type": "implements",
+      "strength": "strong",
+      "evidence": [
+        {
+          "chunk_id": "CHK-0061",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        },
+        {
+          "chunk_id": "CHK-0096",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        }
+      ]
+    },
+    {
+      "source": "C-a244999c",
+      "target": "C-1d8efe10",
+      "type": "enables",
+      "strength": "strong",
+      "evidence": [
+        {
+          "chunk_id": "CHK-0097",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        }
+      ]
+    },
+    {
+      "source": "C-a244999c",
+      "target": "C-a2eb6023",
+      "type": "enables",
+      "strength": "strong",
+      "evidence": [
+        {
+          "chunk_id": "CHK-0096",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        }
+      ]
+    },
+    {
+      "source": "C-a244999c",
+      "target": "C-21754415",
+      "type": "enables",
+      "strength": "strong",
+      "evidence": [
+        {
+          "chunk_id": "CHK-0099",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        }
+      ]
+    },
+    {
+      "source": "C-0013e82e",
+      "target": "C-09eb1c68",
+      "type": "extends",
+      "strength": "moderate",
+      "evidence": [
+        {
+          "chunk_id": "CHK-0081",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        }
+      ]
+    },
+    {
+      "source": "C-0013e82e",
+      "target": "C-b0c8c9e1",
+      "type": "extends",
+      "strength": "moderate",
+      "evidence": [
+        {
+          "chunk_id": "CHK-0081",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        }
+      ]
+    },
+    {
+      "source": "C-87e82ddc",
+      "target": "C-10177010",
+      "type": "depends_on",
+      "strength": "strong",
+      "evidence": [
+        {
+          "chunk_id": "CHK-0062",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        },
+        {
+          "chunk_id": "CHK-0086",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        }
+      ]
+    },
+    {
+      "source": "C-87e82ddc",
+      "target": "C-02bd7a40",
+      "type": "depends_on",
+      "strength": "strong",
+      "evidence": [
+        {
+          "chunk_id": "CHK-0063",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        }
+      ]
+    },
+    {
+      "source": "C-05a28109",
+      "target": "C-f028ec0f",
+      "type": "extends",
+      "strength": "strong",
+      "evidence": [
+        {
+          "chunk_id": "CHK-0050",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        }
+      ]
+    },
+    {
+      "source": "C-05a28109",
+      "target": "C-f57ceee4",
+      "type": "depends_on",
+      "strength": "strong",
+      "evidence": [
+        {
+          "chunk_id": "CHK-0050",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        }
+      ]
+    },
+    {
+      "source": "C-df2a136a",
+      "target": "C-45cbca05",
+      "type": "implements",
+      "strength": "strong",
+      "evidence": [
+        {
+          "chunk_id": "CHK-0066",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        }
+      ]
+    },
+    {
+      "source": "C-e72f698d",
+      "target": "C-4f7390e6",
+      "type": "implements",
+      "strength": "strong",
+      "evidence": [
+        {
+          "chunk_id": "CHK-0109",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        }
+      ]
+    },
+    {
+      "source": "C-20093f3b",
+      "target": "C-f4cb5569",
+      "type": "enables",
+      "strength": "strong",
+      "evidence": [
+        {
+          "chunk_id": "CHK-0052",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        },
+        {
+          "chunk_id": "CHK-0053",
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f"
+        }
+      ]
+    }
+  ],
+  "graph_statistics": {
+    "total_nodes": 114,
+    "total_edges": 200,
+    "contains_edges": 113,
+    "cross_cutting_edges": 87,
+    "max_depth": 4,
+    "stability_distribution": {
+      "volatile": 114,
+      "stabilizing": 0,
+      "stable": 0,
+      "anchored": 0
+    }
+  },
+  "unresolved_conflicts": []
+}

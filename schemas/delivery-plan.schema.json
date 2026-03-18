@@ -2,158 +2,84 @@
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$id": "https://architecture-squad/schemas/delivery-plan",
   "title": "Delivery Plan",
-  "description": "Von Braun's output. Translates Turing's whitepaper into an actionable phased delivery plan with work streams, dependencies, decision gates, and risk items.",
+  "description": "Von Braun's output. Generated on-demand from a whitepaper. v2 adds concept stability awareness — volatile concepts get decision gates rather than committed work items.",
 
   "type": "object",
   "allOf": [{ "$ref": "common.schema.json#/$defs/artifactEnvelope" }],
   "properties": {
-
     "plan_metadata": {
       "type": "object",
       "properties": {
         "title": { "type": "string" },
-        "whitepaper_artifact_id": {
-          "type": "string",
-          "format": "uuid",
-          "description": "The Turing whitepaper this plan delivers."
-        },
-        "planning_horizon": {
-          "type": "string",
-          "description": "Human-readable time scope, e.g. 'Q3-Q4 2026' or '6 months'."
-        },
+        "whitepaper_artifact_id": { "type": "string", "format": "uuid" },
+        "hct_version_snapshot": { "type": "integer" },
+        "planning_horizon": { "type": "string" },
         "approach": {
           "type": "string",
-          "enum": ["incremental", "big_bang", "strangler_fig", "parallel_run", "phased_migration"],
-          "description": "High-level delivery strategy."
+          "enum": ["incremental", "big_bang", "strangler_fig", "parallel_run", "phased_migration"]
         },
-        "summary": {
-          "type": "string",
-          "description": "Executive summary of the delivery approach."
-        }
+        "summary": { "type": "string" }
       },
-      "required": ["title", "whitepaper_artifact_id", "approach", "summary"]
+      "required": ["title", "whitepaper_artifact_id", "hct_version_snapshot", "approach", "summary"]
     },
-
     "phases": {
       "type": "array",
-      "description": "Ordered delivery phases. Each phase has a clear objective and exit criteria.",
       "items": {
         "type": "object",
         "properties": {
-          "phase_id": {
-            "type": "string",
-            "pattern": "^PH-\\d{2}$"
-          },
+          "phase_id": { "type": "string", "pattern": "^PH-\\d{2}$" },
           "name": { "type": "string" },
-          "objective": {
-            "type": "string",
-            "description": "What this phase achieves. Should be verifiable."
-          },
-          "sequence": {
-            "type": "integer",
-            "minimum": 1
-          },
-          "estimated_duration": {
-            "type": "string",
-            "description": "e.g. '2 weeks', '1 sprint', '6 weeks'."
-          },
-          "entry_criteria": {
-            "type": "array",
-            "items": { "type": "string" },
-            "description": "What must be true before this phase can start."
-          },
-          "exit_criteria": {
-            "type": "array",
-            "items": { "type": "string" },
-            "description": "What must be true for this phase to be considered complete."
-          },
-          "work_items": {
-            "type": "array",
-            "items": { "$ref": "#/$defs/workItem" }
-          },
-          "decision_gates": {
-            "type": "array",
-            "items": { "$ref": "#/$defs/decisionGate" }
-          }
+          "objective": { "type": "string" },
+          "sequence": { "type": "integer", "minimum": 1 },
+          "estimated_duration": { "type": "string" },
+          "entry_criteria": { "type": "array", "items": { "type": "string" } },
+          "exit_criteria": { "type": "array", "items": { "type": "string" } },
+          "work_items": { "type": "array", "items": { "$ref": "#/$defs/workItem" } },
+          "decision_gates": { "type": "array", "items": { "$ref": "#/$defs/decisionGate" } }
         },
         "required": ["phase_id", "name", "objective", "sequence", "exit_criteria", "work_items"]
       }
     },
-
     "work_streams": {
       "type": "array",
-      "description": "Cross-phase work streams that track parallel tracks of execution.",
       "items": {
         "type": "object",
         "properties": {
-          "stream_id": {
-            "type": "string",
-            "pattern": "^WS-[a-z0-9-]+$"
-          },
+          "stream_id": { "type": "string", "pattern": "^WS-[a-z0-9-]+$" },
           "name": { "type": "string" },
           "description": { "type": "string" },
-          "owner_role": {
-            "type": "string",
-            "description": "The type of person/team that owns this stream."
-          },
-          "related_concepts": {
-            "type": "array",
-            "items": { "$ref": "common.schema.json#/$defs/conceptId" }
-          }
+          "owner_role": { "type": "string" },
+          "related_concepts": { "type": "array", "items": { "$ref": "common.schema.json#/$defs/conceptId" } }
         },
         "required": ["stream_id", "name", "description"]
       }
     },
-
     "dependencies": {
       "type": "array",
-      "description": "Explicit dependencies between work items, phases, or external factors.",
       "items": {
         "type": "object",
         "properties": {
           "dependency_id": { "type": "string" },
-          "from": {
-            "type": "string",
-            "description": "ID of the thing that must complete first (work_item_id, phase_id, or external label)."
-          },
-          "to": {
-            "type": "string",
-            "description": "ID of the thing that is blocked."
-          },
-          "type": {
-            "type": "string",
-            "enum": ["finish_to_start", "start_to_start", "external", "decision_gate"],
-            "description": "finish_to_start = A must finish before B starts. start_to_start = A and B must start together. external = dependency on something outside the plan. decision_gate = blocked until a decision is made."
-          },
+          "from": { "type": "string" },
+          "to": { "type": "string" },
+          "type": { "type": "string", "enum": ["finish_to_start", "start_to_start", "external", "decision_gate"] },
           "description": { "type": "string" },
-          "is_on_critical_path": {
-            "type": "boolean",
-            "description": "Whether this dependency is on the critical path. Von Braun computes this."
-          }
+          "is_on_critical_path": { "type": "boolean" }
         },
         "required": ["dependency_id", "from", "to", "type"]
       }
     },
-
     "risks": {
       "type": "array",
-      "description": "Delivery risks, distinct from architectural risks (which are in the whitepaper).",
       "items": {
         "type": "object",
         "properties": {
           "risk_id": { "type": "string" },
           "description": { "type": "string" },
-          "likelihood": {
-            "type": "string",
-            "enum": ["high", "medium", "low"]
-          },
+          "likelihood": { "type": "string", "enum": ["high", "medium", "low"] },
           "impact": { "$ref": "common.schema.json#/$defs/severity" },
           "mitigation": { "type": "string" },
-          "owner_role": { "type": "string" },
-          "related_phases": {
-            "type": "array",
-            "items": { "type": "string" }
-          }
+          "related_phases": { "type": "array", "items": { "type": "string" } }
         },
         "required": ["risk_id", "description", "likelihood", "impact", "mitigation"]
       }
@@ -164,65 +90,33 @@
     "workItem": {
       "type": "object",
       "properties": {
-        "work_item_id": {
-          "type": "string",
-          "pattern": "^WI-\\d{4}$"
-        },
+        "work_item_id": { "type": "string", "pattern": "^WI-\\d{4}$" },
         "title": { "type": "string" },
         "description": { "type": "string" },
-        "work_stream_id": {
-          "type": ["string", "null"],
-          "description": "Which work stream this belongs to, if any."
+        "work_stream_id": { "type": ["string", "null"] },
+        "size_estimate": { "type": "string", "enum": ["XS", "S", "M", "L", "XL"] },
+        "concept_stability": {
+          "type": "string", "enum": ["volatile", "stabilizing", "stable", "anchored"],
+          "description": "Stability of the related concepts. Volatile concepts should have decision gates, not committed work."
         },
-        "size_estimate": {
-          "type": "string",
-          "enum": ["XS", "S", "M", "L", "XL"],
-          "description": "T-shirt sizing. Von Braun doesn't estimate hours — that's for the delivery team."
-        },
-        "related_decisions": {
-          "type": "array",
-          "items": { "type": "string" },
-          "description": "ADR IDs from the whitepaper that this work item implements."
-        },
-        "related_concepts": {
-          "type": "array",
-          "items": { "$ref": "common.schema.json#/$defs/conceptId" }
-        },
-        "can_parallelize": {
-          "type": "boolean",
-          "description": "Whether this work item can run in parallel with others in the same phase."
-        }
+        "related_decisions": { "type": "array", "items": { "type": "string" } },
+        "related_concepts": { "type": "array", "items": { "$ref": "common.schema.json#/$defs/conceptId" } },
+        "can_parallelize": { "type": "boolean" }
       },
-      "required": ["work_item_id", "title", "description", "size_estimate"]
+      "required": ["work_item_id", "title", "description", "size_estimate", "concept_stability"]
     },
-
     "decisionGate": {
       "type": "object",
-      "description": "A point where a decision must be made before work can proceed.",
       "properties": {
         "gate_id": { "type": "string" },
         "title": { "type": "string" },
-        "question": {
-          "type": "string",
-          "description": "The decision to be made."
-        },
-        "options": {
-          "type": "array",
-          "items": { "type": "string" }
-        },
-        "deadline": {
-          "type": ["string", "null"],
-          "description": "When this decision must be made by, relative to plan start."
-        },
-        "blocks": {
-          "type": "array",
-          "items": { "type": "string" },
-          "description": "Work item IDs that are blocked until this gate clears."
-        }
+        "question": { "type": "string" },
+        "options": { "type": "array", "items": { "type": "string" } },
+        "deadline": { "type": ["string", "null"] },
+        "blocks": { "type": "array", "items": { "type": "string" } }
       },
       "required": ["gate_id", "title", "question", "blocks"]
     }
   },
-
   "required": ["plan_metadata", "phases", "dependencies"]
 }

@@ -1,12 +1,11 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$id": "https://architecture-squad/schemas/pipeline-manifest",
-  "title": "Architecture Squad Pipeline Manifest",
-  "description": "Defines the squad composition, pipeline stages, routing rules, and convergence conditions. This is the configuration artifact that makes the squad portable across contexts.",
+  "title": "Architecture Squad Pipeline Manifest — v2 Split Pipeline",
+  "description": "v2 splits the pipeline into two modes: the MERGE pipeline (runs per-input, maintains the living HCT) and the SYNTHESIS pipeline (runs on-demand, produces whitepapers and delivery plans). This is the configuration that makes the squad portable.",
 
   "type": "object",
   "properties": {
-
     "squad": {
       "type": "object",
       "properties": {
@@ -23,45 +22,31 @@
         "type": "object",
         "properties": {
           "id": { "$ref": "common.schema.json#/$defs/memberId" },
-          "name": {
+          "name": { "type": "string" },
+          "role": { "type": "string" },
+          "purpose": { "type": "string" },
+          "pipeline_mode": {
             "type": "string",
-            "description": "Display name (e.g. 'Hawking')."
+            "enum": ["merge", "synthesis", "both", "always_on"],
+            "description": "Which pipeline this member participates in."
           },
-          "role": {
-            "type": "string",
-            "description": "Short role label (e.g. 'Concept Cartographer')."
-          },
-          "purpose": {
-            "type": "string",
-            "description": "One-paragraph purpose statement. This goes into the member's system prompt."
-          },
-          "consumes": {
-            "type": "array",
-            "items": { "type": "string" },
-            "description": "Schema $id values this member reads as input."
-          },
-          "produces": {
-            "type": "string",
-            "description": "Schema $id of the artifact this member outputs."
-          },
-          "reads_shared": {
-            "type": "array",
-            "items": { "type": "string" },
-            "description": "Shared artifacts this member has read access to (e.g. decision-log)."
-          },
-          "writes_shared": {
-            "type": "array",
-            "items": { "type": "string" },
-            "description": "Shared artifacts this member can append to."
-          }
+          "consumes": { "type": "array", "items": { "type": "string" } },
+          "produces": { "type": "string" },
+          "reads_shared": { "type": "array", "items": { "type": "string" } },
+          "writes_shared": { "type": "array", "items": { "type": "string" } }
         },
-        "required": ["id", "name", "role", "purpose", "consumes", "produces"]
+        "required": ["id", "name", "role", "purpose", "pipeline_mode", "consumes", "produces"]
       }
     },
 
-    "pipeline": {
+    "merge_pipeline": {
       "type": "object",
+      "description": "Runs on every input. Maintains the living HCT.",
       "properties": {
+        "trigger": {
+          "type": "string",
+          "description": "What triggers a merge pipeline run. e.g., 'new_input_arrives'."
+        },
         "stages": {
           "type": "array",
           "items": {
@@ -70,55 +55,70 @@
               "stage_id": { "type": "string" },
               "name": { "type": "string" },
               "member_id": { "$ref": "common.schema.json#/$defs/memberId" },
-              "input_from": {
-                "type": "array",
-                "items": { "type": "string" },
-                "description": "stage_ids that feed into this stage."
-              },
-              "output_to": {
-                "type": "array",
-                "items": { "type": "string" },
-                "description": "stage_ids that receive this stage's output."
-              }
+              "input_from": { "type": "array", "items": { "type": "string" } },
+              "output_to": { "type": "array", "items": { "type": "string" } }
             },
             "required": ["stage_id", "name", "member_id"]
           }
         },
-
         "loops": {
           "type": "array",
-          "description": "Iterative loops in the pipeline (e.g. Oppenheimer ↔ Feynman).",
           "items": {
             "type": "object",
             "properties": {
               "loop_id": { "type": "string" },
-              "stages": {
-                "type": "array",
-                "items": { "type": "string" },
-                "description": "stage_ids that participate in this loop."
-              },
-              "max_iterations": {
-                "type": "integer",
-                "minimum": 1,
-                "description": "Safety valve. Pipeline proceeds after this many iterations regardless."
-              },
-              "convergence_condition": {
-                "type": "string",
-                "description": "Expression or rule that determines when the loop exits. e.g. 'feynman.verdict == approved'"
-              }
+              "stages": { "type": "array", "items": { "type": "string" } },
+              "max_iterations": { "type": "integer", "minimum": 1 },
+              "convergence_condition": { "type": "string" }
             },
             "required": ["loop_id", "stages", "max_iterations", "convergence_condition"]
           }
         },
-
         "always_on": {
           "type": "array",
-          "items": { "$ref": "common.schema.json#/$defs/memberId" },
-          "description": "Members that run alongside every stage (e.g. scribe)."
+          "items": { "$ref": "common.schema.json#/$defs/memberId" }
         }
       },
-      "required": ["stages"]
+      "required": ["trigger", "stages"]
+    },
+
+    "synthesis_pipeline": {
+      "type": "object",
+      "description": "Runs on-demand. Produces whitepapers and delivery plans from the current HCT.",
+      "properties": {
+        "trigger": {
+          "type": "string",
+          "description": "What triggers synthesis. e.g., 'human_request' or 'scheduled_cadence'."
+        },
+        "stages": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "stage_id": { "type": "string" },
+              "name": { "type": "string" },
+              "member_id": { "$ref": "common.schema.json#/$defs/memberId" },
+              "input_from": { "type": "array", "items": { "type": "string" } },
+              "output_to": { "type": "array", "items": { "type": "string" } }
+            },
+            "required": ["stage_id", "name", "member_id"]
+          }
+        }
+      },
+      "required": ["trigger", "stages"]
+    },
+
+    "shared_state": {
+      "type": "object",
+      "description": "Persistent artifacts shared across both pipelines.",
+      "properties": {
+        "global_hct": { "type": "string", "const": "global-hct.json" },
+        "identity_registry": { "type": "string", "const": "identity-registry.json" },
+        "tree_grammar": { "type": "string", "const": "tree-grammar.json" },
+        "decision_log": { "type": "string", "const": "decision-log.json" }
+      },
+      "required": ["global_hct", "identity_registry", "tree_grammar", "decision_log"]
     }
   },
-  "required": ["squad", "members", "pipeline"]
+  "required": ["squad", "members", "merge_pipeline", "synthesis_pipeline", "shared_state"]
 }

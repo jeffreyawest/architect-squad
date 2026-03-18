@@ -1,0 +1,113 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://architecture-squad/schemas/identity-registry",
+  "title": "Concept Identity Registry",
+  "description": "Persistent registry that maps concept anchor IDs to their identity metadata. This is the authoritative source for 'is this the same concept?' across sessions. When Hawking extracts a local concept, Dijkstra resolves it against this registry to determine if it matches an existing concept or needs a new anchor ID.",
+
+  "type": "object",
+  "properties": {
+
+    "registry_version": {
+      "type": "integer", "minimum": 1,
+      "description": "Incremented on every mutation. Enables optimistic concurrency."
+    },
+
+    "last_updated": { "type": "string", "format": "date-time" },
+
+    "entries": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "concept_id": { "$ref": "common.schema.json#/$defs/conceptId" },
+          "canonical_label": {
+            "type": "string",
+            "description": "The current canonical label. May change over time — the ID does not."
+          },
+          "label_history": {
+            "type": "array",
+            "description": "All labels this concept has been known by, in chronological order.",
+            "items": {
+              "type": "object",
+              "properties": {
+                "label": { "type": "string" },
+                "set_in_session": { "type": "string", "format": "uuid" },
+                "set_at": { "type": "string", "format": "date-time" }
+              },
+              "required": ["label", "set_in_session", "set_at"]
+            }
+          },
+          "concept_type": { "$ref": "common.schema.json#/$defs/conceptType" },
+          "type_history": {
+            "type": "array",
+            "description": "If the concept's type has changed over time (rare but possible).",
+            "items": {
+              "type": "object",
+              "properties": {
+                "type": { "$ref": "common.schema.json#/$defs/conceptType" },
+                "set_in_session": { "type": "string", "format": "uuid" },
+                "set_at": { "type": "string", "format": "date-time" }
+              },
+              "required": ["type", "set_in_session", "set_at"]
+            }
+          },
+          "created_in_session": { "type": "string", "format": "uuid" },
+          "created_at": { "type": "string", "format": "date-time" },
+          "status": {
+            "type": "string",
+            "enum": ["active", "deprecated", "merged_into"],
+            "description": "active: live in the HCT. deprecated: obsoleted, not in active tree. merged_into: absorbed by another concept."
+          },
+          "merged_into_id": {
+            "oneOf": [{ "$ref": "common.schema.json#/$defs/conceptId" }, { "type": "null" }],
+            "description": "If status = merged_into, the surviving concept ID."
+          },
+          "aliases": {
+            "type": "array",
+            "items": { "$ref": "common.schema.json#/$defs/conceptId" },
+            "description": "Other concept IDs that have been merged into this one. Enables reverse lookup."
+          },
+          "fingerprint": {
+            "type": "object",
+            "description": "Composite identity fingerprint used for matching during merges.",
+            "properties": {
+              "type": { "$ref": "common.schema.json#/$defs/conceptType" },
+              "normalized_label": {
+                "type": "string",
+                "description": "Lowercased, stopwords removed, stemmed. Used for similarity matching."
+              },
+              "parent_path_types": {
+                "type": "array",
+                "items": { "$ref": "common.schema.json#/$defs/conceptType" },
+                "description": "Type sequence from root to this concept's parent. Structural position fingerprint."
+              },
+              "description_hash": {
+                "type": "string",
+                "description": "SimHash or similar locality-sensitive hash of the description. Concepts with similar descriptions produce similar hashes."
+              }
+            },
+            "required": ["type", "normalized_label", "parent_path_types"]
+          },
+          "session_appearances": {
+            "type": "array",
+            "description": "Every session that referenced or modified this concept.",
+            "items": {
+              "type": "object",
+              "properties": {
+                "session_id": { "type": "string", "format": "uuid" },
+                "action": {
+                  "type": "string",
+                  "enum": ["created", "referenced", "updated", "reparented", "deprecated", "reactivated"]
+                },
+                "at": { "type": "string", "format": "date-time" }
+              },
+              "required": ["session_id", "action", "at"]
+            }
+          }
+        },
+        "required": ["concept_id", "canonical_label", "concept_type", "status", "created_in_session", "created_at", "fingerprint", "session_appearances"]
+      }
+    }
+  },
+  "required": ["registry_version", "last_updated", "entries"]
+}

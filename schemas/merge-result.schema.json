@@ -1,0 +1,108 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://architecture-squad/schemas/merge-result",
+  "title": "Merge Result",
+  "description": "Dijkstra's output. An ordered sequence of edit operations that transforms the global HCT from version N to version N+1 by integrating Hawking's local concept tree. Every operation is validated against the tree grammar. Operations that fail validation become CONFLICTs for Noether to adjudicate.",
+
+  "type": "object",
+  "allOf": [{ "$ref": "common.schema.json#/$defs/artifactEnvelope" }],
+  "properties": {
+
+    "merge_metadata": {
+      "type": "object",
+      "properties": {
+        "local_graph_artifact_id": {
+          "type": "string", "format": "uuid",
+          "description": "Hawking's local-concept-graph artifact being merged."
+        },
+        "hct_version_before": {
+          "type": "integer",
+          "description": "Global HCT version this merge was computed against."
+        },
+        "hct_version_after": {
+          "type": "integer",
+          "description": "Proposed new version after merge. = before + 1."
+        },
+        "identity_resolutions_count": { "type": "integer", "minimum": 0 },
+        "operations_count": { "type": "integer", "minimum": 0 },
+        "conflicts_count": { "type": "integer", "minimum": 0 },
+        "narrative": {
+          "type": "string",
+          "description": "Dijkstra's summary of what this merge does and why."
+        }
+      },
+      "required": ["local_graph_artifact_id", "hct_version_before", "hct_version_after", "operations_count", "conflicts_count", "narrative"]
+    },
+
+    "identity_resolutions": {
+      "type": "array",
+      "description": "Deterministic resolution of each local provisional ID to a global anchor ID via optimal bipartite matching.",
+      "items": {
+        "type": "object",
+        "properties": {
+          "provisional_id": {
+            "type": "string", "pattern": "^LC-[a-z0-9-]+$"
+          },
+          "resolved_to": {
+            "oneOf": [{ "$ref": "common.schema.json#/$defs/conceptId" }, { "type": "null" }],
+            "description": "The assigned anchor ID. Null if resolution_type is 'ambiguous' (CONFLICT emitted instead)."
+          },
+          "resolution_type": {
+            "type": "string",
+            "enum": ["matched_existing", "new_anchor", "ambiguous"],
+            "description": "matched_existing: similarity score ≥ match_threshold. new_anchor: score ≤ reject_threshold, new C-{hex} ID generated. ambiguous: score between thresholds, algorithm cannot resolve deterministically — CONFLICT emitted."
+          },
+          "similarity_scores": {
+            "type": ["object", "null"],
+            "description": "Full scoring breakdown. Null for new_anchor (no candidates above reject threshold).",
+            "properties": {
+              "best_candidate_id": { "$ref": "common.schema.json#/$defs/conceptId" },
+              "composite_score": { "type": "number", "minimum": 0, "maximum": 1 },
+              "component_scores": {
+                "type": "object",
+                "properties": {
+                  "type_match": { "type": "number", "minimum": 0, "maximum": 1 },
+                  "label_similarity": { "type": "number", "minimum": 0, "maximum": 1 },
+                  "structural_position_match": { "type": "number", "minimum": 0, "maximum": 1 },
+                  "description_similarity": { "type": "number", "minimum": 0, "maximum": 1 }
+                }
+              },
+              "threshold_zone": {
+                "type": "string",
+                "enum": ["above_match", "ambiguous_zone", "below_reject"]
+              },
+              "match_threshold_used": { "type": "number" },
+              "reject_threshold_used": { "type": "number" }
+            }
+          },
+          "all_candidates": {
+            "type": "array",
+            "description": "All global candidates evaluated with their scores. For ambiguous resolutions: proves no candidate exceeds match threshold.",
+            "items": {
+              "type": "object",
+              "properties": {
+                "candidate_id": { "$ref": "common.schema.json#/$defs/conceptId" },
+                "composite_score": { "type": "number", "minimum": 0, "maximum": 1 }
+              },
+              "required": ["candidate_id", "composite_score"]
+            }
+          }
+        },
+        "required": ["provisional_id", "resolution_type"]
+      }
+    },
+
+    "operations": {
+      "type": "array",
+      "description": "Ordered sequence of edit operations to apply to the global HCT. Must be applied in order. Each operation was validated against the tree grammar.",
+      "items": { "$ref": "common.schema.json#/$defs/editOperation" }
+    },
+
+    "coherence_before": { "$ref": "common.schema.json#/$defs/coherenceScore" },
+    "coherence_after_projected": {
+      "$ref": "common.schema.json#/$defs/coherenceScore",
+      "description": "Dijkstra's projected coherence after all operations are applied. Noether will independently verify."
+    }
+  },
+  "required": ["merge_metadata", "identity_resolutions", "operations", "coherence_before", "coherence_after_projected"]
+}

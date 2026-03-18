@@ -1,0 +1,184 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://architecture-squad/schemas/coherence-report",
+  "title": "Coherence Report",
+  "description": "Noether's output. An independent validation of Dijkstra's proposed merge operations against the tree grammar and coherence metrics. Noether has veto power — operations that would reduce coherence below threshold are blocked. CONFLICTs are raised for operations that cannot be automatically validated.",
+
+  "type": "object",
+  "allOf": [{ "$ref": "common.schema.json#/$defs/artifactEnvelope" }],
+  "properties": {
+
+    "review_metadata": {
+      "type": "object",
+      "properties": {
+        "merge_result_artifact_id": {
+          "type": "string", "format": "uuid"
+        },
+        "hct_version_reviewed": { "type": "integer" },
+        "verdict": {
+          "type": "string",
+          "enum": ["approved", "partial_approval", "blocked"],
+          "description": "approved: all operations pass, coherence maintained. partial_approval: some operations approved, CONFLICTs raised for others. blocked: merge would fundamentally damage tree coherence."
+        },
+        "verdict_rationale": { "type": "string" },
+        "operations_reviewed": { "type": "integer" },
+        "operations_approved": { "type": "integer" },
+        "operations_vetoed": { "type": "integer" },
+        "conflicts_raised": { "type": "integer" }
+      },
+      "required": ["merge_result_artifact_id", "hct_version_reviewed", "verdict", "operations_reviewed", "operations_approved"]
+    },
+
+    "grammar_validation": {
+      "type": "array",
+      "description": "Per-operation grammar validation results.",
+      "items": {
+        "type": "object",
+        "properties": {
+          "op_id": { "type": "string", "pattern": "^OP-\\d{6}$" },
+          "rules_checked": {
+            "type": "array",
+            "items": { "type": "string" },
+            "description": "Grammar rule IDs that were evaluated."
+          },
+          "rules_passed": {
+            "type": "array",
+            "items": { "type": "string" }
+          },
+          "rules_failed": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "rule_id": { "type": "string" },
+                "reason": { "type": "string" }
+              },
+              "required": ["rule_id", "reason"]
+            }
+          },
+          "verdict": {
+            "type": "string",
+            "enum": ["pass", "fail", "warn"]
+          }
+        },
+        "required": ["op_id", "rules_checked", "verdict"]
+      }
+    },
+
+    "coherence_analysis": {
+      "type": "object",
+      "properties": {
+        "before": { "$ref": "common.schema.json#/$defs/coherenceScore" },
+        "after_if_all_approved": { "$ref": "common.schema.json#/$defs/coherenceScore" },
+        "after_with_vetoes": {
+          "$ref": "common.schema.json#/$defs/coherenceScore",
+          "description": "Coherence if only approved operations are applied."
+        },
+        "delta": {
+          "type": "number",
+          "description": "Change in overall coherence. Negative values triggered the veto analysis."
+        },
+        "threshold": {
+          "type": "number",
+          "description": "Minimum acceptable coherence score. Merges that would drop below this are blocked."
+        }
+      },
+      "required": ["before", "after_if_all_approved", "delta", "threshold"]
+    },
+
+    "vetoed_operations": {
+      "type": "array",
+      "description": "Operations Noether has vetoed. These will NOT be applied to the HCT.",
+      "items": {
+        "type": "object",
+        "properties": {
+          "op_id": { "type": "string", "pattern": "^OP-\\d{6}$" },
+          "veto_reason": {
+            "type": "string",
+            "enum": [
+              "proof_invalid",
+              "grammar_violation",
+              "coherence_decrease",
+              "identity_ambiguity",
+              "oscillation_detected",
+              "evidence_insufficient",
+              "contradicts_anchored_concept"
+            ]
+          },
+          "explanation": { "type": "string" },
+          "suggested_alternatives": {
+            "type": "array",
+            "items": { "type": "string" },
+            "description": "What Dijkstra could do instead."
+          },
+          "overridable": {
+            "type": "boolean",
+            "description": "Can this veto be overridden by human intervention?"
+          }
+        },
+        "required": ["op_id", "veto_reason", "explanation", "overridable"]
+      }
+    },
+
+    "conflicts": {
+      "type": "array",
+      "description": "Situations where Noether cannot determine the correct outcome. These require Dijkstra revision or human input.",
+      "items": {
+        "type": "object",
+        "properties": {
+          "conflict_id": { "type": "string" },
+          "related_op_ids": {
+            "type": "array",
+            "items": { "type": "string", "pattern": "^OP-\\d{6}$" }
+          },
+          "conflict_type": {
+            "type": "string",
+            "enum": [
+              "identity_collision",
+              "structural_paradox",
+              "evidence_contradiction",
+              "oscillation_loop",
+              "coherence_deadlock"
+            ],
+            "description": "identity_collision: two local concepts match the same global concept differently. structural_paradox: merge would require a state the grammar cannot express. evidence_contradiction: new evidence directly contradicts existing evidence on same concept. oscillation_loop: concept is being re-added after recent deprecation. coherence_deadlock: no combination of approved/vetoed operations achieves acceptable coherence."
+          },
+          "description": { "type": "string" },
+          "severity": { "$ref": "common.schema.json#/$defs/severity" },
+          "involved_concepts": {
+            "type": "array",
+            "items": { "$ref": "common.schema.json#/$defs/conceptId" }
+          },
+          "resolution_options": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "option": { "type": "string" },
+                "coherence_impact": { "type": "number" },
+                "trade_off": { "type": "string" }
+              },
+              "required": ["option", "coherence_impact"]
+            }
+          }
+        },
+        "required": ["conflict_id", "conflict_type", "description", "severity", "involved_concepts"]
+      }
+    },
+
+    "structural_invariant_checks": {
+      "type": "array",
+      "description": "Results of checking all grammar structural invariants against the post-merge tree.",
+      "items": {
+        "type": "object",
+        "properties": {
+          "rule_id": { "type": "string" },
+          "name": { "type": "string" },
+          "passed": { "type": "boolean" },
+          "details": { "type": "string" }
+        },
+        "required": ["rule_id", "name", "passed"]
+      }
+    }
+  },
+  "required": ["review_metadata", "grammar_validation", "coherence_analysis"]
+}

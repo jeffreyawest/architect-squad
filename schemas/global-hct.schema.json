@@ -1,0 +1,125 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://architecture-squad/schemas/global-hct",
+  "title": "Global Hawking Concept Tree (HCT) — Graph Model",
+  "description": "The living concept graph that persists across all sessions. A labeled property graph where 'contains' edges form the hierarchical spanning tree and all other edge types express cross-cutting relationships. The contains-edge subgraph must form a valid tree (connected, acyclic, single-parent). Mutated only through validated edit operations.",
+
+  "type": "object",
+  "properties": {
+
+    "hct_version": {
+      "type": "integer", "minimum": 1,
+      "description": "Monotonically increasing. Incremented on every successful merge."
+    },
+    "last_updated": { "type": "string", "format": "date-time" },
+    "last_session_id": { "type": "string", "format": "uuid" },
+    "total_sessions_merged": { "type": "integer", "minimum": 0 },
+
+    "coherence": { "$ref": "common.schema.json#/$defs/coherenceScore" },
+
+    "root_node_id": {
+      "$ref": "common.schema.json#/$defs/conceptId",
+      "description": "Root of the contains-edge spanning tree."
+    },
+
+    "nodes": {
+      "type": "array",
+      "description": "All active concept nodes. Deprecated nodes are removed but remain in the identity registry.",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": { "$ref": "common.schema.json#/$defs/conceptId" },
+          "label": { "type": "string", "maxLength": 120 },
+          "description": { "type": "string", "maxLength": 1000 },
+          "concept_type": { "$ref": "common.schema.json#/$defs/conceptType" },
+          "stability": {
+            "type": "string",
+            "enum": ["volatile", "stabilizing", "stable", "anchored"],
+            "description": "volatile: changed in last 2 sessions. stabilizing: changed in last 5 but not last 2. stable: unchanged for 5+ sessions. anchored: unchanged for 10+ and referenced by decisions."
+          },
+          "first_seen_session": { "type": "string", "format": "uuid" },
+          "last_modified_session": { "type": "string", "format": "uuid" },
+          "modification_count": { "type": "integer", "minimum": 0 },
+          "evidence": {
+            "type": "array",
+            "items": { "$ref": "common.schema.json#/$defs/evidenceRef" },
+            "description": "Accumulated evidence across all sessions. Append-only."
+          },
+          "attributes": {
+            "type": "object",
+            "additionalProperties": {
+              "oneOf": [
+                { "type": "string" }, { "type": "number" },
+                { "type": "boolean" }, { "type": "array", "items": { "type": "string" } }
+              ]
+            }
+          }
+        },
+        "required": ["id", "label", "description", "concept_type", "stability", "first_seen_session", "last_modified_session", "evidence"]
+      }
+    },
+
+    "edges": {
+      "type": "array",
+      "description": "All typed edges. 'contains' edges form the hierarchical spanning tree. All other types are cross-cutting relationships. Grammar invariant: the contains-edge subgraph must be a valid tree.",
+      "items": {
+        "type": "object",
+        "properties": {
+          "source": { "$ref": "common.schema.json#/$defs/conceptId" },
+          "target": { "$ref": "common.schema.json#/$defs/conceptId" },
+          "type": {
+            "type": "string",
+            "enum": [
+              "contains",
+              "depends_on", "enables", "constrains", "contradicts",
+              "extends", "implements", "alternative_to", "precedes",
+              "requires", "mitigates"
+            ]
+          },
+          "description": { "type": "string", "maxLength": 500 },
+          "strength": {
+            "type": "string",
+            "enum": ["strong", "moderate", "weak", "speculative"]
+          },
+          "first_seen_session": { "type": "string", "format": "uuid" },
+          "last_confirmed_session": { "type": "string", "format": "uuid" },
+          "evidence": {
+            "type": "array",
+            "items": { "$ref": "common.schema.json#/$defs/evidenceRef" },
+            "description": "Evidence supporting this edge. Accumulated across sessions."
+          }
+        },
+        "required": ["source", "target", "type", "first_seen_session"]
+      }
+    },
+
+    "graph_statistics": {
+      "type": "object",
+      "description": "Computed stats for quick assessment without traversing the full graph.",
+      "properties": {
+        "total_nodes": { "type": "integer" },
+        "total_edges": { "type": "integer" },
+        "contains_edges": { "type": "integer" },
+        "cross_cutting_edges": { "type": "integer" },
+        "max_depth": { "type": "integer" },
+        "stability_distribution": {
+          "type": "object",
+          "properties": {
+            "volatile": { "type": "integer" },
+            "stabilizing": { "type": "integer" },
+            "stable": { "type": "integer" },
+            "anchored": { "type": "integer" }
+          }
+        }
+      }
+    },
+
+    "unresolved_conflicts": {
+      "type": "array",
+      "description": "CONFLICT operations from the most recent merge that could not be automatically resolved.",
+      "items": { "$ref": "common.schema.json#/$defs/editOperation" }
+    }
+  },
+
+  "required": ["hct_version", "last_updated", "total_sessions_merged", "coherence", "root_node_id", "nodes", "edges"]
+}

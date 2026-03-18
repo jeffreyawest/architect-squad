@@ -1,0 +1,138 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://architecture-squad/schemas/local-concept-graph",
+  "title": "Local Concept Graph",
+  "description": "Hawking's primary output. A labeled property graph of concepts extracted from a SINGLE input in a SINGLE session. Hierarchy is expressed as 'contains' edges alongside all other relationship types — one unified structure, no joins. The concept-tree.json (nested view) and ASCII hierarchy are derived from this graph's contains-edge subgraph.",
+
+  "type": "object",
+  "allOf": [{ "$ref": "common.schema.json#/$defs/artifactEnvelope" }],
+  "properties": {
+
+    "extraction_metadata": {
+      "type": "object",
+      "properties": {
+        "root_node_id": {
+          "type": "string", "pattern": "^LC-[a-z0-9-]+$",
+          "description": "The root of the contains-edge subgraph. All other nodes are reachable via contains edges from here."
+        },
+        "total_nodes": { "type": "integer", "minimum": 1 },
+        "total_edges": { "type": "integer", "minimum": 0 },
+        "max_depth": {
+          "type": "integer", "minimum": 1,
+          "description": "Max depth of the contains-edge spanning tree."
+        },
+        "coherence_score": {
+          "type": "number", "minimum": 0, "maximum": 1,
+          "description": "Coherence of this LOCAL extraction."
+        },
+        "processing_notes": { "type": "string" }
+      },
+      "required": ["root_node_id", "total_nodes", "total_edges", "coherence_score"]
+    },
+
+    "nodes": {
+      "type": "array",
+      "description": "All concept nodes. Order is not significant — structure is expressed entirely through edges.",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string", "pattern": "^LC-[a-z0-9-]+$",
+            "description": "Local provisional ID. Resolved to anchor C-{hex} ID during merge."
+          },
+          "label": { "type": "string", "maxLength": 120 },
+          "description": { "type": "string", "maxLength": 1000 },
+          "concept_type": { "$ref": "common.schema.json#/$defs/conceptType" },
+          "lifecycle": {
+            "type": "string",
+            "enum": ["introduced", "refined", "stable", "questioned", "obsolete"],
+            "description": "How this concept evolved WITHIN THIS INPUT."
+          },
+          "evidence": {
+            "type": "array",
+            "items": { "$ref": "common.schema.json#/$defs/evidenceRef" }
+          },
+          "identity_hints": {
+            "type": "object",
+            "properties": {
+              "likely_matches": {
+                "type": "array",
+                "items": { "type": "string" },
+                "description": "Candidate labels from prior knowledge hinted at in the input."
+              },
+              "is_novel": { "type": "boolean" }
+            }
+          },
+          "attributes": {
+            "type": "object",
+            "additionalProperties": {
+              "oneOf": [
+                { "type": "string" }, { "type": "number" },
+                { "type": "boolean" }, { "type": "array", "items": { "type": "string" } }
+              ]
+            }
+          }
+        },
+        "required": ["id", "label", "description", "concept_type", "lifecycle", "evidence"]
+      }
+    },
+
+    "edges": {
+      "type": "array",
+      "description": "All typed edges between concept nodes. 'contains' edges express hierarchy. All other edge types express cross-cutting relationships. One unified structure.",
+      "items": {
+        "type": "object",
+        "properties": {
+          "source": { "type": "string", "pattern": "^LC-[a-z0-9-]+$" },
+          "target": { "type": "string", "pattern": "^LC-[a-z0-9-]+$" },
+          "type": {
+            "type": "string",
+            "enum": [
+              "contains",
+              "depends_on", "enables", "constrains", "contradicts",
+              "extends", "implements", "alternative_to", "precedes",
+              "requires", "mitigates"
+            ],
+            "description": "'contains' = hierarchical parent→child. All others = cross-cutting relationships."
+          },
+          "description": { "type": "string", "maxLength": 500 },
+          "strength": {
+            "type": "string",
+            "enum": ["strong", "moderate", "weak", "speculative"],
+            "description": "Evidence-based strength. Not applicable to 'contains' edges (always strong)."
+          },
+          "evidence": {
+            "type": "array",
+            "items": { "$ref": "common.schema.json#/$defs/evidenceRef" },
+            "description": "Evidence supporting this edge. Contains edges inherit parent node evidence. Cross-cutting edges should have their own."
+          }
+        },
+        "required": ["source", "target", "type"]
+      }
+    },
+
+    "coherence_issues": {
+      "type": "array",
+      "description": "Tensions within THIS input that Hawking could not resolve.",
+      "items": {
+        "type": "object",
+        "properties": {
+          "issue_id": { "type": "string" },
+          "type": {
+            "type": "string",
+            "enum": ["contradiction", "ambiguity", "gap", "circular_dependency", "scope_creep"]
+          },
+          "involved_nodes": {
+            "type": "array",
+            "items": { "type": "string", "pattern": "^LC-[a-z0-9-]+$" }
+          },
+          "description": { "type": "string" },
+          "severity": { "$ref": "common.schema.json#/$defs/severity" }
+        },
+        "required": ["issue_id", "type", "involved_nodes", "description", "severity"]
+      }
+    }
+  },
+
+  "required": ["extraction_metadata", "nodes", "edges"]
+}

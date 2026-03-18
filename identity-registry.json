@@ -1,0 +1,3412 @@
+{
+  "registry_version": 2,
+  "last_updated": "2026-03-18T02:27:01.004Z",
+  "entries": [
+    {
+      "concept_id": "C-575df62d",
+      "canonical_label": "Architecture",
+      "label_history": [],
+      "concept_type": "domain",
+      "type_history": [],
+      "created_in_session": "ff4d79bd-ad5a-44ce-8b90-109cb2a2e73f",
+      "created_at": "2026-03-17T21:35:06.261Z",
+      "status": "active",
+      "merged_into_id": null,
+      "aliases": [],
+      "fingerprint": {
+        "type": "domain",
+        "normalized_label": "architecture",
+        "parent_path_types": []
+      },
+      "session_appearances": [
+        {
+          "session_id": "ff4d79bd-ad5a-44ce-8b90-109cb2a2e73f",
+          "action": "created",
+          "at": "2026-03-17T21:35:06.261Z"
+        }
+      ]
+    },
+    {
+      "concept_id": "C-af4646ee",
+      "canonical_label": "Agent Memory System",
+      "label_history": [],
+      "concept_type": "domain",
+      "type_history": [],
+      "created_in_session": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "created_at": "2026-03-18T02:27:01.004Z",
+      "status": "active",
+      "merged_into_id": null,
+      "aliases": [
+        "LC-agent-memory-system"
+      ],
+      "fingerprint": {
+        "type": "domain",
+        "normalized_label": "agent-memory-system",
+        "parent_path_types": [
+          "domain"
+        ]
+      },
+      "session_appearances": [
+        {
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+          "action": "created",
+          "at": "2026-03-18T02:27:01.004Z"
+        }
+      ]
+    },
+    {
+      "concept_id": "C-7001604f",
+      "canonical_label": "Memory Architecture Fundamentals",
+      "label_history": [],
+      "concept_type": "domain",
+      "type_history": [],
+      "created_in_session": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "created_at": "2026-03-18T02:27:01.004Z",
+      "status": "active",
+      "merged_into_id": null,
+      "aliases": [
+        "LC-memory-architecture-fundamentals"
+      ],
+      "fingerprint": {
+        "type": "domain",
+        "normalized_label": "memory-architecture-fundamentals",
+        "parent_path_types": [
+          "domain",
+          "domain"
+        ]
+      },
+      "session_appearances": [
+        {
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+          "action": "created",
+          "at": "2026-03-18T02:27:01.004Z"
+        }
+      ]
+    },
+    {
+      "concept_id": "C-09eb1c68",
+      "canonical_label": "Three-File Memory System",
+      "label_history": [],
+      "concept_type": "pattern",
+      "type_history": [],
+      "created_in_session": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "created_at": "2026-03-18T02:27:01.004Z",
+      "status": "active",
+      "merged_into_id": null,
+      "aliases": [
+        "LC-three-file-system"
+      ],
+      "fingerprint": {
+        "type": "pattern",
+        "normalized_label": "three-file-memory-system",
+        "parent_path_types": [
+          "domain",
+          "domain",
+          "domain"
+        ]
+      },
+      "session_appearances": [
+        {
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+          "action": "created",
+          "at": "2026-03-18T02:27:01.004Z"
+        }
+      ]
+    },
+    {
+      "concept_id": "C-e6fce4f4",
+      "canonical_label": "IDEA-Method Second Brain",
+      "label_history": [],
+      "concept_type": "pattern",
+      "type_history": [],
+      "created_in_session": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "created_at": "2026-03-18T02:27:01.004Z",
+      "status": "active",
+      "merged_into_id": null,
+      "aliases": [
+        "LC-idea-method-second-brain"
+      ],
+      "fingerprint": {
+        "type": "pattern",
+        "normalized_label": "idea-method-second-brain",
+        "parent_path_types": [
+          "domain",
+          "domain",
+          "domain"
+        ]
+      },
+      "session_appearances": [
+        {
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+          "action": "created",
+          "at": "2026-03-18T02:27:01.004Z"
+        }
+      ]
+    },
+    {
+      "concept_id": "C-df2a136a",
+      "canonical_label": "Forgetting as Architecture",
+      "label_history": [],
+      "concept_type": "quality_attribute",
+      "type_history": [],
+      "created_in_session": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "created_at": "2026-03-18T02:27:01.004Z",
+      "status": "active",
+      "merged_into_id": null,
+      "aliases": [
+        "LC-forgetting-as-architecture"
+      ],
+      "fingerprint": {
+        "type": "quality_attribute",
+        "normalized_label": "forgetting-as-architecture",
+        "parent_path_types": [
+          "domain",
+          "domain",
+          "domain"
+        ]
+      },
+      "session_appearances": [
+        {
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+          "action": "created",
+          "at": "2026-03-18T02:27:01.004Z"
+        }
+      ]
+    },
+    {
+      "concept_id": "C-66a4c4cf",
+      "canonical_label": "Concept Identity",
+      "label_history": [],
+      "concept_type": "constraint",
+      "type_history": [],
+      "created_in_session": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "created_at": "2026-03-18T02:27:01.004Z",
+      "status": "active",
+      "merged_into_id": null,
+      "aliases": [
+        "LC-concept-identity"
+      ],
+      "fingerprint": {
+        "type": "constraint",
+        "normalized_label": "concept-identity",
+        "parent_path_types": [
+          "domain",
+          "domain",
+          "domain"
+        ]
+      },
+      "session_appearances": [
+        {
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+          "action": "created",
+          "at": "2026-03-18T02:27:01.004Z"
+        }
+      ]
+    },
+    {
+      "concept_id": "C-4f7390e6",
+      "canonical_label": "Cold Start / Boot Sequence",
+      "label_history": [],
+      "concept_type": "constraint",
+      "type_history": [],
+      "created_in_session": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "created_at": "2026-03-18T02:27:01.004Z",
+      "status": "active",
+      "merged_into_id": null,
+      "aliases": [
+        "LC-cold-start-boot-sequence"
+      ],
+      "fingerprint": {
+        "type": "constraint",
+        "normalized_label": "cold-start-/-boot-sequence",
+        "parent_path_types": [
+          "domain",
+          "domain",
+          "domain"
+        ]
+      },
+      "session_appearances": [
+        {
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+          "action": "created",
+          "at": "2026-03-18T02:27:01.004Z"
+        }
+      ]
+    },
+    {
+      "concept_id": "C-da80c548",
+      "canonical_label": "Emotional Register",
+      "label_history": [],
+      "concept_type": "component",
+      "type_history": [],
+      "created_in_session": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "created_at": "2026-03-18T02:27:01.004Z",
+      "status": "active",
+      "merged_into_id": null,
+      "aliases": [
+        "LC-emotional-register"
+      ],
+      "fingerprint": {
+        "type": "component",
+        "normalized_label": "emotional-register",
+        "parent_path_types": [
+          "domain",
+          "domain",
+          "component"
+        ]
+      },
+      "session_appearances": [
+        {
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+          "action": "created",
+          "at": "2026-03-18T02:27:01.004Z"
+        }
+      ]
+    },
+    {
+      "concept_id": "C-2fd7441e",
+      "canonical_label": "Intelligence Cycle & Spiral",
+      "label_history": [],
+      "concept_type": "pattern",
+      "type_history": [],
+      "created_in_session": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "created_at": "2026-03-18T02:27:01.004Z",
+      "status": "active",
+      "merged_into_id": null,
+      "aliases": [
+        "LC-intelligence-cycle"
+      ],
+      "fingerprint": {
+        "type": "pattern",
+        "normalized_label": "intelligence-cycle-&-spiral",
+        "parent_path_types": [
+          "domain",
+          "domain"
+        ]
+      },
+      "session_appearances": [
+        {
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+          "action": "created",
+          "at": "2026-03-18T02:27:01.004Z"
+        }
+      ]
+    },
+    {
+      "concept_id": "C-c5c4d519",
+      "canonical_label": "Collection Phase",
+      "label_history": [],
+      "concept_type": "capability",
+      "type_history": [],
+      "created_in_session": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "created_at": "2026-03-18T02:27:01.004Z",
+      "status": "active",
+      "merged_into_id": null,
+      "aliases": [
+        "LC-collection-phase"
+      ],
+      "fingerprint": {
+        "type": "capability",
+        "normalized_label": "collection-phase",
+        "parent_path_types": [
+          "domain",
+          "domain",
+          "pattern"
+        ]
+      },
+      "session_appearances": [
+        {
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+          "action": "created",
+          "at": "2026-03-18T02:27:01.004Z"
+        }
+      ]
+    },
+    {
+      "concept_id": "C-76b93f96",
+      "canonical_label": "Processing Phase",
+      "label_history": [],
+      "concept_type": "capability",
+      "type_history": [],
+      "created_in_session": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "created_at": "2026-03-18T02:27:01.004Z",
+      "status": "active",
+      "merged_into_id": null,
+      "aliases": [
+        "LC-processing-phase"
+      ],
+      "fingerprint": {
+        "type": "capability",
+        "normalized_label": "processing-phase",
+        "parent_path_types": [
+          "domain",
+          "domain",
+          "pattern"
+        ]
+      },
+      "session_appearances": [
+        {
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+          "action": "created",
+          "at": "2026-03-18T02:27:01.004Z"
+        }
+      ]
+    },
+    {
+      "concept_id": "C-5616fb90",
+      "canonical_label": "Analysis Phase",
+      "label_history": [],
+      "concept_type": "capability",
+      "type_history": [],
+      "created_in_session": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "created_at": "2026-03-18T02:27:01.004Z",
+      "status": "active",
+      "merged_into_id": null,
+      "aliases": [
+        "LC-analysis-phase"
+      ],
+      "fingerprint": {
+        "type": "capability",
+        "normalized_label": "analysis-phase",
+        "parent_path_types": [
+          "domain",
+          "domain",
+          "pattern"
+        ]
+      },
+      "session_appearances": [
+        {
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+          "action": "created",
+          "at": "2026-03-18T02:27:01.004Z"
+        }
+      ]
+    },
+    {
+      "concept_id": "C-3d52b460",
+      "canonical_label": "Dissemination Phase",
+      "label_history": [],
+      "concept_type": "capability",
+      "type_history": [],
+      "created_in_session": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "created_at": "2026-03-18T02:27:01.004Z",
+      "status": "active",
+      "merged_into_id": null,
+      "aliases": [
+        "LC-dissemination-phase"
+      ],
+      "fingerprint": {
+        "type": "capability",
+        "normalized_label": "dissemination-phase",
+        "parent_path_types": [
+          "domain",
+          "domain",
+          "pattern"
+        ]
+      },
+      "session_appearances": [
+        {
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+          "action": "created",
+          "at": "2026-03-18T02:27:01.004Z"
+        }
+      ]
+    },
+    {
+      "concept_id": "C-232b24d8",
+      "canonical_label": "Intelligence Spiral",
+      "label_history": [],
+      "concept_type": "pattern",
+      "type_history": [],
+      "created_in_session": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "created_at": "2026-03-18T02:27:01.004Z",
+      "status": "active",
+      "merged_into_id": null,
+      "aliases": [
+        "LC-intelligence-spiral"
+      ],
+      "fingerprint": {
+        "type": "pattern",
+        "normalized_label": "intelligence-spiral",
+        "parent_path_types": [
+          "domain",
+          "domain",
+          "pattern"
+        ]
+      },
+      "session_appearances": [
+        {
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+          "action": "created",
+          "at": "2026-03-18T02:27:01.004Z"
+        }
+      ]
+    },
+    {
+      "concept_id": "C-d1cdca7b",
+      "canonical_label": "Pattern Extraction Under Compression",
+      "label_history": [],
+      "concept_type": "constraint",
+      "type_history": [],
+      "created_in_session": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "created_at": "2026-03-18T02:27:01.004Z",
+      "status": "active",
+      "merged_into_id": null,
+      "aliases": [
+        "LC-pattern-extraction-under-compression"
+      ],
+      "fingerprint": {
+        "type": "constraint",
+        "normalized_label": "pattern-extraction-under-compression",
+        "parent_path_types": [
+          "domain",
+          "domain",
+          "pattern"
+        ]
+      },
+      "session_appearances": [
+        {
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+          "action": "created",
+          "at": "2026-03-18T02:27:01.004Z"
+        }
+      ]
+    },
+    {
+      "concept_id": "C-e81a31c9",
+      "canonical_label": "Salience Scoring",
+      "label_history": [],
+      "concept_type": "component",
+      "type_history": [],
+      "created_in_session": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "created_at": "2026-03-18T02:27:01.004Z",
+      "status": "active",
+      "merged_into_id": null,
+      "aliases": [
+        "LC-salience-scoring"
+      ],
+      "fingerprint": {
+        "type": "component",
+        "normalized_label": "salience-scoring",
+        "parent_path_types": [
+          "domain",
+          "domain"
+        ]
+      },
+      "session_appearances": [
+        {
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+          "action": "created",
+          "at": "2026-03-18T02:27:01.004Z"
+        }
+      ]
+    },
+    {
+      "concept_id": "C-4d6029a0",
+      "canonical_label": "Dual-Signal Salience Model",
+      "label_history": [],
+      "concept_type": "component",
+      "type_history": [],
+      "created_in_session": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "created_at": "2026-03-18T02:27:01.004Z",
+      "status": "active",
+      "merged_into_id": null,
+      "aliases": [
+        "LC-dual-signal-model"
+      ],
+      "fingerprint": {
+        "type": "component",
+        "normalized_label": "dual-signal-salience-model",
+        "parent_path_types": [
+          "domain",
+          "domain",
+          "component"
+        ]
+      },
+      "session_appearances": [
+        {
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+          "action": "created",
+          "at": "2026-03-18T02:27:01.004Z"
+        }
+      ]
+    },
+    {
+      "concept_id": "C-45cbca05",
+      "canonical_label": "Salience Decay Formula",
+      "label_history": [],
+      "concept_type": "component",
+      "type_history": [],
+      "created_in_session": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "created_at": "2026-03-18T02:27:01.004Z",
+      "status": "active",
+      "merged_into_id": null,
+      "aliases": [
+        "LC-salience-decay-formula"
+      ],
+      "fingerprint": {
+        "type": "component",
+        "normalized_label": "salience-decay-formula",
+        "parent_path_types": [
+          "domain",
+          "domain",
+          "component"
+        ]
+      },
+      "session_appearances": [
+        {
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+          "action": "created",
+          "at": "2026-03-18T02:27:01.004Z"
+        }
+      ]
+    },
+    {
+      "concept_id": "C-21754415",
+      "canonical_label": "Accelerated Decay for Uncorroborated Atoms",
+      "label_history": [],
+      "concept_type": "component",
+      "type_history": [],
+      "created_in_session": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "created_at": "2026-03-18T02:27:01.004Z",
+      "status": "active",
+      "merged_into_id": null,
+      "aliases": [
+        "LC-accelerated-decay"
+      ],
+      "fingerprint": {
+        "type": "component",
+        "normalized_label": "accelerated-decay-for-uncorroborated-atoms",
+        "parent_path_types": [
+          "domain",
+          "domain",
+          "component"
+        ]
+      },
+      "session_appearances": [
+        {
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+          "action": "created",
+          "at": "2026-03-18T02:27:01.004Z"
+        }
+      ]
+    },
+    {
+      "concept_id": "C-700db098",
+      "canonical_label": "Capture-Time Routing",
+      "label_history": [],
+      "concept_type": "component",
+      "type_history": [],
+      "created_in_session": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "created_at": "2026-03-18T02:27:01.004Z",
+      "status": "active",
+      "merged_into_id": null,
+      "aliases": [
+        "LC-capture-time-routing"
+      ],
+      "fingerprint": {
+        "type": "component",
+        "normalized_label": "capture-time-routing",
+        "parent_path_types": [
+          "domain",
+          "domain",
+          "component"
+        ]
+      },
+      "session_appearances": [
+        {
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+          "action": "created",
+          "at": "2026-03-18T02:27:01.004Z"
+        }
+      ]
+    },
+    {
+      "concept_id": "C-1d8efe10",
+      "canonical_label": "Salience vs Confidence Dissociation",
+      "label_history": [],
+      "concept_type": "component",
+      "type_history": [],
+      "created_in_session": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "created_at": "2026-03-18T02:27:01.004Z",
+      "status": "active",
+      "merged_into_id": null,
+      "aliases": [
+        "LC-salience-confidence-dissociation"
+      ],
+      "fingerprint": {
+        "type": "component",
+        "normalized_label": "salience-vs-confidence-dissociation",
+        "parent_path_types": [
+          "domain",
+          "domain",
+          "component"
+        ]
+      },
+      "session_appearances": [
+        {
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+          "action": "created",
+          "at": "2026-03-18T02:27:01.004Z"
+        }
+      ]
+    },
+    {
+      "concept_id": "C-dc8abcfe",
+      "canonical_label": "Novelty Floor / Anti-Preferential Attachment",
+      "label_history": [],
+      "concept_type": "component",
+      "type_history": [],
+      "created_in_session": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "created_at": "2026-03-18T02:27:01.004Z",
+      "status": "active",
+      "merged_into_id": null,
+      "aliases": [
+        "LC-novelty-floor"
+      ],
+      "fingerprint": {
+        "type": "component",
+        "normalized_label": "novelty-floor-/-anti-preferential-attachment",
+        "parent_path_types": [
+          "domain",
+          "domain",
+          "component"
+        ]
+      },
+      "session_appearances": [
+        {
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+          "action": "created",
+          "at": "2026-03-18T02:27:01.004Z"
+        }
+      ]
+    },
+    {
+      "concept_id": "C-e5e28965",
+      "canonical_label": "Stability Score",
+      "label_history": [],
+      "concept_type": "component",
+      "type_history": [],
+      "created_in_session": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "created_at": "2026-03-18T02:27:01.004Z",
+      "status": "active",
+      "merged_into_id": null,
+      "aliases": [
+        "LC-stability-score"
+      ],
+      "fingerprint": {
+        "type": "component",
+        "normalized_label": "stability-score",
+        "parent_path_types": [
+          "domain",
+          "domain",
+          "component"
+        ]
+      },
+      "session_appearances": [
+        {
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+          "action": "created",
+          "at": "2026-03-18T02:27:01.004Z"
+        }
+      ]
+    },
+    {
+      "concept_id": "C-1ce3857b",
+      "canonical_label": "Coherence \u00c3\u2014 Salience Boot Ranking",
+      "label_history": [],
+      "concept_type": "component",
+      "type_history": [],
+      "created_in_session": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "created_at": "2026-03-18T02:27:01.004Z",
+      "status": "active",
+      "merged_into_id": null,
+      "aliases": [
+        "LC-coherence-salience-ranking"
+      ],
+      "fingerprint": {
+        "type": "component",
+        "normalized_label": "coherence-\u00e3\u2014-salience-boot-ranking",
+        "parent_path_types": [
+          "domain",
+          "domain",
+          "component"
+        ]
+      },
+      "session_appearances": [
+        {
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+          "action": "created",
+          "at": "2026-03-18T02:27:01.004Z"
+        }
+      ]
+    },
+    {
+      "concept_id": "C-57d5018f",
+      "canonical_label": "NREM/REM Consolidation",
+      "label_history": [],
+      "concept_type": "component",
+      "type_history": [],
+      "created_in_session": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "created_at": "2026-03-18T02:27:01.004Z",
+      "status": "active",
+      "merged_into_id": null,
+      "aliases": [
+        "LC-nrem-rem-consolidation"
+      ],
+      "fingerprint": {
+        "type": "component",
+        "normalized_label": "nrem/rem-consolidation",
+        "parent_path_types": [
+          "domain",
+          "domain"
+        ]
+      },
+      "session_appearances": [
+        {
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+          "action": "created",
+          "at": "2026-03-18T02:27:01.004Z"
+        }
+      ]
+    },
+    {
+      "concept_id": "C-c2cdd75a",
+      "canonical_label": "NREM Phase",
+      "label_history": [],
+      "concept_type": "component",
+      "type_history": [],
+      "created_in_session": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "created_at": "2026-03-18T02:27:01.004Z",
+      "status": "active",
+      "merged_into_id": null,
+      "aliases": [
+        "LC-nrem-phase"
+      ],
+      "fingerprint": {
+        "type": "component",
+        "normalized_label": "nrem-phase",
+        "parent_path_types": [
+          "domain",
+          "domain",
+          "component"
+        ]
+      },
+      "session_appearances": [
+        {
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+          "action": "created",
+          "at": "2026-03-18T02:27:01.004Z"
+        }
+      ]
+    },
+    {
+      "concept_id": "C-02bd7a40",
+      "canonical_label": "REM Phase",
+      "label_history": [],
+      "concept_type": "component",
+      "type_history": [],
+      "created_in_session": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "created_at": "2026-03-18T02:27:01.004Z",
+      "status": "active",
+      "merged_into_id": null,
+      "aliases": [
+        "LC-rem-phase"
+      ],
+      "fingerprint": {
+        "type": "component",
+        "normalized_label": "rem-phase",
+        "parent_path_types": [
+          "domain",
+          "domain",
+          "component"
+        ]
+      },
+      "session_appearances": [
+        {
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+          "action": "created",
+          "at": "2026-03-18T02:27:01.004Z"
+        }
+      ]
+    },
+    {
+      "concept_id": "C-11470537",
+      "canonical_label": "Complementary Learning Systems Theory",
+      "label_history": [],
+      "concept_type": "pattern",
+      "type_history": [],
+      "created_in_session": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "created_at": "2026-03-18T02:27:01.004Z",
+      "status": "active",
+      "merged_into_id": null,
+      "aliases": [
+        "LC-complementary-learning-systems"
+      ],
+      "fingerprint": {
+        "type": "pattern",
+        "normalized_label": "complementary-learning-systems-theory",
+        "parent_path_types": [
+          "domain",
+          "domain",
+          "component"
+        ]
+      },
+      "session_appearances": [
+        {
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+          "action": "created",
+          "at": "2026-03-18T02:27:01.004Z"
+        }
+      ]
+    },
+    {
+      "concept_id": "C-06a13fc8",
+      "canonical_label": "STP vs LTP Weight Model",
+      "label_history": [],
+      "concept_type": "component",
+      "type_history": [],
+      "created_in_session": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "created_at": "2026-03-18T02:27:01.004Z",
+      "status": "active",
+      "merged_into_id": null,
+      "aliases": [
+        "LC-stp-vs-ltp"
+      ],
+      "fingerprint": {
+        "type": "component",
+        "normalized_label": "stp-vs-ltp-weight-model",
+        "parent_path_types": [
+          "domain",
+          "domain",
+          "component"
+        ]
+      },
+      "session_appearances": [
+        {
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+          "action": "created",
+          "at": "2026-03-18T02:27:01.004Z"
+        }
+      ]
+    },
+    {
+      "concept_id": "C-99e36b83",
+      "canonical_label": "Tag \u00e2\u2020\u2019 Replay \u00e2\u2020\u2019 Extract Pipeline",
+      "label_history": [],
+      "concept_type": "pattern",
+      "type_history": [],
+      "created_in_session": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "created_at": "2026-03-18T02:27:01.004Z",
+      "status": "active",
+      "merged_into_id": null,
+      "aliases": [
+        "LC-tag-replay-extract"
+      ],
+      "fingerprint": {
+        "type": "pattern",
+        "normalized_label": "tag-\u00e2\u2020\u2019-replay-\u00e2\u2020\u2019-extract-pipeline",
+        "parent_path_types": [
+          "domain",
+          "domain",
+          "component"
+        ]
+      },
+      "session_appearances": [
+        {
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+          "action": "created",
+          "at": "2026-03-18T02:27:01.004Z"
+        }
+      ]
+    },
+    {
+      "concept_id": "C-7ad585a4",
+      "canonical_label": "Theta-Gamma Coupling",
+      "label_history": [],
+      "concept_type": "pattern",
+      "type_history": [],
+      "created_in_session": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "created_at": "2026-03-18T02:27:01.004Z",
+      "status": "active",
+      "merged_into_id": null,
+      "aliases": [
+        "LC-theta-gamma-coupling"
+      ],
+      "fingerprint": {
+        "type": "pattern",
+        "normalized_label": "theta-gamma-coupling",
+        "parent_path_types": [
+          "domain",
+          "domain",
+          "component"
+        ]
+      },
+      "session_appearances": [
+        {
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+          "action": "created",
+          "at": "2026-03-18T02:27:01.004Z"
+        }
+      ]
+    },
+    {
+      "concept_id": "C-c72c4361",
+      "canonical_label": "Epoch Boundaries",
+      "label_history": [],
+      "concept_type": "decision",
+      "type_history": [],
+      "created_in_session": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "created_at": "2026-03-18T02:27:01.004Z",
+      "status": "active",
+      "merged_into_id": null,
+      "aliases": [
+        "LC-epoch-boundaries"
+      ],
+      "fingerprint": {
+        "type": "decision",
+        "normalized_label": "epoch-boundaries",
+        "parent_path_types": [
+          "domain",
+          "domain",
+          "component"
+        ]
+      },
+      "session_appearances": [
+        {
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+          "action": "created",
+          "at": "2026-03-18T02:27:01.004Z"
+        }
+      ]
+    },
+    {
+      "concept_id": "C-a109c457",
+      "canonical_label": "Ghost Atoms",
+      "label_history": [],
+      "concept_type": "pattern",
+      "type_history": [],
+      "created_in_session": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "created_at": "2026-03-18T02:27:01.004Z",
+      "status": "active",
+      "merged_into_id": null,
+      "aliases": [
+        "LC-ghost-atoms"
+      ],
+      "fingerprint": {
+        "type": "pattern",
+        "normalized_label": "ghost-atoms",
+        "parent_path_types": [
+          "domain",
+          "domain",
+          "component"
+        ]
+      },
+      "session_appearances": [
+        {
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+          "action": "created",
+          "at": "2026-03-18T02:27:01.004Z"
+        }
+      ]
+    },
+    {
+      "concept_id": "C-30f6cf95",
+      "canonical_label": "Reconsolidation Gap",
+      "label_history": [],
+      "concept_type": "pattern",
+      "type_history": [],
+      "created_in_session": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "created_at": "2026-03-18T02:27:01.004Z",
+      "status": "active",
+      "merged_into_id": null,
+      "aliases": [
+        "LC-reconsolidation-gap"
+      ],
+      "fingerprint": {
+        "type": "pattern",
+        "normalized_label": "reconsolidation-gap",
+        "parent_path_types": [
+          "domain",
+          "domain",
+          "component"
+        ]
+      },
+      "session_appearances": [
+        {
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+          "action": "created",
+          "at": "2026-03-18T02:27:01.004Z"
+        }
+      ]
+    },
+    {
+      "concept_id": "C-64cd4949",
+      "canonical_label": "Novelty-Gated Capture Window",
+      "label_history": [],
+      "concept_type": "component",
+      "type_history": [],
+      "created_in_session": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "created_at": "2026-03-18T02:27:01.004Z",
+      "status": "active",
+      "merged_into_id": null,
+      "aliases": [
+        "LC-novelty-gated-capture-window"
+      ],
+      "fingerprint": {
+        "type": "component",
+        "normalized_label": "novelty-gated-capture-window",
+        "parent_path_types": [
+          "domain",
+          "domain",
+          "component"
+        ]
+      },
+      "session_appearances": [
+        {
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+          "action": "created",
+          "at": "2026-03-18T02:27:01.004Z"
+        }
+      ]
+    },
+    {
+      "concept_id": "C-a25e0650",
+      "canonical_label": "Stable Pool Partition / CLS Invariant",
+      "label_history": [],
+      "concept_type": "constraint",
+      "type_history": [],
+      "created_in_session": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "created_at": "2026-03-18T02:27:01.004Z",
+      "status": "active",
+      "merged_into_id": null,
+      "aliases": [
+        "LC-stable-pool-partition"
+      ],
+      "fingerprint": {
+        "type": "constraint",
+        "normalized_label": "stable-pool-partition-/-cls-invariant",
+        "parent_path_types": [
+          "domain",
+          "domain",
+          "component"
+        ]
+      },
+      "session_appearances": [
+        {
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+          "action": "created",
+          "at": "2026-03-18T02:27:01.004Z"
+        }
+      ]
+    },
+    {
+      "concept_id": "C-debc7927",
+      "canonical_label": "Lateral Inhibition",
+      "label_history": [],
+      "concept_type": "pattern",
+      "type_history": [],
+      "created_in_session": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "created_at": "2026-03-18T02:27:01.004Z",
+      "status": "active",
+      "merged_into_id": null,
+      "aliases": [
+        "LC-lateral-inhibition"
+      ],
+      "fingerprint": {
+        "type": "pattern",
+        "normalized_label": "lateral-inhibition",
+        "parent_path_types": [
+          "domain",
+          "domain",
+          "component"
+        ]
+      },
+      "session_appearances": [
+        {
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+          "action": "created",
+          "at": "2026-03-18T02:27:01.004Z"
+        }
+      ]
+    },
+    {
+      "concept_id": "C-f1d8050c",
+      "canonical_label": "Consolidation Engine",
+      "label_history": [],
+      "concept_type": "component",
+      "type_history": [],
+      "created_in_session": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "created_at": "2026-03-18T02:27:01.004Z",
+      "status": "active",
+      "merged_into_id": null,
+      "aliases": [
+        "LC-consolidation-engine"
+      ],
+      "fingerprint": {
+        "type": "component",
+        "normalized_label": "consolidation-engine",
+        "parent_path_types": [
+          "domain",
+          "domain"
+        ]
+      },
+      "session_appearances": [
+        {
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+          "action": "created",
+          "at": "2026-03-18T02:27:01.004Z"
+        }
+      ]
+    },
+    {
+      "concept_id": "C-48b92b45",
+      "canonical_label": "MVCC / Snapshot Isolation",
+      "label_history": [],
+      "concept_type": "component",
+      "type_history": [],
+      "created_in_session": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "created_at": "2026-03-18T02:27:01.004Z",
+      "status": "active",
+      "merged_into_id": null,
+      "aliases": [
+        "LC-mvcc-snapshot-isolation"
+      ],
+      "fingerprint": {
+        "type": "component",
+        "normalized_label": "mvcc-/-snapshot-isolation",
+        "parent_path_types": [
+          "domain",
+          "domain",
+          "component"
+        ]
+      },
+      "session_appearances": [
+        {
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+          "action": "created",
+          "at": "2026-03-18T02:27:01.004Z"
+        }
+      ]
+    },
+    {
+      "concept_id": "C-ee269a4f",
+      "canonical_label": "Write Skew Tolerance",
+      "label_history": [],
+      "concept_type": "risk",
+      "type_history": [],
+      "created_in_session": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "created_at": "2026-03-18T02:27:01.004Z",
+      "status": "active",
+      "merged_into_id": null,
+      "aliases": [
+        "LC-write-skew-tolerance"
+      ],
+      "fingerprint": {
+        "type": "risk",
+        "normalized_label": "write-skew-tolerance",
+        "parent_path_types": [
+          "domain",
+          "domain",
+          "component"
+        ]
+      },
+      "session_appearances": [
+        {
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+          "action": "created",
+          "at": "2026-03-18T02:27:01.004Z"
+        }
+      ]
+    },
+    {
+      "concept_id": "C-a7ee98ec",
+      "canonical_label": "Cycle Manifest Specification",
+      "label_history": [],
+      "concept_type": "data_entity",
+      "type_history": [],
+      "created_in_session": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "created_at": "2026-03-18T02:27:01.004Z",
+      "status": "active",
+      "merged_into_id": null,
+      "aliases": [
+        "LC-cycle-manifest"
+      ],
+      "fingerprint": {
+        "type": "data_entity",
+        "normalized_label": "cycle-manifest-specification",
+        "parent_path_types": [
+          "domain",
+          "domain",
+          "component"
+        ]
+      },
+      "session_appearances": [
+        {
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+          "action": "created",
+          "at": "2026-03-18T02:27:01.004Z"
+        }
+      ]
+    },
+    {
+      "concept_id": "C-80701df5",
+      "canonical_label": "Convergence Rate Metric",
+      "label_history": [],
+      "concept_type": "data_entity",
+      "type_history": [],
+      "created_in_session": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "created_at": "2026-03-18T02:27:01.004Z",
+      "status": "active",
+      "merged_into_id": null,
+      "aliases": [
+        "LC-convergence-rate-metric"
+      ],
+      "fingerprint": {
+        "type": "data_entity",
+        "normalized_label": "convergence-rate-metric",
+        "parent_path_types": [
+          "domain",
+          "domain",
+          "component"
+        ]
+      },
+      "session_appearances": [
+        {
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+          "action": "created",
+          "at": "2026-03-18T02:27:01.004Z"
+        }
+      ]
+    },
+    {
+      "concept_id": "C-20218a20",
+      "canonical_label": "Consolidation Failure Detection",
+      "label_history": [],
+      "concept_type": "component",
+      "type_history": [],
+      "created_in_session": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "created_at": "2026-03-18T02:27:01.004Z",
+      "status": "active",
+      "merged_into_id": null,
+      "aliases": [
+        "LC-consolidation-failure-detection"
+      ],
+      "fingerprint": {
+        "type": "component",
+        "normalized_label": "consolidation-failure-detection",
+        "parent_path_types": [
+          "domain",
+          "domain",
+          "component"
+        ]
+      },
+      "session_appearances": [
+        {
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+          "action": "created",
+          "at": "2026-03-18T02:27:01.004Z"
+        }
+      ]
+    },
+    {
+      "concept_id": "C-d3109758",
+      "canonical_label": "Adaptive Hysteresis / Schmitt Trigger",
+      "label_history": [],
+      "concept_type": "component",
+      "type_history": [],
+      "created_in_session": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "created_at": "2026-03-18T02:27:01.004Z",
+      "status": "active",
+      "merged_into_id": null,
+      "aliases": [
+        "LC-adaptive-hysteresis"
+      ],
+      "fingerprint": {
+        "type": "component",
+        "normalized_label": "adaptive-hysteresis-/-schmitt-trigger",
+        "parent_path_types": [
+          "domain",
+          "domain",
+          "component"
+        ]
+      },
+      "session_appearances": [
+        {
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+          "action": "created",
+          "at": "2026-03-18T02:27:01.004Z"
+        }
+      ]
+    },
+    {
+      "concept_id": "C-a2eb6023",
+      "canonical_label": "Idempotent Upserts",
+      "label_history": [],
+      "concept_type": "component",
+      "type_history": [],
+      "created_in_session": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "created_at": "2026-03-18T02:27:01.004Z",
+      "status": "active",
+      "merged_into_id": null,
+      "aliases": [
+        "LC-idempotent-upserts"
+      ],
+      "fingerprint": {
+        "type": "component",
+        "normalized_label": "idempotent-upserts",
+        "parent_path_types": [
+          "domain",
+          "domain",
+          "component"
+        ]
+      },
+      "session_appearances": [
+        {
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+          "action": "created",
+          "at": "2026-03-18T02:27:01.004Z"
+        }
+      ]
+    },
+    {
+      "concept_id": "C-0319a0ad",
+      "canonical_label": "Two-Pass Architecture",
+      "label_history": [],
+      "concept_type": "pattern",
+      "type_history": [],
+      "created_in_session": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "created_at": "2026-03-18T02:27:01.004Z",
+      "status": "active",
+      "merged_into_id": null,
+      "aliases": [
+        "LC-two-pass-architecture"
+      ],
+      "fingerprint": {
+        "type": "pattern",
+        "normalized_label": "two-pass-architecture",
+        "parent_path_types": [
+          "domain",
+          "domain",
+          "component"
+        ]
+      },
+      "session_appearances": [
+        {
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+          "action": "created",
+          "at": "2026-03-18T02:27:01.004Z"
+        }
+      ]
+    },
+    {
+      "concept_id": "C-70c9cfcc",
+      "canonical_label": "Promotion Criteria",
+      "label_history": [],
+      "concept_type": "decision",
+      "type_history": [],
+      "created_in_session": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "created_at": "2026-03-18T02:27:01.004Z",
+      "status": "active",
+      "merged_into_id": null,
+      "aliases": [
+        "LC-promotion-criteria"
+      ],
+      "fingerprint": {
+        "type": "decision",
+        "normalized_label": "promotion-criteria",
+        "parent_path_types": [
+          "domain",
+          "domain",
+          "component"
+        ]
+      },
+      "session_appearances": [
+        {
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+          "action": "created",
+          "at": "2026-03-18T02:27:01.004Z"
+        }
+      ]
+    },
+    {
+      "concept_id": "C-866c9a7c",
+      "canonical_label": "~100-Line Procedural Memory Ceiling",
+      "label_history": [],
+      "concept_type": "constraint",
+      "type_history": [],
+      "created_in_session": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "created_at": "2026-03-18T02:27:01.004Z",
+      "status": "active",
+      "merged_into_id": null,
+      "aliases": [
+        "LC-procedural-memory-ceiling"
+      ],
+      "fingerprint": {
+        "type": "constraint",
+        "normalized_label": "~100-line-procedural-memory-ceiling",
+        "parent_path_types": [
+          "domain",
+          "domain",
+          "component"
+        ]
+      },
+      "session_appearances": [
+        {
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+          "action": "created",
+          "at": "2026-03-18T02:27:01.004Z"
+        }
+      ]
+    },
+    {
+      "concept_id": "C-28664d8b",
+      "canonical_label": "Fan-In Problem as Memory Consolidation",
+      "label_history": [],
+      "concept_type": "pattern",
+      "type_history": [],
+      "created_in_session": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "created_at": "2026-03-18T02:27:01.004Z",
+      "status": "active",
+      "merged_into_id": null,
+      "aliases": [
+        "LC-fan-in-problem"
+      ],
+      "fingerprint": {
+        "type": "pattern",
+        "normalized_label": "fan-in-problem-as-memory-consolidation",
+        "parent_path_types": [
+          "domain",
+          "domain",
+          "component"
+        ]
+      },
+      "session_appearances": [
+        {
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+          "action": "created",
+          "at": "2026-03-18T02:27:01.004Z"
+        }
+      ]
+    },
+    {
+      "concept_id": "C-f4cb5569",
+      "canonical_label": "Classification Architecture (5-Layer)",
+      "label_history": [],
+      "concept_type": "component",
+      "type_history": [],
+      "created_in_session": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "created_at": "2026-03-18T02:27:01.004Z",
+      "status": "active",
+      "merged_into_id": null,
+      "aliases": [
+        "LC-classification-architecture"
+      ],
+      "fingerprint": {
+        "type": "component",
+        "normalized_label": "classification-architecture-(5-layer)",
+        "parent_path_types": [
+          "domain",
+          "domain"
+        ]
+      },
+      "session_appearances": [
+        {
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+          "action": "created",
+          "at": "2026-03-18T02:27:01.004Z"
+        }
+      ]
+    },
+    {
+      "concept_id": "C-87b56e72",
+      "canonical_label": "Layer 1: Schema (20-Byte Tax)",
+      "label_history": [],
+      "concept_type": "component",
+      "type_history": [],
+      "created_in_session": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "created_at": "2026-03-18T02:27:01.004Z",
+      "status": "active",
+      "merged_into_id": null,
+      "aliases": [
+        "LC-schema-layer"
+      ],
+      "fingerprint": {
+        "type": "component",
+        "normalized_label": "layer-1:-schema-(20-byte-tax)",
+        "parent_path_types": [
+          "domain",
+          "domain",
+          "component"
+        ]
+      },
+      "session_appearances": [
+        {
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+          "action": "created",
+          "at": "2026-03-18T02:27:01.004Z"
+        }
+      ]
+    },
+    {
+      "concept_id": "C-de3fa02f",
+      "canonical_label": "Layer 2: Injection Ceiling",
+      "label_history": [],
+      "concept_type": "component",
+      "type_history": [],
+      "created_in_session": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "created_at": "2026-03-18T02:27:01.004Z",
+      "status": "active",
+      "merged_into_id": null,
+      "aliases": [
+        "LC-injection-ceiling"
+      ],
+      "fingerprint": {
+        "type": "component",
+        "normalized_label": "layer-2:-injection-ceiling",
+        "parent_path_types": [
+          "domain",
+          "domain",
+          "component"
+        ]
+      },
+      "session_appearances": [
+        {
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+          "action": "created",
+          "at": "2026-03-18T02:27:01.004Z"
+        }
+      ]
+    },
+    {
+      "concept_id": "C-093c2539",
+      "canonical_label": "Layer 3: Classification-Aware Traversal",
+      "label_history": [],
+      "concept_type": "component",
+      "type_history": [],
+      "created_in_session": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "created_at": "2026-03-18T02:27:01.004Z",
+      "status": "active",
+      "merged_into_id": null,
+      "aliases": [
+        "LC-classification-aware-traversal"
+      ],
+      "fingerprint": {
+        "type": "component",
+        "normalized_label": "layer-3:-classification-aware-traversal",
+        "parent_path_types": [
+          "domain",
+          "domain",
+          "component"
+        ]
+      },
+      "session_appearances": [
+        {
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+          "action": "created",
+          "at": "2026-03-18T02:27:01.004Z"
+        }
+      ]
+    },
+    {
+      "concept_id": "C-f57ceee4",
+      "canonical_label": "Layer 4: Reason-Code Registry",
+      "label_history": [],
+      "concept_type": "component",
+      "type_history": [],
+      "created_in_session": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "created_at": "2026-03-18T02:27:01.004Z",
+      "status": "active",
+      "merged_into_id": null,
+      "aliases": [
+        "LC-reason-code-registry"
+      ],
+      "fingerprint": {
+        "type": "component",
+        "normalized_label": "layer-4:-reason-code-registry",
+        "parent_path_types": [
+          "domain",
+          "domain",
+          "component"
+        ]
+      },
+      "session_appearances": [
+        {
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+          "action": "created",
+          "at": "2026-03-18T02:27:01.004Z"
+        }
+      ]
+    },
+    {
+      "concept_id": "C-2cdb57a9",
+      "canonical_label": "Layer 5: Agent-Scoped Lenses",
+      "label_history": [],
+      "concept_type": "component",
+      "type_history": [],
+      "created_in_session": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "created_at": "2026-03-18T02:27:01.004Z",
+      "status": "active",
+      "merged_into_id": null,
+      "aliases": [
+        "LC-agent-scoped-lenses"
+      ],
+      "fingerprint": {
+        "type": "component",
+        "normalized_label": "layer-5:-agent-scoped-lenses",
+        "parent_path_types": [
+          "domain",
+          "domain",
+          "component"
+        ]
+      },
+      "session_appearances": [
+        {
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+          "action": "created",
+          "at": "2026-03-18T02:27:01.004Z"
+        }
+      ]
+    },
+    {
+      "concept_id": "C-de16de92",
+      "canonical_label": "4-Tier Sensitivity Model",
+      "label_history": [],
+      "concept_type": "data_entity",
+      "type_history": [],
+      "created_in_session": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "created_at": "2026-03-18T02:27:01.004Z",
+      "status": "active",
+      "merged_into_id": null,
+      "aliases": [
+        "LC-four-tier-sensitivity"
+      ],
+      "fingerprint": {
+        "type": "data_entity",
+        "normalized_label": "4-tier-sensitivity-model",
+        "parent_path_types": [
+          "domain",
+          "domain",
+          "component"
+        ]
+      },
+      "session_appearances": [
+        {
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+          "action": "created",
+          "at": "2026-03-18T02:27:01.004Z"
+        }
+      ]
+    },
+    {
+      "concept_id": "C-6b68563a",
+      "canonical_label": "Transitive Classification",
+      "label_history": [],
+      "concept_type": "risk",
+      "type_history": [],
+      "created_in_session": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "created_at": "2026-03-18T02:27:01.004Z",
+      "status": "active",
+      "merged_into_id": null,
+      "aliases": [
+        "LC-transitive-classification"
+      ],
+      "fingerprint": {
+        "type": "risk",
+        "normalized_label": "transitive-classification",
+        "parent_path_types": [
+          "domain",
+          "domain",
+          "component"
+        ]
+      },
+      "session_appearances": [
+        {
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+          "action": "created",
+          "at": "2026-03-18T02:27:01.004Z"
+        }
+      ]
+    },
+    {
+      "concept_id": "C-f850ef13",
+      "canonical_label": "Classification Decay",
+      "label_history": [],
+      "concept_type": "component",
+      "type_history": [],
+      "created_in_session": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "created_at": "2026-03-18T02:27:01.004Z",
+      "status": "active",
+      "merged_into_id": null,
+      "aliases": [
+        "LC-classification-decay"
+      ],
+      "fingerprint": {
+        "type": "component",
+        "normalized_label": "classification-decay",
+        "parent_path_types": [
+          "domain",
+          "domain",
+          "component"
+        ]
+      },
+      "session_appearances": [
+        {
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+          "action": "created",
+          "at": "2026-03-18T02:27:01.004Z"
+        }
+      ]
+    },
+    {
+      "concept_id": "C-14dcca0f",
+      "canonical_label": "Classification Build Order",
+      "label_history": [],
+      "concept_type": "decision",
+      "type_history": [],
+      "created_in_session": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "created_at": "2026-03-18T02:27:01.004Z",
+      "status": "active",
+      "merged_into_id": null,
+      "aliases": [
+        "LC-classification-build-order"
+      ],
+      "fingerprint": {
+        "type": "decision",
+        "normalized_label": "classification-build-order",
+        "parent_path_types": [
+          "domain",
+          "domain",
+          "component"
+        ]
+      },
+      "session_appearances": [
+        {
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+          "action": "created",
+          "at": "2026-03-18T02:27:01.004Z"
+        }
+      ]
+    },
+    {
+      "concept_id": "C-e3b7d634",
+      "canonical_label": "Two-Tier Contradiction Model",
+      "label_history": [],
+      "concept_type": "pattern",
+      "type_history": [],
+      "created_in_session": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "created_at": "2026-03-18T02:27:01.004Z",
+      "status": "active",
+      "merged_into_id": null,
+      "aliases": [
+        "LC-two-tier-contradiction-model"
+      ],
+      "fingerprint": {
+        "type": "pattern",
+        "normalized_label": "two-tier-contradiction-model",
+        "parent_path_types": [
+          "domain",
+          "domain",
+          "component"
+        ]
+      },
+      "session_appearances": [
+        {
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+          "action": "created",
+          "at": "2026-03-18T02:27:01.004Z"
+        }
+      ]
+    },
+    {
+      "concept_id": "C-fbde68e0",
+      "canonical_label": "Tier 1: Constrained Contradictions",
+      "label_history": [],
+      "concept_type": "component",
+      "type_history": [],
+      "created_in_session": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "created_at": "2026-03-18T02:27:01.004Z",
+      "status": "active",
+      "merged_into_id": null,
+      "aliases": [
+        "LC-tier1-constrained-contradictions"
+      ],
+      "fingerprint": {
+        "type": "component",
+        "normalized_label": "tier-1:-constrained-contradictions",
+        "parent_path_types": [
+          "domain",
+          "domain",
+          "component",
+          "pattern"
+        ]
+      },
+      "session_appearances": [
+        {
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+          "action": "created",
+          "at": "2026-03-18T02:27:01.004Z"
+        }
+      ]
+    },
+    {
+      "concept_id": "C-e6e0aff0",
+      "canonical_label": "Tier 2: Unconstrained Contradictions",
+      "label_history": [],
+      "concept_type": "component",
+      "type_history": [],
+      "created_in_session": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "created_at": "2026-03-18T02:27:01.004Z",
+      "status": "active",
+      "merged_into_id": null,
+      "aliases": [
+        "LC-tier2-unconstrained-contradictions"
+      ],
+      "fingerprint": {
+        "type": "component",
+        "normalized_label": "tier-2:-unconstrained-contradictions",
+        "parent_path_types": [
+          "domain",
+          "domain",
+          "component",
+          "pattern"
+        ]
+      },
+      "session_appearances": [
+        {
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+          "action": "created",
+          "at": "2026-03-18T02:27:01.004Z"
+        }
+      ]
+    },
+    {
+      "concept_id": "C-b81a0d27",
+      "canonical_label": "Exclusivity Constraint Registry",
+      "label_history": [],
+      "concept_type": "data_entity",
+      "type_history": [],
+      "created_in_session": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "created_at": "2026-03-18T02:27:01.004Z",
+      "status": "active",
+      "merged_into_id": null,
+      "aliases": [
+        "LC-exclusivity-constraints"
+      ],
+      "fingerprint": {
+        "type": "data_entity",
+        "normalized_label": "exclusivity-constraint-registry",
+        "parent_path_types": [
+          "domain",
+          "domain",
+          "component",
+          "pattern"
+        ]
+      },
+      "session_appearances": [
+        {
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+          "action": "created",
+          "at": "2026-03-18T02:27:01.004Z"
+        }
+      ]
+    },
+    {
+      "concept_id": "C-3dce94e1",
+      "canonical_label": "Supersedes Chains",
+      "label_history": [],
+      "concept_type": "component",
+      "type_history": [],
+      "created_in_session": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "created_at": "2026-03-18T02:27:01.004Z",
+      "status": "active",
+      "merged_into_id": null,
+      "aliases": [
+        "LC-supersedes-chains"
+      ],
+      "fingerprint": {
+        "type": "component",
+        "normalized_label": "supersedes-chains",
+        "parent_path_types": [
+          "domain",
+          "domain",
+          "component",
+          "pattern"
+        ]
+      },
+      "session_appearances": [
+        {
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+          "action": "created",
+          "at": "2026-03-18T02:27:01.004Z"
+        }
+      ]
+    },
+    {
+      "concept_id": "C-302bf64a",
+      "canonical_label": "Coherence Scoring (4-Axis)",
+      "label_history": [],
+      "concept_type": "component",
+      "type_history": [],
+      "created_in_session": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "created_at": "2026-03-18T02:27:01.004Z",
+      "status": "active",
+      "merged_into_id": null,
+      "aliases": [
+        "LC-coherence-scoring"
+      ],
+      "fingerprint": {
+        "type": "component",
+        "normalized_label": "coherence-scoring-(4-axis)",
+        "parent_path_types": [
+          "domain",
+          "domain"
+        ]
+      },
+      "session_appearances": [
+        {
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+          "action": "created",
+          "at": "2026-03-18T02:27:01.004Z"
+        }
+      ]
+    },
+    {
+      "concept_id": "C-60109504",
+      "canonical_label": "Structural Coherence Axis",
+      "label_history": [],
+      "concept_type": "component",
+      "type_history": [],
+      "created_in_session": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "created_at": "2026-03-18T02:27:01.004Z",
+      "status": "active",
+      "merged_into_id": null,
+      "aliases": [
+        "LC-structural-coherence"
+      ],
+      "fingerprint": {
+        "type": "component",
+        "normalized_label": "structural-coherence-axis",
+        "parent_path_types": [
+          "domain",
+          "domain",
+          "component"
+        ]
+      },
+      "session_appearances": [
+        {
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+          "action": "created",
+          "at": "2026-03-18T02:27:01.004Z"
+        }
+      ]
+    },
+    {
+      "concept_id": "C-9dffd1be",
+      "canonical_label": "Evidence Coherence Axis",
+      "label_history": [],
+      "concept_type": "component",
+      "type_history": [],
+      "created_in_session": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "created_at": "2026-03-18T02:27:01.004Z",
+      "status": "active",
+      "merged_into_id": null,
+      "aliases": [
+        "LC-evidence-coherence"
+      ],
+      "fingerprint": {
+        "type": "component",
+        "normalized_label": "evidence-coherence-axis",
+        "parent_path_types": [
+          "domain",
+          "domain",
+          "component"
+        ]
+      },
+      "session_appearances": [
+        {
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+          "action": "created",
+          "at": "2026-03-18T02:27:01.004Z"
+        }
+      ]
+    },
+    {
+      "concept_id": "C-c3227359",
+      "canonical_label": "Temporal Coherence Axis",
+      "label_history": [],
+      "concept_type": "component",
+      "type_history": [],
+      "created_in_session": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "created_at": "2026-03-18T02:27:01.004Z",
+      "status": "active",
+      "merged_into_id": null,
+      "aliases": [
+        "LC-temporal-coherence"
+      ],
+      "fingerprint": {
+        "type": "component",
+        "normalized_label": "temporal-coherence-axis",
+        "parent_path_types": [
+          "domain",
+          "domain",
+          "component"
+        ]
+      },
+      "session_appearances": [
+        {
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+          "action": "created",
+          "at": "2026-03-18T02:27:01.004Z"
+        }
+      ]
+    },
+    {
+      "concept_id": "C-c8c01990",
+      "canonical_label": "Semantic Coherence Axis",
+      "label_history": [],
+      "concept_type": "component",
+      "type_history": [],
+      "created_in_session": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "created_at": "2026-03-18T02:27:01.004Z",
+      "status": "active",
+      "merged_into_id": null,
+      "aliases": [
+        "LC-semantic-coherence"
+      ],
+      "fingerprint": {
+        "type": "component",
+        "normalized_label": "semantic-coherence-axis",
+        "parent_path_types": [
+          "domain",
+          "domain",
+          "component"
+        ]
+      },
+      "session_appearances": [
+        {
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+          "action": "created",
+          "at": "2026-03-18T02:27:01.004Z"
+        }
+      ]
+    },
+    {
+      "concept_id": "C-77b26a2f",
+      "canonical_label": "Coherence Conservation Law",
+      "label_history": [],
+      "concept_type": "constraint",
+      "type_history": [],
+      "created_in_session": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "created_at": "2026-03-18T02:27:01.004Z",
+      "status": "active",
+      "merged_into_id": null,
+      "aliases": [
+        "LC-coherence-conservation-law"
+      ],
+      "fingerprint": {
+        "type": "constraint",
+        "normalized_label": "coherence-conservation-law",
+        "parent_path_types": [
+          "domain",
+          "domain",
+          "component"
+        ]
+      },
+      "session_appearances": [
+        {
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+          "action": "created",
+          "at": "2026-03-18T02:27:01.004Z"
+        }
+      ]
+    },
+    {
+      "concept_id": "C-b0c8c9e1",
+      "canonical_label": "Myelin Knowledge Graph",
+      "label_history": [],
+      "concept_type": "component",
+      "type_history": [],
+      "created_in_session": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "created_at": "2026-03-18T02:27:01.004Z",
+      "status": "active",
+      "merged_into_id": null,
+      "aliases": [
+        "LC-myelin-knowledge-graph"
+      ],
+      "fingerprint": {
+        "type": "component",
+        "normalized_label": "myelin-knowledge-graph",
+        "parent_path_types": [
+          "domain",
+          "domain"
+        ]
+      },
+      "session_appearances": [
+        {
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+          "action": "created",
+          "at": "2026-03-18T02:27:01.004Z"
+        }
+      ]
+    },
+    {
+      "concept_id": "C-96948f5d",
+      "canonical_label": "Hybrid Retrieval",
+      "label_history": [],
+      "concept_type": "component",
+      "type_history": [],
+      "created_in_session": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "created_at": "2026-03-18T02:27:01.004Z",
+      "status": "active",
+      "merged_into_id": null,
+      "aliases": [
+        "LC-hybrid-retrieval"
+      ],
+      "fingerprint": {
+        "type": "component",
+        "normalized_label": "hybrid-retrieval",
+        "parent_path_types": [
+          "domain",
+          "domain",
+          "component"
+        ]
+      },
+      "session_appearances": [
+        {
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+          "action": "created",
+          "at": "2026-03-18T02:27:01.004Z"
+        }
+      ]
+    },
+    {
+      "concept_id": "C-379f1b85",
+      "canonical_label": "384-dim Embeddings (all-MiniLM-L6-v2)",
+      "label_history": [],
+      "concept_type": "component",
+      "type_history": [],
+      "created_in_session": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "created_at": "2026-03-18T02:27:01.004Z",
+      "status": "active",
+      "merged_into_id": null,
+      "aliases": [
+        "LC-embedding-model"
+      ],
+      "fingerprint": {
+        "type": "component",
+        "normalized_label": "384-dim-embeddings-(all-minilm-l6-v2)",
+        "parent_path_types": [
+          "domain",
+          "domain",
+          "component"
+        ]
+      },
+      "session_appearances": [
+        {
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+          "action": "created",
+          "at": "2026-03-18T02:27:01.004Z"
+        }
+      ]
+    },
+    {
+      "concept_id": "C-d6ac7e46",
+      "canonical_label": "GLiNER+ONNX Entity Extraction",
+      "label_history": [],
+      "concept_type": "component",
+      "type_history": [],
+      "created_in_session": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "created_at": "2026-03-18T02:27:01.004Z",
+      "status": "active",
+      "merged_into_id": null,
+      "aliases": [
+        "LC-entity-extraction"
+      ],
+      "fingerprint": {
+        "type": "component",
+        "normalized_label": "gliner+onnx-entity-extraction",
+        "parent_path_types": [
+          "domain",
+          "domain",
+          "component"
+        ]
+      },
+      "session_appearances": [
+        {
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+          "action": "created",
+          "at": "2026-03-18T02:27:01.004Z"
+        }
+      ]
+    },
+    {
+      "concept_id": "C-57d2c612",
+      "canonical_label": "focusQuery BFS Retrieval",
+      "label_history": [],
+      "concept_type": "component",
+      "type_history": [],
+      "created_in_session": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "created_at": "2026-03-18T02:27:01.004Z",
+      "status": "active",
+      "merged_into_id": null,
+      "aliases": [
+        "LC-focus-query-bfs"
+      ],
+      "fingerprint": {
+        "type": "component",
+        "normalized_label": "focusquery-bfs-retrieval",
+        "parent_path_types": [
+          "domain",
+          "domain",
+          "component"
+        ]
+      },
+      "session_appearances": [
+        {
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+          "action": "created",
+          "at": "2026-03-18T02:27:01.004Z"
+        }
+      ]
+    },
+    {
+      "concept_id": "C-78b1f190",
+      "canonical_label": "Production Scale (9,418 nodes / 26,413 edges)",
+      "label_history": [],
+      "concept_type": "data_entity",
+      "type_history": [],
+      "created_in_session": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "created_at": "2026-03-18T02:27:01.004Z",
+      "status": "active",
+      "merged_into_id": null,
+      "aliases": [
+        "LC-production-scale"
+      ],
+      "fingerprint": {
+        "type": "data_entity",
+        "normalized_label": "production-scale-(9,418-nodes-/-26,413-edges)",
+        "parent_path_types": [
+          "domain",
+          "domain",
+          "component"
+        ]
+      },
+      "session_appearances": [
+        {
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+          "action": "created",
+          "at": "2026-03-18T02:27:01.004Z"
+        }
+      ]
+    },
+    {
+      "concept_id": "C-2c9dcb18",
+      "canonical_label": "Boot-Time Synthesis",
+      "label_history": [],
+      "concept_type": "component",
+      "type_history": [],
+      "created_in_session": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "created_at": "2026-03-18T02:27:01.004Z",
+      "status": "active",
+      "merged_into_id": null,
+      "aliases": [
+        "LC-boot-time-synthesis"
+      ],
+      "fingerprint": {
+        "type": "component",
+        "normalized_label": "boot-time-synthesis",
+        "parent_path_types": [
+          "domain",
+          "domain"
+        ]
+      },
+      "session_appearances": [
+        {
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+          "action": "created",
+          "at": "2026-03-18T02:27:01.004Z"
+        }
+      ]
+    },
+    {
+      "concept_id": "C-e72f698d",
+      "canonical_label": "Three-Tier Memory Delivery",
+      "label_history": [],
+      "concept_type": "pattern",
+      "type_history": [],
+      "created_in_session": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "created_at": "2026-03-18T02:27:01.004Z",
+      "status": "active",
+      "merged_into_id": null,
+      "aliases": [
+        "LC-three-tier-memory-delivery"
+      ],
+      "fingerprint": {
+        "type": "pattern",
+        "normalized_label": "three-tier-memory-delivery",
+        "parent_path_types": [
+          "domain",
+          "domain",
+          "component"
+        ]
+      },
+      "session_appearances": [
+        {
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+          "action": "created",
+          "at": "2026-03-18T02:27:01.004Z"
+        }
+      ]
+    },
+    {
+      "concept_id": "C-98b7a713",
+      "canonical_label": "Tier 1: System Prompt Injection",
+      "label_history": [],
+      "concept_type": "component",
+      "type_history": [],
+      "created_in_session": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "created_at": "2026-03-18T02:27:01.004Z",
+      "status": "active",
+      "merged_into_id": null,
+      "aliases": [
+        "LC-system-prompt-injection"
+      ],
+      "fingerprint": {
+        "type": "component",
+        "normalized_label": "tier-1:-system-prompt-injection",
+        "parent_path_types": [
+          "domain",
+          "domain",
+          "component",
+          "pattern"
+        ]
+      },
+      "session_appearances": [
+        {
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+          "action": "created",
+          "at": "2026-03-18T02:27:01.004Z"
+        }
+      ]
+    },
+    {
+      "concept_id": "C-e2e90ba1",
+      "canonical_label": "Tier 2: onUserPromptSubmitted Hook",
+      "label_history": [],
+      "concept_type": "interface",
+      "type_history": [],
+      "created_in_session": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "created_at": "2026-03-18T02:27:01.004Z",
+      "status": "active",
+      "merged_into_id": null,
+      "aliases": [
+        "LC-on-user-prompt-hook"
+      ],
+      "fingerprint": {
+        "type": "interface",
+        "normalized_label": "tier-2:-onuserpromptsubmitted-hook",
+        "parent_path_types": [
+          "domain",
+          "domain",
+          "component",
+          "pattern"
+        ]
+      },
+      "session_appearances": [
+        {
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+          "action": "created",
+          "at": "2026-03-18T02:27:01.004Z"
+        }
+      ]
+    },
+    {
+      "concept_id": "C-4bffebd2",
+      "canonical_label": "Tier 3: Recall Tool",
+      "label_history": [],
+      "concept_type": "capability",
+      "type_history": [],
+      "created_in_session": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "created_at": "2026-03-18T02:27:01.004Z",
+      "status": "active",
+      "merged_into_id": null,
+      "aliases": [
+        "LC-recall-tool"
+      ],
+      "fingerprint": {
+        "type": "capability",
+        "normalized_label": "tier-3:-recall-tool",
+        "parent_path_types": [
+          "domain",
+          "domain",
+          "component",
+          "pattern"
+        ]
+      },
+      "session_appearances": [
+        {
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+          "action": "created",
+          "at": "2026-03-18T02:27:01.004Z"
+        }
+      ]
+    },
+    {
+      "concept_id": "C-dd5d3112",
+      "canonical_label": "12% Leak Rate Empirical Finding",
+      "label_history": [],
+      "concept_type": "data_entity",
+      "type_history": [],
+      "created_in_session": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "created_at": "2026-03-18T02:27:01.004Z",
+      "status": "active",
+      "merged_into_id": null,
+      "aliases": [
+        "LC-leak-rate"
+      ],
+      "fingerprint": {
+        "type": "data_entity",
+        "normalized_label": "12%-leak-rate-empirical-finding",
+        "parent_path_types": [
+          "domain",
+          "domain",
+          "component"
+        ]
+      },
+      "session_appearances": [
+        {
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+          "action": "created",
+          "at": "2026-03-18T02:27:01.004Z"
+        }
+      ]
+    },
+    {
+      "concept_id": "C-7ba6c3d3",
+      "canonical_label": "Commons / Federation",
+      "label_history": [],
+      "concept_type": "domain",
+      "type_history": [],
+      "created_in_session": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "created_at": "2026-03-18T02:27:01.004Z",
+      "status": "active",
+      "merged_into_id": null,
+      "aliases": [
+        "LC-commons-federation"
+      ],
+      "fingerprint": {
+        "type": "domain",
+        "normalized_label": "commons-/-federation",
+        "parent_path_types": [
+          "domain",
+          "domain"
+        ]
+      },
+      "session_appearances": [
+        {
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+          "action": "created",
+          "at": "2026-03-18T02:27:01.004Z"
+        }
+      ]
+    },
+    {
+      "concept_id": "C-cedbe386",
+      "canonical_label": "Transactive Memory",
+      "label_history": [],
+      "concept_type": "pattern",
+      "type_history": [],
+      "created_in_session": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "created_at": "2026-03-18T02:27:01.004Z",
+      "status": "active",
+      "merged_into_id": null,
+      "aliases": [
+        "LC-transactive-memory"
+      ],
+      "fingerprint": {
+        "type": "pattern",
+        "normalized_label": "transactive-memory",
+        "parent_path_types": [
+          "domain",
+          "domain",
+          "domain"
+        ]
+      },
+      "session_appearances": [
+        {
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+          "action": "created",
+          "at": "2026-03-18T02:27:01.004Z"
+        }
+      ]
+    },
+    {
+      "concept_id": "C-10177010",
+      "canonical_label": "Commons as Hippocampus",
+      "label_history": [],
+      "concept_type": "pattern",
+      "type_history": [],
+      "created_in_session": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "created_at": "2026-03-18T02:27:01.004Z",
+      "status": "active",
+      "merged_into_id": null,
+      "aliases": [
+        "LC-commons-as-hippocampus"
+      ],
+      "fingerprint": {
+        "type": "pattern",
+        "normalized_label": "commons-as-hippocampus",
+        "parent_path_types": [
+          "domain",
+          "domain",
+          "domain"
+        ]
+      },
+      "session_appearances": [
+        {
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+          "action": "created",
+          "at": "2026-03-18T02:27:01.004Z"
+        }
+      ]
+    },
+    {
+      "concept_id": "C-8c7495a8",
+      "canonical_label": "Divergence Register",
+      "label_history": [],
+      "concept_type": "component",
+      "type_history": [],
+      "created_in_session": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "created_at": "2026-03-18T02:27:01.004Z",
+      "status": "active",
+      "merged_into_id": null,
+      "aliases": [
+        "LC-divergence-register"
+      ],
+      "fingerprint": {
+        "type": "component",
+        "normalized_label": "divergence-register",
+        "parent_path_types": [
+          "domain",
+          "domain",
+          "domain"
+        ]
+      },
+      "session_appearances": [
+        {
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+          "action": "created",
+          "at": "2026-03-18T02:27:01.004Z"
+        }
+      ]
+    },
+    {
+      "concept_id": "C-3e0529b7",
+      "canonical_label": "File-Native Federation",
+      "label_history": [],
+      "concept_type": "decision",
+      "type_history": [],
+      "created_in_session": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "created_at": "2026-03-18T02:27:01.004Z",
+      "status": "active",
+      "merged_into_id": null,
+      "aliases": [
+        "LC-file-native-federation"
+      ],
+      "fingerprint": {
+        "type": "decision",
+        "normalized_label": "file-native-federation",
+        "parent_path_types": [
+          "domain",
+          "domain",
+          "domain"
+        ]
+      },
+      "session_appearances": [
+        {
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+          "action": "created",
+          "at": "2026-03-18T02:27:01.004Z"
+        }
+      ]
+    },
+    {
+      "concept_id": "C-45c61f52",
+      "canonical_label": "Per-Agent Isolation as Access Control",
+      "label_history": [],
+      "concept_type": "decision",
+      "type_history": [],
+      "created_in_session": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "created_at": "2026-03-18T02:27:01.004Z",
+      "status": "active",
+      "merged_into_id": null,
+      "aliases": [
+        "LC-per-agent-isolation"
+      ],
+      "fingerprint": {
+        "type": "decision",
+        "normalized_label": "per-agent-isolation-as-access-control",
+        "parent_path_types": [
+          "domain",
+          "domain",
+          "domain"
+        ]
+      },
+      "session_appearances": [
+        {
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+          "action": "created",
+          "at": "2026-03-18T02:27:01.004Z"
+        }
+      ]
+    },
+    {
+      "concept_id": "C-39974fbe",
+      "canonical_label": "Convergence/Divergence Duality",
+      "label_history": [],
+      "concept_type": "pattern",
+      "type_history": [],
+      "created_in_session": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "created_at": "2026-03-18T02:27:01.004Z",
+      "status": "active",
+      "merged_into_id": null,
+      "aliases": [
+        "LC-convergence-divergence-duality"
+      ],
+      "fingerprint": {
+        "type": "pattern",
+        "normalized_label": "convergence/divergence-duality",
+        "parent_path_types": [
+          "domain",
+          "domain",
+          "domain"
+        ]
+      },
+      "session_appearances": [
+        {
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+          "action": "created",
+          "at": "2026-03-18T02:27:01.004Z"
+        }
+      ]
+    },
+    {
+      "concept_id": "C-95e9a5d8",
+      "canonical_label": "Multi-Agent Runtime",
+      "label_history": [],
+      "concept_type": "component",
+      "type_history": [],
+      "created_in_session": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "created_at": "2026-03-18T02:27:01.004Z",
+      "status": "active",
+      "merged_into_id": null,
+      "aliases": [
+        "LC-multi-agent-runtime"
+      ],
+      "fingerprint": {
+        "type": "component",
+        "normalized_label": "multi-agent-runtime",
+        "parent_path_types": [
+          "domain",
+          "domain"
+        ]
+      },
+      "session_appearances": [
+        {
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+          "action": "created",
+          "at": "2026-03-18T02:27:01.004Z"
+        }
+      ]
+    },
+    {
+      "concept_id": "C-f53f46ac",
+      "canonical_label": "Session Isolation",
+      "label_history": [],
+      "concept_type": "constraint",
+      "type_history": [],
+      "created_in_session": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "created_at": "2026-03-18T02:27:01.004Z",
+      "status": "active",
+      "merged_into_id": null,
+      "aliases": [
+        "LC-session-isolation"
+      ],
+      "fingerprint": {
+        "type": "constraint",
+        "normalized_label": "session-isolation",
+        "parent_path_types": [
+          "domain",
+          "domain",
+          "component"
+        ]
+      },
+      "session_appearances": [
+        {
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+          "action": "created",
+          "at": "2026-03-18T02:27:01.004Z"
+        }
+      ]
+    },
+    {
+      "concept_id": "C-9e4a11fc",
+      "canonical_label": "Cajal Workers",
+      "label_history": [],
+      "concept_type": "component",
+      "type_history": [],
+      "created_in_session": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "created_at": "2026-03-18T02:27:01.004Z",
+      "status": "active",
+      "merged_into_id": null,
+      "aliases": [
+        "LC-cajal-workers"
+      ],
+      "fingerprint": {
+        "type": "component",
+        "normalized_label": "cajal-workers",
+        "parent_path_types": [
+          "domain",
+          "domain",
+          "component"
+        ]
+      },
+      "session_appearances": [
+        {
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+          "action": "created",
+          "at": "2026-03-18T02:27:01.004Z"
+        }
+      ]
+    },
+    {
+      "concept_id": "C-c4f252e3",
+      "canonical_label": "Agent Design Patterns",
+      "label_history": [],
+      "concept_type": "domain",
+      "type_history": [],
+      "created_in_session": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "created_at": "2026-03-18T02:27:01.004Z",
+      "status": "active",
+      "merged_into_id": null,
+      "aliases": [
+        "LC-agent-design-patterns"
+      ],
+      "fingerprint": {
+        "type": "domain",
+        "normalized_label": "agent-design-patterns",
+        "parent_path_types": [
+          "domain",
+          "domain"
+        ]
+      },
+      "session_appearances": [
+        {
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+          "action": "created",
+          "at": "2026-03-18T02:27:01.004Z"
+        }
+      ]
+    },
+    {
+      "concept_id": "C-320092f9",
+      "canonical_label": "Naming as Prompting",
+      "label_history": [],
+      "concept_type": "pattern",
+      "type_history": [],
+      "created_in_session": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "created_at": "2026-03-18T02:27:01.004Z",
+      "status": "active",
+      "merged_into_id": null,
+      "aliases": [
+        "LC-naming-as-prompting"
+      ],
+      "fingerprint": {
+        "type": "pattern",
+        "normalized_label": "naming-as-prompting",
+        "parent_path_types": [
+          "domain",
+          "domain",
+          "domain"
+        ]
+      },
+      "session_appearances": [
+        {
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+          "action": "created",
+          "at": "2026-03-18T02:27:01.004Z"
+        }
+      ]
+    },
+    {
+      "concept_id": "C-2b5df433",
+      "canonical_label": "Tool-Shaped Cognition",
+      "label_history": [],
+      "concept_type": "pattern",
+      "type_history": [],
+      "created_in_session": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "created_at": "2026-03-18T02:27:01.004Z",
+      "status": "active",
+      "merged_into_id": null,
+      "aliases": [
+        "LC-tool-shaped-cognition"
+      ],
+      "fingerprint": {
+        "type": "pattern",
+        "normalized_label": "tool-shaped-cognition",
+        "parent_path_types": [
+          "domain",
+          "domain",
+          "domain"
+        ]
+      },
+      "session_appearances": [
+        {
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+          "action": "created",
+          "at": "2026-03-18T02:27:01.004Z"
+        }
+      ]
+    },
+    {
+      "concept_id": "C-d96bbdd5",
+      "canonical_label": "Cron Architecture",
+      "label_history": [],
+      "concept_type": "pattern",
+      "type_history": [],
+      "created_in_session": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "created_at": "2026-03-18T02:27:01.004Z",
+      "status": "active",
+      "merged_into_id": null,
+      "aliases": [
+        "LC-cron-architecture"
+      ],
+      "fingerprint": {
+        "type": "pattern",
+        "normalized_label": "cron-architecture",
+        "parent_path_types": [
+          "domain",
+          "domain",
+          "domain"
+        ]
+      },
+      "session_appearances": [
+        {
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+          "action": "created",
+          "at": "2026-03-18T02:27:01.004Z"
+        }
+      ]
+    },
+    {
+      "concept_id": "C-746e7e99",
+      "canonical_label": "Prompt Genres",
+      "label_history": [],
+      "concept_type": "pattern",
+      "type_history": [],
+      "created_in_session": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "created_at": "2026-03-18T02:27:01.004Z",
+      "status": "active",
+      "merged_into_id": null,
+      "aliases": [
+        "LC-prompt-genres"
+      ],
+      "fingerprint": {
+        "type": "pattern",
+        "normalized_label": "prompt-genres",
+        "parent_path_types": [
+          "domain",
+          "domain",
+          "domain"
+        ]
+      },
+      "session_appearances": [
+        {
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+          "action": "created",
+          "at": "2026-03-18T02:27:01.004Z"
+        }
+      ]
+    },
+    {
+      "concept_id": "C-470410b7",
+      "canonical_label": "Failure Taxonomy",
+      "label_history": [],
+      "concept_type": "risk",
+      "type_history": [],
+      "created_in_session": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "created_at": "2026-03-18T02:27:01.004Z",
+      "status": "active",
+      "merged_into_id": null,
+      "aliases": [
+        "LC-failure-taxonomy"
+      ],
+      "fingerprint": {
+        "type": "risk",
+        "normalized_label": "failure-taxonomy",
+        "parent_path_types": [
+          "domain",
+          "domain",
+          "domain"
+        ]
+      },
+      "session_appearances": [
+        {
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+          "action": "created",
+          "at": "2026-03-18T02:27:01.004Z"
+        }
+      ]
+    },
+    {
+      "concept_id": "C-ca2cee80",
+      "canonical_label": "Trust / Autonomy Gradient",
+      "label_history": [],
+      "concept_type": "pattern",
+      "type_history": [],
+      "created_in_session": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "created_at": "2026-03-18T02:27:01.004Z",
+      "status": "active",
+      "merged_into_id": null,
+      "aliases": [
+        "LC-trust-autonomy-gradient"
+      ],
+      "fingerprint": {
+        "type": "pattern",
+        "normalized_label": "trust-/-autonomy-gradient",
+        "parent_path_types": [
+          "domain",
+          "domain",
+          "domain"
+        ]
+      },
+      "session_appearances": [
+        {
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+          "action": "created",
+          "at": "2026-03-18T02:27:01.004Z"
+        }
+      ]
+    },
+    {
+      "concept_id": "C-20093f3b",
+      "canonical_label": "Adversarial Compression / Falsification",
+      "label_history": [],
+      "concept_type": "pattern",
+      "type_history": [],
+      "created_in_session": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "created_at": "2026-03-18T02:27:01.004Z",
+      "status": "active",
+      "merged_into_id": null,
+      "aliases": [
+        "LC-adversarial-compression"
+      ],
+      "fingerprint": {
+        "type": "pattern",
+        "normalized_label": "adversarial-compression-/-falsification",
+        "parent_path_types": [
+          "domain",
+          "domain",
+          "domain"
+        ]
+      },
+      "session_appearances": [
+        {
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+          "action": "created",
+          "at": "2026-03-18T02:27:01.004Z"
+        }
+      ]
+    },
+    {
+      "concept_id": "C-9ac41baa",
+      "canonical_label": "Architect Squad Pipeline (9-Agent)",
+      "label_history": [],
+      "concept_type": "component",
+      "type_history": [],
+      "created_in_session": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "created_at": "2026-03-18T02:27:01.004Z",
+      "status": "active",
+      "merged_into_id": null,
+      "aliases": [
+        "LC-architect-squad-pipeline"
+      ],
+      "fingerprint": {
+        "type": "component",
+        "normalized_label": "architect-squad-pipeline-(9-agent)",
+        "parent_path_types": [
+          "domain",
+          "domain"
+        ]
+      },
+      "session_appearances": [
+        {
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+          "action": "created",
+          "at": "2026-03-18T02:27:01.004Z"
+        }
+      ]
+    },
+    {
+      "concept_id": "C-a7866cdb",
+      "canonical_label": "Local Extraction (Hawking)",
+      "label_history": [],
+      "concept_type": "capability",
+      "type_history": [],
+      "created_in_session": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "created_at": "2026-03-18T02:27:01.004Z",
+      "status": "active",
+      "merged_into_id": null,
+      "aliases": [
+        "LC-local-extraction"
+      ],
+      "fingerprint": {
+        "type": "capability",
+        "normalized_label": "local-extraction-(hawking)",
+        "parent_path_types": [
+          "domain",
+          "domain",
+          "component"
+        ]
+      },
+      "session_appearances": [
+        {
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+          "action": "created",
+          "at": "2026-03-18T02:27:01.004Z"
+        }
+      ]
+    },
+    {
+      "concept_id": "C-0b521041",
+      "canonical_label": "Global Integration (Oppenheimer)",
+      "label_history": [],
+      "concept_type": "capability",
+      "type_history": [],
+      "created_in_session": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "created_at": "2026-03-18T02:27:01.004Z",
+      "status": "active",
+      "merged_into_id": null,
+      "aliases": [
+        "LC-global-integration"
+      ],
+      "fingerprint": {
+        "type": "capability",
+        "normalized_label": "global-integration-(oppenheimer)",
+        "parent_path_types": [
+          "domain",
+          "domain",
+          "component"
+        ]
+      },
+      "session_appearances": [
+        {
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+          "action": "created",
+          "at": "2026-03-18T02:27:01.004Z"
+        }
+      ]
+    },
+    {
+      "concept_id": "C-24105fbe",
+      "canonical_label": "Noether Veto Power",
+      "label_history": [],
+      "concept_type": "constraint",
+      "type_history": [],
+      "created_in_session": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "created_at": "2026-03-18T02:27:01.004Z",
+      "status": "active",
+      "merged_into_id": null,
+      "aliases": [
+        "LC-noether-veto"
+      ],
+      "fingerprint": {
+        "type": "constraint",
+        "normalized_label": "noether-veto-power",
+        "parent_path_types": [
+          "domain",
+          "domain",
+          "component"
+        ]
+      },
+      "session_appearances": [
+        {
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+          "action": "created",
+          "at": "2026-03-18T02:27:01.004Z"
+        }
+      ]
+    },
+    {
+      "concept_id": "C-f028ec0f",
+      "canonical_label": "UNATTESTED State",
+      "label_history": [],
+      "concept_type": "pattern",
+      "type_history": [],
+      "created_in_session": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "created_at": "2026-03-18T02:27:01.004Z",
+      "status": "active",
+      "merged_into_id": null,
+      "aliases": [
+        "LC-unattested-state"
+      ],
+      "fingerprint": {
+        "type": "pattern",
+        "normalized_label": "unattested-state",
+        "parent_path_types": [
+          "domain",
+          "domain",
+          "component"
+        ]
+      },
+      "session_appearances": [
+        {
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+          "action": "created",
+          "at": "2026-03-18T02:27:01.004Z"
+        }
+      ]
+    },
+    {
+      "concept_id": "C-b0f5f6fa",
+      "canonical_label": "Consolidation Triggers",
+      "label_history": [],
+      "concept_type": "component",
+      "type_history": [],
+      "created_in_session": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "created_at": "2026-03-18T02:27:01.004Z",
+      "status": "active",
+      "merged_into_id": null,
+      "aliases": [
+        "LC-consolidation-triggers"
+      ],
+      "fingerprint": {
+        "type": "component",
+        "normalized_label": "consolidation-triggers",
+        "parent_path_types": [
+          "domain",
+          "domain",
+          "component"
+        ]
+      },
+      "session_appearances": [
+        {
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+          "action": "created",
+          "at": "2026-03-18T02:27:01.004Z"
+        }
+      ]
+    },
+    {
+      "concept_id": "C-965395ed",
+      "canonical_label": "Prediction Error as Dopaminergic Tag",
+      "label_history": [],
+      "concept_type": "pattern",
+      "type_history": [],
+      "created_in_session": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "created_at": "2026-03-18T02:27:01.004Z",
+      "status": "active",
+      "merged_into_id": null,
+      "aliases": [
+        "LC-prediction-error-signal"
+      ],
+      "fingerprint": {
+        "type": "pattern",
+        "normalized_label": "prediction-error-as-dopaminergic-tag",
+        "parent_path_types": [
+          "domain",
+          "domain",
+          "component"
+        ]
+      },
+      "session_appearances": [
+        {
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+          "action": "created",
+          "at": "2026-03-18T02:27:01.004Z"
+        }
+      ]
+    },
+    {
+      "concept_id": "C-a244999c",
+      "canonical_label": "derivedBy Provenance Vector",
+      "label_history": [],
+      "concept_type": "data_entity",
+      "type_history": [],
+      "created_in_session": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "created_at": "2026-03-18T02:27:01.004Z",
+      "status": "active",
+      "merged_into_id": null,
+      "aliases": [
+        "LC-derivedBy-provenance"
+      ],
+      "fingerprint": {
+        "type": "data_entity",
+        "normalized_label": "derivedby-provenance-vector",
+        "parent_path_types": [
+          "domain",
+          "domain",
+          "domain"
+        ]
+      },
+      "session_appearances": [
+        {
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+          "action": "created",
+          "at": "2026-03-18T02:27:01.004Z"
+        }
+      ]
+    },
+    {
+      "concept_id": "C-0013e82e",
+      "canonical_label": "Substrate-Independent Architecture",
+      "label_history": [],
+      "concept_type": "quality_attribute",
+      "type_history": [],
+      "created_in_session": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "created_at": "2026-03-18T02:27:01.004Z",
+      "status": "active",
+      "merged_into_id": null,
+      "aliases": [
+        "LC-substrate-independence"
+      ],
+      "fingerprint": {
+        "type": "quality_attribute",
+        "normalized_label": "substrate-independent-architecture",
+        "parent_path_types": [
+          "domain",
+          "domain",
+          "domain"
+        ]
+      },
+      "session_appearances": [
+        {
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+          "action": "created",
+          "at": "2026-03-18T02:27:01.004Z"
+        }
+      ]
+    },
+    {
+      "concept_id": "C-05a28109",
+      "canonical_label": "Consumer Manifest Lifecycle",
+      "label_history": [],
+      "concept_type": "data_entity",
+      "type_history": [],
+      "created_in_session": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "created_at": "2026-03-18T02:27:01.004Z",
+      "status": "active",
+      "merged_into_id": null,
+      "aliases": [
+        "LC-consumer-manifest-lifecycle"
+      ],
+      "fingerprint": {
+        "type": "data_entity",
+        "normalized_label": "consumer-manifest-lifecycle",
+        "parent_path_types": [
+          "domain",
+          "domain",
+          "component"
+        ]
+      },
+      "session_appearances": [
+        {
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+          "action": "created",
+          "at": "2026-03-18T02:27:01.004Z"
+        }
+      ]
+    },
+    {
+      "concept_id": "C-1a7bd4fc",
+      "canonical_label": "Phase-Amplitude Coupling Diagnostic",
+      "label_history": [],
+      "concept_type": "component",
+      "type_history": [],
+      "created_in_session": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "created_at": "2026-03-18T02:27:01.004Z",
+      "status": "active",
+      "merged_into_id": null,
+      "aliases": [
+        "LC-phase-amplitude-coupling"
+      ],
+      "fingerprint": {
+        "type": "component",
+        "normalized_label": "phase-amplitude-coupling-diagnostic",
+        "parent_path_types": [
+          "domain",
+          "domain",
+          "component"
+        ]
+      },
+      "session_appearances": [
+        {
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+          "action": "created",
+          "at": "2026-03-18T02:27:01.004Z"
+        }
+      ]
+    },
+    {
+      "concept_id": "C-87e82ddc",
+      "canonical_label": "Cross-Agent Inference",
+      "label_history": [],
+      "concept_type": "capability",
+      "type_history": [],
+      "created_in_session": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "created_at": "2026-03-18T02:27:01.004Z",
+      "status": "active",
+      "merged_into_id": null,
+      "aliases": [
+        "LC-cross-agent-inference"
+      ],
+      "fingerprint": {
+        "type": "capability",
+        "normalized_label": "cross-agent-inference",
+        "parent_path_types": [
+          "domain",
+          "domain",
+          "component"
+        ]
+      },
+      "session_appearances": [
+        {
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+          "action": "created",
+          "at": "2026-03-18T02:27:01.004Z"
+        }
+      ]
+    },
+    {
+      "concept_id": "C-62ba8826",
+      "canonical_label": "Consolidation-Reinforcement Counter",
+      "label_history": [],
+      "concept_type": "component",
+      "type_history": [],
+      "created_in_session": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "created_at": "2026-03-18T02:27:01.004Z",
+      "status": "active",
+      "merged_into_id": null,
+      "aliases": [
+        "LC-consolidation-reinforcement-counter"
+      ],
+      "fingerprint": {
+        "type": "component",
+        "normalized_label": "consolidation-reinforcement-counter",
+        "parent_path_types": [
+          "domain",
+          "domain",
+          "component"
+        ]
+      },
+      "session_appearances": [
+        {
+          "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+          "action": "created",
+          "at": "2026-03-18T02:27:01.004Z"
+        }
+      ]
+    }
+  ]
+}

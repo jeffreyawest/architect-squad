@@ -1,0 +1,47 @@
+{
+  "log_version": "1.0.0",
+  "last_updated": "2026-03-18T02:48:44.677883Z",
+  "entries": [
+    {
+      "entry_id": "LOG-000001",
+      "timestamp": "2026-03-17T21:35:03.8888979Z",
+      "session_id": "95c55efa-71b1-49fa-ac47-c21c1b44c84a",
+      "hct_version": 0,
+      "produced_by": "scribe",
+      "entry_type": "session_started",
+      "summary": "Architecture Squad instantiated. Persistent shared state initialized: tree-grammar.json, global-hct.json, identity-registry.json, decision-log.json, pipeline-manifest.json. Pipeline ready to accept inputs.",
+      "coherence_snapshot": {
+        "overall": 1.0,
+        "structural": 1.0,
+        "evidence": 1.0,
+        "temporal": 1.0,
+        "semantic": 1.0
+      }
+    },
+    {
+      "entry_id": "LOG-000002",
+      "timestamp": "2026-03-18T02:48:44.677883Z",
+      "session_id": "b8e3f1a2-7c4d-4e9b-a6f5-2d8c1e3b4a7f",
+      "hct_version": 1,
+      "produced_by": "scribe",
+      "entry_type": "merge_completed",
+      "summary": "First merge: Agent Memory System Architecture. Merged 113 concepts from Westworld transcript into global HCT. Noether: partial_approval (1 veto — self-loop). Feynman: approved (8 non-blocking challenges). Coherence: 0.982.",
+      "artifacts": [
+        "normalized-input.json",
+        "local-concept-graph.json",
+        "merge-result.json",
+        "coherence-report.json",
+        "challenge-report.json"
+      ],
+      "hct_version_before": 0,
+      "hct_version_after": 1,
+      "coherence_snapshot": {
+        "overall": 0.982,
+        "structural": 0.98,
+        "evidence": 1.0,
+        "temporal": 1.0,
+        "semantic": 0.95
+      }
+    }
+  ]
+}

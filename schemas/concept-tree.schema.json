@@ -1,169 +1,128 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$id": "https://architecture-squad/schemas/concept-tree",
-  "title": "Concept Tree",
-  "description": "Hawking's output. A structured tree of concepts extracted from normalized input, maintaining intellectual coherence. Concepts may be added, refined, or marked obsolete as the input is processed.",
+  "title": "Concept Tree (Derived View)",
+  "description": "Hawking's derived output. A tree view generated from the local-concept-graph's contains-edge subgraph. The graph is the source of truth — this is a view for human inspection, visualization, and orientation. Includes the required ASCII hierarchy. Cross-cutting edges (depends_on, constrains, etc.) are listed separately since nesting can only express the contains relationship.",
 
   "type": "object",
   "allOf": [{ "$ref": "common.schema.json#/$defs/artifactEnvelope" }],
   "properties": {
 
-    "tree_metadata": {
+    "derived_from": {
       "type": "object",
       "properties": {
-        "root_concept_id": {
-          "$ref": "common.schema.json#/$defs/conceptId",
-          "description": "The top-level concept that anchors the entire tree."
+        "source_graph_artifact_id": {
+          "type": "string", "format": "uuid",
+          "description": "Artifact ID of the local-concept-graph this was derived from."
         },
-        "total_concepts": { "type": "integer", "minimum": 1 },
+        "total_nodes": { "type": "integer", "minimum": 1 },
         "max_depth": { "type": "integer", "minimum": 1 },
-        "coherence_score": {
-          "type": "number",
-          "minimum": 0,
-          "maximum": 1,
-          "description": "Hawking's self-assessed coherence of the tree. Below 0.6 signals unresolved contradictions."
+        "coherence_score": { "type": "number", "minimum": 0, "maximum": 1 },
+        "contains_edge_count": {
+          "type": "integer",
+          "description": "Number of contains edges in the graph (= total_nodes - 1 for a valid tree)."
         },
-        "processing_notes": {
-          "type": "string",
-          "description": "Hawking's narrative about the extraction process — ambiguities encountered, judgment calls made."
+        "cross_cutting_edge_count": {
+          "type": "integer",
+          "description": "Number of non-contains edges in the graph."
         }
       },
-      "required": ["root_concept_id", "total_concepts", "coherence_score"]
+      "required": ["source_graph_artifact_id", "total_nodes", "coherence_score"]
     },
 
-    "concepts": {
+    "hierarchy": {
+      "type": "string",
+      "description": "REQUIRED. ASCII tree visualization of the contains-edge subgraph using box-drawing characters (├──, └──, │). Shows provisional IDs with depth annotations. Rendered first in any human-facing context."
+    },
+
+    "tree": {
+      "$ref": "#/$defs/conceptNode",
+      "description": "The root node of the contains-edge spanning tree. All nodes nested by containment."
+    },
+
+    "cross_cutting_edges": {
       "type": "array",
-      "description": "All concepts in the tree. Order is depth-first from root.",
+      "description": "Non-contains edges from the graph. Cannot be expressed through nesting. Listed here for completeness — the graph is authoritative.",
       "items": {
         "type": "object",
         "properties": {
-          "id": { "$ref": "common.schema.json#/$defs/conceptId" },
-          "label": {
-            "type": "string",
-            "maxLength": 120,
-            "description": "Human-readable name. Should be noun-phrase form."
-          },
-          "description": {
-            "type": "string",
-            "maxLength": 1000,
-            "description": "What this concept means in the context of this input."
-          },
-          "parent_id": {
-            "oneOf": [
-              { "$ref": "common.schema.json#/$defs/conceptId" },
-              { "type": "null" }
-            ],
-            "description": "Parent in the tree hierarchy. Null only for root."
-          },
-          "depth": {
-            "type": "integer",
-            "minimum": 0,
-            "description": "Distance from root. Root = 0."
-          },
-          "concept_type": {
-            "type": "string",
-            "enum": [
-              "domain",
-              "component",
-              "capability",
-              "constraint",
-              "quality_attribute",
-              "decision",
-              "assumption",
-              "risk",
-              "interface",
-              "data_entity",
-              "pattern",
-              "requirement"
-            ],
-            "description": "Classification of what kind of architectural concept this represents."
-          },
-          "lifecycle": {
-            "type": "string",
-            "enum": ["introduced", "refined", "stable", "questioned", "obsolete"],
-            "description": "How this concept evolved during processing of the input. 'introduced' = first appearance. 'refined' = modified after initial extraction. 'questioned' = contradicted or uncertain. 'obsolete' = superseded by another concept."
-          },
-          "evidence": {
-            "type": "array",
-            "items": { "$ref": "common.schema.json#/$defs/evidenceRef" },
-            "description": "Source chunks that support this concept."
-          },
-          "attributes": {
-            "type": "object",
-            "description": "Concept-type-specific attributes. Flexible key-value pairs.",
-            "additionalProperties": {
-              "oneOf": [
-                { "type": "string" },
-                { "type": "number" },
-                { "type": "boolean" },
-                { "type": "array", "items": { "type": "string" } }
-              ]
-            }
-          }
-        },
-        "required": ["id", "label", "description", "concept_type", "lifecycle", "evidence"]
-      }
-    },
-
-    "relationships": {
-      "type": "array",
-      "description": "Typed edges between concepts beyond the parent-child tree hierarchy.",
-      "items": {
-        "type": "object",
-        "properties": {
-          "source_id": { "$ref": "common.schema.json#/$defs/conceptId" },
-          "target_id": { "$ref": "common.schema.json#/$defs/conceptId" },
+          "source": { "type": "string", "pattern": "^LC-[a-z0-9-]+$" },
+          "target": { "type": "string", "pattern": "^LC-[a-z0-9-]+$" },
           "type": {
             "type": "string",
             "enum": [
-              "depends_on",
-              "enables",
-              "constrains",
-              "contradicts",
-              "extends",
-              "implements",
-              "alternative_to",
-              "precedes",
-              "requires",
-              "mitigates"
+              "depends_on", "enables", "constrains", "contradicts",
+              "extends", "implements", "alternative_to", "precedes",
+              "requires", "mitigates"
             ]
           },
-          "description": {
-            "type": "string",
-            "maxLength": 500,
-            "description": "Why this relationship exists."
-          },
-          "strength": {
-            "type": "string",
-            "enum": ["strong", "moderate", "weak", "speculative"],
-            "description": "How well-supported this relationship is by evidence."
-          }
+          "description": { "type": "string", "maxLength": 500 },
+          "strength": { "type": "string", "enum": ["strong", "moderate", "weak", "speculative"] }
         },
-        "required": ["source_id", "target_id", "type"]
+        "required": ["source", "target", "type"]
       }
     },
 
     "coherence_issues": {
       "type": "array",
-      "description": "Unresolved tensions Hawking identified but could not reconcile from the input alone.",
       "items": {
         "type": "object",
         "properties": {
           "issue_id": { "type": "string" },
-          "type": {
-            "type": "string",
-            "enum": ["contradiction", "ambiguity", "gap", "circular_dependency", "scope_creep"]
-          },
-          "involved_concepts": {
+          "type": { "type": "string", "enum": ["contradiction", "ambiguity", "gap", "circular_dependency", "scope_creep"] },
+          "involved_nodes": {
             "type": "array",
-            "items": { "$ref": "common.schema.json#/$defs/conceptId" }
+            "items": { "type": "string", "pattern": "^LC-[a-z0-9-]+$" }
           },
           "description": { "type": "string" },
           "severity": { "$ref": "common.schema.json#/$defs/severity" }
         },
-        "required": ["issue_id", "type", "involved_concepts", "description", "severity"]
+        "required": ["issue_id", "type", "involved_nodes", "description", "severity"]
       }
     }
   },
-  "required": ["tree_metadata", "concepts"]
+
+  "$defs": {
+    "conceptNode": {
+      "type": "object",
+      "description": "A node in the derived tree. Contains its children (via contains edges) recursively.",
+      "properties": {
+        "id": { "type": "string", "pattern": "^LC-[a-z0-9-]+$" },
+        "label": { "type": "string", "maxLength": 120 },
+        "description": { "type": "string", "maxLength": 1000 },
+        "concept_type": { "$ref": "common.schema.json#/$defs/conceptType" },
+        "lifecycle": {
+          "type": "string",
+          "enum": ["introduced", "refined", "stable", "questioned", "obsolete"]
+        },
+        "evidence": {
+          "type": "array",
+          "items": { "$ref": "common.schema.json#/$defs/evidenceRef" }
+        },
+        "identity_hints": {
+          "type": "object",
+          "properties": {
+            "likely_matches": { "type": "array", "items": { "type": "string" } },
+            "is_novel": { "type": "boolean" }
+          }
+        },
+        "attributes": {
+          "type": "object",
+          "additionalProperties": {
+            "oneOf": [
+              { "type": "string" }, { "type": "number" },
+              { "type": "boolean" }, { "type": "array", "items": { "type": "string" } }
+            ]
+          }
+        },
+        "children": {
+          "type": "array",
+          "items": { "$ref": "#/$defs/conceptNode" }
+        }
+      },
+      "required": ["id", "label", "concept_type", "lifecycle", "evidence", "children"]
+    }
+  },
+
+  "required": ["derived_from", "hierarchy", "tree"]
 }

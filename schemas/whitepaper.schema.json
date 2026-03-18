@@ -2,12 +2,11 @@
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$id": "https://architecture-squad/schemas/whitepaper",
   "title": "Architecture Whitepaper",
-  "description": "Turing's output. A formal architecture document synthesized from the stable, Feynman-approved rationalized architecture. Written for stakeholders who were not in the room. This is the structured data representation — Turing also produces a rendered document (markdown/docx) from this.",
+  "description": "Turing's output. Generated on-demand (not per-input) from a specific HCT version. Includes concept stability indicators so readers know which parts of the architecture are anchored versus still evolving.",
 
   "type": "object",
   "allOf": [{ "$ref": "common.schema.json#/$defs/artifactEnvelope" }],
   "properties": {
-
     "document_metadata": {
       "type": "object",
       "properties": {
@@ -15,32 +14,21 @@
         "subtitle": { "type": ["string", "null"] },
         "version": { "type": "string", "pattern": "^\\d+\\.\\d+$" },
         "status": { "$ref": "common.schema.json#/$defs/status" },
-        "authors": {
-          "type": "array",
-          "items": { "type": "string" },
-          "description": "Human stakeholders to attribute, not squad members."
+        "hct_version_snapshot": {
+          "type": "integer",
+          "description": "The HCT version this whitepaper was generated from."
         },
-        "reviewers": {
-          "type": "array",
-          "items": { "type": "string" }
+        "sessions_incorporated": {
+          "type": "integer",
+          "description": "Total sessions merged into the HCT at time of generation."
         },
-        "source_session_ids": {
-          "type": "array",
-          "items": { "type": "string", "format": "uuid" },
-          "description": "All processing sessions that contributed to this whitepaper."
-        },
-        "abstract": {
-          "type": "string",
-          "maxLength": 2000,
-          "description": "Executive summary. Should stand alone."
-        }
+        "authors": { "type": "array", "items": { "type": "string" } },
+        "abstract": { "type": "string", "maxLength": 2000 }
       },
-      "required": ["title", "version", "status", "abstract"]
+      "required": ["title", "version", "status", "hct_version_snapshot", "abstract"]
     },
-
     "sections": {
       "type": "array",
-      "description": "Ordered sections of the whitepaper. Turing decides structure, but these are the standard architectural sections.",
       "items": {
         "type": "object",
         "properties": {
@@ -49,62 +37,34 @@
           "section_type": {
             "type": "string",
             "enum": [
-              "context",
-              "problem_statement",
-              "goals_and_constraints",
-              "architecture_overview",
-              "component_detail",
-              "data_architecture",
-              "integration_points",
-              "security_considerations",
-              "alternatives_considered",
-              "trade_off_analysis",
-              "decision_record",
-              "risks_and_mitigations",
-              "glossary",
-              "appendix",
-              "custom"
-            ]
+              "context", "problem_statement", "goals_and_constraints",
+              "architecture_overview", "component_detail", "data_architecture",
+              "integration_points", "security_considerations", "alternatives_considered",
+              "trade_off_analysis", "decision_record", "risks_and_mitigations",
+              "maturity_assessment", "glossary", "appendix", "custom"
+            ],
+            "description": "v2 addition: maturity_assessment — section showing concept stability across the tree."
           },
-          "content": {
-            "type": "string",
-            "description": "The prose content of this section in markdown format."
-          },
+          "content": { "type": "string" },
           "related_concepts": {
             "type": "array",
-            "items": { "$ref": "common.schema.json#/$defs/conceptId" },
-            "description": "Concept IDs from the rationalized tree that this section covers."
+            "items": { "$ref": "common.schema.json#/$defs/conceptId" }
           },
-          "subsections": {
-            "type": "array",
-            "items": { "$ref": "#/properties/sections/items" },
-            "description": "Nested subsections. Recursive."
-          }
+          "subsections": { "type": "array", "items": { "$ref": "#/properties/sections/items" } }
         },
         "required": ["section_id", "title", "section_type", "content"]
       }
     },
-
     "decisions": {
       "type": "array",
-      "description": "Architecture Decision Records (ADRs) embedded in the whitepaper.",
       "items": {
         "type": "object",
         "properties": {
-          "decision_id": {
-            "type": "string",
-            "pattern": "^ADR-\\d{4}$"
-          },
+          "decision_id": { "type": "string", "pattern": "^ADR-\\d{4}$" },
           "title": { "type": "string" },
           "status": { "$ref": "common.schema.json#/$defs/status" },
-          "context": {
-            "type": "string",
-            "description": "What prompted this decision."
-          },
-          "decision": {
-            "type": "string",
-            "description": "What was decided."
-          },
+          "context": { "type": "string" },
+          "decision": { "type": "string" },
           "alternatives": {
             "type": "array",
             "items": {
@@ -118,11 +78,7 @@
               "required": ["name", "description"]
             }
           },
-          "consequences": {
-            "type": "array",
-            "items": { "type": "string" },
-            "description": "Known consequences of this decision."
-          },
+          "consequences": { "type": "array", "items": { "type": "string" } },
           "related_concepts": {
             "type": "array",
             "items": { "$ref": "common.schema.json#/$defs/conceptId" }
@@ -131,32 +87,17 @@
         "required": ["decision_id", "title", "status", "context", "decision"]
       }
     },
-
     "diagrams": {
       "type": "array",
-      "description": "Diagram specifications to be rendered. Turing produces the structured definition; rendering is a downstream concern.",
       "items": {
         "type": "object",
         "properties": {
           "diagram_id": { "type": "string" },
           "title": { "type": "string" },
-          "type": {
-            "type": "string",
-            "enum": ["context", "container", "component", "sequence", "data_flow", "deployment", "state_machine"]
-          },
-          "notation": {
-            "type": "string",
-            "enum": ["mermaid", "plantuml", "c4_dsl", "structurizr"],
-            "description": "What notation the definition is written in."
-          },
-          "definition": {
-            "type": "string",
-            "description": "The diagram source code."
-          },
-          "placed_in_section": {
-            "type": "string",
-            "description": "section_id where this diagram should appear."
-          }
+          "type": { "type": "string", "enum": ["context", "container", "component", "sequence", "data_flow", "deployment", "state_machine"] },
+          "notation": { "type": "string", "enum": ["mermaid", "plantuml", "c4_dsl", "structurizr"] },
+          "definition": { "type": "string" },
+          "placed_in_section": { "type": "string" }
         },
         "required": ["diagram_id", "title", "type", "notation", "definition"]
       }

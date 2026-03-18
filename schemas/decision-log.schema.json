@@ -2,63 +2,47 @@
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$id": "https://architecture-squad/schemas/decision-log",
   "title": "Decision Log",
-  "description": "Scribe's maintained artifact. An append-only log of every decision, concept change, and challenge resolution across all sessions. This is the institutional memory of the squad.",
+  "description": "Scribe's maintained artifact. v2 adds veto/conflict entry types, coherence score tracking per entry, and HCT version references.",
 
   "type": "object",
   "properties": {
-
-    "log_version": {
-      "type": "string",
-      "pattern": "^\\d+\\.\\d+\\.\\d+$"
-    },
-
-    "last_updated": {
-      "type": "string",
-      "format": "date-time"
-    },
-
+    "log_version": { "type": "string", "pattern": "^\\d+\\.\\d+\\.\\d+$" },
+    "last_updated": { "type": "string", "format": "date-time" },
     "entries": {
       "type": "array",
       "items": {
         "type": "object",
         "properties": {
-          "entry_id": {
-            "type": "string",
-            "pattern": "^LOG-\\d{6}$",
-            "description": "Monotonically increasing entry ID."
-          },
+          "entry_id": { "type": "string", "pattern": "^LOG-\\d{6}$" },
           "timestamp": { "type": "string", "format": "date-time" },
           "session_id": { "type": "string", "format": "uuid" },
+          "hct_version": {
+            "type": "integer",
+            "description": "HCT version at time of this entry."
+          },
           "produced_by": { "$ref": "common.schema.json#/$defs/memberId" },
           "entry_type": {
             "type": "string",
             "enum": [
-              "concept_added",
-              "concept_modified",
-              "concept_removed",
-              "concept_merged",
-              "decision_made",
-              "decision_reversed",
-              "conflict_resolved",
-              "challenge_raised",
-              "challenge_resolved",
-              "risk_identified",
-              "risk_mitigated",
+              "concept_added", "concept_modified", "concept_removed", "concept_merged",
+              "concept_split", "concept_reparented", "concept_deprecated",
+              "decision_made", "decision_reversed",
+              "conflict_resolved", "conflict_raised", "conflict_vetoed",
+              "challenge_raised", "challenge_resolved",
+              "risk_identified", "risk_mitigated",
+              "coherence_veto", "coherence_override",
+              "identity_resolved", "identity_collision",
               "external_input",
-              "session_started",
-              "session_completed"
+              "merge_completed", "merge_partial",
+              "session_started", "session_completed"
             ]
           },
-          "summary": {
-            "type": "string",
-            "maxLength": 500,
-            "description": "Human-readable summary of what happened."
+          "summary": { "type": "string", "maxLength": 500 },
+          "coherence_snapshot": {
+            "$ref": "common.schema.json#/$defs/coherenceScore",
+            "description": "Coherence score at the moment this entry was logged."
           },
-          "details": {
-            "type": "object",
-            "description": "Entry-type-specific details.",
-            "additionalProperties": true
-          },
+          "details": { "type": "object", "additionalProperties": true },
           "related_artifact_ids": {
             "type": "array",
             "items": { "type": "string", "format": "uuid" }
@@ -68,7 +52,7 @@
             "items": { "$ref": "common.schema.json#/$defs/conceptId" }
           }
         },
-        "required": ["entry_id", "timestamp", "session_id", "produced_by", "entry_type", "summary"]
+        "required": ["entry_id", "timestamp", "session_id", "hct_version", "produced_by", "entry_type", "summary"]
       }
     }
   },

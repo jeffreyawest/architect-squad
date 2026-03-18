@@ -1,0 +1,151 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://architecture-squad/schemas/tree-grammar",
+  "title": "HCT Grammar",
+  "description": "Structural rules defining valid shapes for the Hawking Concept Tree. The grammar is the type system for the tree — it determines which parent-child relationships are legal, which relationship types are valid between concept types, and structural invariants that must hold. Edit operations are validated against these rules before application.",
+
+  "type": "object",
+  "properties": {
+
+    "grammar_version": { "type": "string", "pattern": "^\\d+\\.\\d+\\.\\d+$" },
+
+    "node_rules": {
+      "type": "array",
+      "description": "Rules governing which concept types can be connected by 'contains' edges. These rules define the valid shapes of the contains-edge spanning tree within the graph.",
+      "items": {
+        "type": "object",
+        "properties": {
+          "rule_id": { "type": "string", "pattern": "^GR-N-\\d{3}$" },
+          "parent_type": {
+            "oneOf": [
+              { "$ref": "common.schema.json#/$defs/conceptType" },
+              { "type": "string", "const": "ROOT" }
+            ]
+          },
+          "allowed_child_types": {
+            "type": "array",
+            "items": { "$ref": "common.schema.json#/$defs/conceptType" }
+          },
+          "max_children": {
+            "type": ["integer", "null"],
+            "description": "Max direct children of this type. Null = unlimited."
+          },
+          "required_children": {
+            "type": "array",
+            "items": { "$ref": "common.schema.json#/$defs/conceptType" },
+            "description": "Types that MUST be present as children if this node exists."
+          }
+        },
+        "required": ["rule_id", "parent_type", "allowed_child_types"]
+      }
+    },
+
+    "edge_rules": {
+      "type": "array",
+      "description": "Rules governing which edge types are valid between which concept types. Includes 'contains' (hierarchical) and all cross-cutting relationship types.",
+      "items": {
+        "type": "object",
+        "properties": {
+          "rule_id": { "type": "string", "pattern": "^GR-E-\\d{3}$" },
+          "relationship_type": {
+            "type": "string",
+            "enum": [
+              "contains",
+              "depends_on", "enables", "constrains", "contradicts",
+              "extends", "implements", "alternative_to", "precedes",
+              "requires", "mitigates"
+            ]
+          },
+          "valid_source_types": {
+            "type": "array",
+            "items": { "$ref": "common.schema.json#/$defs/conceptType" }
+          },
+          "valid_target_types": {
+            "type": "array",
+            "items": { "$ref": "common.schema.json#/$defs/conceptType" }
+          },
+          "symmetric": {
+            "type": "boolean",
+            "description": "If true, the relationship implies the reverse (e.g., contradicts)."
+          },
+          "max_per_source": {
+            "type": ["integer", "null"],
+            "description": "Max outgoing edges of this type per source node. Null = unlimited."
+          }
+        },
+        "required": ["rule_id", "relationship_type", "valid_source_types", "valid_target_types"]
+      }
+    },
+
+    "structural_invariants": {
+      "type": "array",
+      "description": "Global invariants that must hold across the entire graph at all times. The most critical invariant is that the contains-edge subgraph must form a valid tree (connected, acyclic, single-parent per node). Other invariants apply to the full graph.",
+      "items": {
+        "type": "object",
+        "properties": {
+          "rule_id": { "type": "string", "pattern": "^GR-S-\\d{3}$" },
+          "name": { "type": "string" },
+          "description": { "type": "string" },
+          "check_expression": {
+            "type": "string",
+            "description": "A declarative check expression. Examples: 'contains_subgraph_is_tree', 'contains_single_parent_per_node', 'no_cycles_in_any_edge_type', 'max_contains_depth <= 8', 'all assumption nodes have evidence.length >= 1', 'all contradicts edges have resolution != null'."
+          },
+          "severity_on_violation": { "$ref": "common.schema.json#/$defs/severity" }
+        },
+        "required": ["rule_id", "name", "check_expression", "severity_on_violation"]
+      }
+    },
+
+    "identity_rules": {
+      "type": "array",
+      "description": "Rules governing concept identity resolution during merges.",
+      "items": {
+        "type": "object",
+        "properties": {
+          "rule_id": { "type": "string", "pattern": "^GR-I-\\d{3}$" },
+          "name": { "type": "string" },
+          "description": { "type": "string" },
+          "match_criteria": {
+            "type": "object",
+            "description": "Criteria for determining two concepts are the same.",
+            "properties": {
+              "type_must_match": { "type": "boolean" },
+              "label_similarity_threshold": {
+                "type": "number", "minimum": 0, "maximum": 1,
+                "description": "Normalized string similarity threshold for labels."
+              },
+              "parent_path_types_must_match": { "type": "boolean" },
+              "minimum_criteria_met": {
+                "type": "integer", "minimum": 1, "maximum": 3,
+                "description": "How many of the above criteria must be satisfied. 2 of 3 recommended."
+              }
+            }
+          }
+        },
+        "required": ["rule_id", "name", "match_criteria"]
+      }
+    },
+
+    "merge_precedence": {
+      "type": "object",
+      "description": "Rules for resolving ambiguity when merging local trees into the global HCT.",
+      "properties": {
+        "evidence_weight": {
+          "type": "string",
+          "enum": ["recency_biased", "volume_biased", "confidence_biased", "equal"],
+          "description": "How to weight conflicting evidence. recency_biased: newer evidence wins ties. volume_biased: more evidence wins. confidence_biased: higher avg confidence wins."
+        },
+        "decision_stability": {
+          "type": "number", "minimum": 0, "maximum": 1,
+          "description": "How much to favor existing decisions over new contradictions. 1.0 = existing always wins unless explicitly overridden. 0.0 = no preference."
+        },
+        "oscillation_threshold": {
+          "type": "integer", "minimum": 2,
+          "description": "If a concept has been added/removed/re-added this many times, flag as oscillating."
+        }
+      },
+      "required": ["evidence_weight", "decision_stability", "oscillation_threshold"]
+    }
+  },
+  "required": ["grammar_version", "node_rules", "edge_rules", "structural_invariants", "identity_rules", "merge_precedence"]
+}

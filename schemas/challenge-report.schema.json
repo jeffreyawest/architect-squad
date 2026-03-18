@@ -2,7 +2,7 @@
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$id": "https://architecture-squad/schemas/challenge-report",
   "title": "Challenge Report",
-  "description": "Feynman's output. An adversarial review of Oppenheimer's rationalized architecture. Stress-tests assumptions, identifies contradictions with prior decisions, and surfaces risks. Oppenheimer must resolve all critical/high challenges before the architecture is considered stable.",
+  "description": "Feynman's output. Challenges how concepts have been aggregated, inferred, and placed — not what's missing. Every challenge traces a specific break in the evidence chain from transcript through to tree placement. Feynman does not fill gaps or make subject-matter judgments.",
 
   "type": "object",
   "allOf": [{ "$ref": "common.schema.json#/$defs/artifactEnvelope" }],
@@ -11,30 +11,31 @@
     "review_metadata": {
       "type": "object",
       "properties": {
-        "reviewed_artifact_id": {
-          "type": "string",
-          "format": "uuid",
-          "description": "Artifact ID of the rationalized architecture under review."
-        },
-        "iteration": {
+        "hct_version_pre_merge": {
           "type": "integer",
-          "minimum": 1,
-          "description": "Which pass of the Oppenheimer ↔ Feynman loop this is."
+          "description": "HCT version BEFORE this session's merge. Feynman's baseline for traceability."
         },
+        "hct_version_post_merge": {
+          "type": "integer",
+          "description": "HCT version AFTER Dijkstra's proposed merge. What Feynman is reviewing."
+        },
+        "merge_result_artifact_id": {
+          "type": "string", "format": "uuid",
+          "description": "The merge-result artifact being reviewed."
+        },
+        "iteration": { "type": "integer", "minimum": 1 },
         "verdict": {
           "type": "string",
           "enum": ["approved", "revise", "blocked"],
-          "description": "approved = proceed to Turing. revise = return to Oppenheimer. blocked = fundamental issue requiring external input."
+          "description": "approved: all operations have adequate traceability. revise: traceability breaks found. blocked: fundamental traceability failure."
         },
         "verdict_rationale": { "type": "string" },
+        "operations_reviewed": { "type": "integer" },
+        "operations_challenged": { "type": "integer" },
         "challenges_total": { "type": "integer" },
-        "challenges_critical": { "type": "integer" },
-        "challenges_resolved_from_prior": {
-          "type": "integer",
-          "description": "How many challenges from the previous iteration Oppenheimer successfully resolved."
-        }
+        "challenges_resolved_from_prior": { "type": "integer" }
       },
-      "required": ["reviewed_artifact_id", "iteration", "verdict", "challenges_total"]
+      "required": ["hct_version_pre_merge", "hct_version_post_merge", "merge_result_artifact_id", "iteration", "verdict", "operations_reviewed", "challenges_total"]
     },
 
     "challenges": {
@@ -46,71 +47,135 @@
           "type": {
             "type": "string",
             "enum": [
+              "unsupported_inference",
+              "conflated_concepts",
+              "flattened_distinction",
+              "misattributed_evidence",
+              "overstated_confidence",
               "unexamined_assumption",
               "internal_contradiction",
               "prior_decision_conflict",
-              "missing_concept",
+              "terminology_inconsistency",
+              "unjustified_placement",
+              "broken_relationship",
               "over_specification",
               "under_specification",
-              "scalability_concern",
-              "security_concern",
-              "feasibility_doubt",
-              "single_point_of_failure",
-              "circular_dependency",
-              "terminology_inconsistency"
+              "stability_regression",
+              "evidence_decay",
+              "concept_drift",
+              "identity_erosion"
             ]
           },
+          "category": {
+            "type": "string",
+            "enum": ["aggregation_inference", "structural_placement", "temporal_traceability"],
+            "description": "Which class of challenge this falls into."
+          },
           "severity": { "$ref": "common.schema.json#/$defs/severity" },
+          "challenged_op_id": {
+            "type": ["string", "null"],
+            "pattern": "^OP-\\d{6}$",
+            "description": "The specific edit operation being challenged. Null for temporal challenges that span multiple sessions."
+          },
           "target_concepts": {
             "type": "array",
-            "items": { "$ref": "common.schema.json#/$defs/conceptId" },
-            "description": "Which concepts this challenge applies to."
+            "items": { "$ref": "common.schema.json#/$defs/conceptId" }
           },
-          "description": {
-            "type": "string",
-            "description": "What the problem is."
+          "traceability_break": {
+            "type": "object",
+            "description": "Where in the evidence chain the break occurs.",
+            "properties": {
+              "expected_chain": {
+                "type": "string",
+                "description": "What the evidence chain should look like for this operation to be justified."
+              },
+              "actual_finding": {
+                "type": "string",
+                "description": "What Feynman actually found when tracing the chain."
+              },
+              "break_point": {
+                "type": "string",
+                "enum": [
+                  "transcript_to_evidence",
+                  "evidence_to_local_concept",
+                  "local_concept_to_identity_resolution",
+                  "identity_resolution_to_operation",
+                  "operation_to_tree_placement",
+                  "pre_merge_to_post_merge_continuity",
+                  "cross_session_temporal"
+                ],
+                "description": "Where in the chain the traceability breaks down."
+              }
+            },
+            "required": ["actual_finding", "break_point"]
           },
+          "transcript_verification": {
+            "type": ["object", "null"],
+            "description": "What Feynman found when going back to the source transcript. Null if transcript was not consulted.",
+            "properties": {
+              "chunk_ids_checked": {
+                "type": "array",
+                "items": { "type": "string" }
+              },
+              "finding": { "type": "string" },
+              "enrichment_level": {
+                "type": "integer", "enum": [1, 2, 3],
+                "description": "Enrichment level of the source input. Determines what Feynman can verify."
+              },
+              "source_reliability": {
+                "type": "string",
+                "enum": ["confirmed_authority", "confirmed_contributor", "inferred_authority", "inferred_contributor", "unattributed", "unknown"],
+                "description": "Source reliability from the evidence ref. At Level 1 with unattributed sources, Feynman notes he cannot verify speaker authority."
+              },
+              "speaker_confidence": {
+                "type": "string",
+                "enum": ["definitive", "confident", "hedged", "speculative", "contradicted"]
+              },
+              "speaker_authority": {
+                "type": "string",
+                "enum": ["confirmed_decision_maker", "confirmed_expert", "inferred_authority", "inferred_contributor", "unattributed", "unknown"],
+                "description": "Whether the speaker had authority. At Level 1: may be 'inferred_authority' or 'unattributed'. At Level 2+: 'confirmed_decision_maker' or 'confirmed_expert'."
+              },
+              "was_challenged_in_discussion": {
+                "type": "boolean"
+              },
+              "authority_verification_note": {
+                "type": ["string", "null"],
+                "description": "Feynman's note when authority cannot be fully verified. e.g., 'Cannot verify speaker authority — unattributed group source from Level 1 input. Content analysis suggests authoritative tone but speaker identity unknown.'"
+              }
+            }
+          },
+          "description": { "type": "string" },
           "question": {
             "type": "string",
-            "description": "The specific question Oppenheimer must answer to resolve this."
+            "description": "The specific question Dijkstra must answer — scoped to how concepts are presented, not what's missing."
           },
-          "evidence_for": {
-            "type": "string",
-            "description": "What supports the current approach."
-          },
-          "evidence_against": {
-            "type": "string",
-            "description": "What undermines the current approach."
-          },
-          "prior_decision_ref": {
-            "type": ["string", "null"],
-            "description": "If type = prior_decision_conflict, reference to the decision ID in the decision log."
-          },
-          "suggested_resolution": {
-            "type": ["string", "null"],
-            "description": "Feynman's recommendation, if he has one. Optional — his job is to question, not solve."
-          },
+          "prior_decision_ref": { "type": ["string", "null"] },
           "status": {
             "type": "string",
-            "enum": ["open", "resolved", "accepted_risk", "deferred"],
-            "description": "Tracks resolution across loop iterations."
+            "enum": ["open", "resolved", "accepted_risk", "deferred"]
           }
         },
-        "required": ["challenge_id", "type", "severity", "target_concepts", "description", "question", "status"]
+        "required": ["challenge_id", "type", "category", "severity", "target_concepts", "traceability_break", "description", "question", "status"]
       }
     },
 
     "consistency_checks": {
       "type": "array",
-      "description": "Automated-style checks Feynman runs against the decision log and prior artifacts.",
+      "description": "Automated traceability checks run across the full evidence chain.",
       "items": {
         "type": "object",
         "properties": {
           "check_name": { "type": "string" },
+          "scope": {
+            "type": "string",
+            "enum": ["per_operation", "global_tree", "cross_session"],
+            "description": "Whether this check runs per-operation, on the whole tree, or across session history."
+          },
           "passed": { "type": "boolean" },
           "details": { "type": "string" }
         },
-        "required": ["check_name", "passed"]
+        "required": ["check_name", "scope", "passed"]
       }
     }
   },

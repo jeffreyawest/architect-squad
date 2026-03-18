@@ -1,105 +1,336 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$id": "https://architecture-squad/schemas/normalized-input",
-  "title": "Normalized Input",
-  "description": "Rosalind's output. Converts any raw input format into a uniform, attributed, chunked representation that all downstream members consume.",
+  "title": "Normalized Input — v4 Information-Theoretic Model",
+  "description": "Produced by Shannon (conversations) or Faraday (documents). Purpose is required. Everything else degrades gracefully across three enrichment levels. Shannon adds information-theoretic metrics: signal ratio, information density, redundancy index, per-chunk entropy, and channel quality. Every inference is tagged as an inference.",
 
   "type": "object",
   "allOf": [{ "$ref": "common.schema.json#/$defs/artifactEnvelope" }],
   "properties": {
 
-    "source": {
+    "enrichment_level": {
+      "type": "integer",
+      "enum": [1, 2, 3],
+      "description": "1: raw content + purpose only. 2: + confirmed participant roster. 3: + organizational context and session lineage. Downstream members use this to calibrate confidence."
+    },
+
+    "purpose": {
       "type": "object",
-      "description": "Metadata about the original input.",
+      "description": "REQUIRED. Why this input exists. Scopes downstream processing.",
       "properties": {
         "type": {
           "type": "string",
-          "enum": ["meeting_transcript", "chat_history", "voice_transcription", "document", "email_thread", "pr_discussion"],
-          "description": "The format/channel of the original input."
+          "enum": [
+            "divergent_exploration",
+            "convergent_decision",
+            "diagnostic_review",
+            "status_update",
+            "requirement_gathering",
+            "design_review",
+            "incident_response",
+            "knowledge_transfer"
+          ],
+          "description": "The communicative purpose of this input."
+        },
+        "statement": {
+          "type": "string",
+          "maxLength": 500,
+          "description": "Free-text purpose statement. e.g., 'Deciding between event-driven and request-response for the order pipeline.' Can be a sentence or a phrase."
+        }
+      },
+      "required": ["type", "statement"]
+    },
+
+    "source": {
+      "type": "object",
+      "properties": {
+        "type": {
+          "type": "string",
+          "enum": ["meeting_transcript", "chat_history", "voice_transcription", "document", "email_thread", "pr_discussion"]
         },
         "title": { "type": "string" },
-        "uri": {
+        "uri": { "type": ["string", "null"], "format": "uri" },
+        "created_at": { "type": ["string", "null"], "format": "date-time" },
+        "duration_seconds": { "type": ["integer", "null"] },
+        "processed_by": {
           "type": "string",
-          "format": "uri",
-          "description": "Original location of the source material, if applicable."
+          "enum": ["shannon", "faraday"],
+          "description": "Which normalizer processed this input. Shannon for conversational inputs, Faraday for documents."
         },
-        "created_at": { "type": "string", "format": "date-time" },
-        "duration_seconds": {
-          "type": "integer",
-          "description": "For time-based sources (meetings, voice). Null for documents."
+        "attribution_quality": {
+          "type": "string",
+          "enum": ["individual_attributed", "partially_attributed", "group_unattributed", "single_author", "multi_author"],
+          "description": "individual_attributed: each statement has a named speaker. partially_attributed: some attributed, some not. group_unattributed: multiple speakers, no attribution. single_author: one author (most documents). multi_author: document with identified contributing authors."
         },
-        "participants": {
+        "continues_session": {
+          "type": ["string", "null"],
+          "format": "uuid",
+          "description": "Level 3 only. Session ID of a prior input this continues from."
+        },
+        "document_provenance": {
+          "type": ["object", "null"],
+          "description": "Present only for document inputs (processed by Faraday). Null for conversational inputs.",
+          "properties": {
+            "document_type": {
+              "type": "string",
+              "enum": ["design_doc", "rfc", "adr", "requirements_doc", "runbook", "wiki_page", "post_mortem", "prd", "specification", "whitepaper", "email", "other"],
+              "description": "The kind of document. Influences how Faraday interprets section structure and content types."
+            },
+            "document_status": {
+              "type": "string",
+              "enum": ["draft", "proposed", "in_review", "approved", "superseded", "unknown"],
+              "description": "Lifecycle status. A draft carries less authority than an approved document."
+            },
+            "authors": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "name": { "type": ["string", "null"] },
+                  "role": { "type": ["string", "null"] },
+                  "is_primary": { "type": "boolean" },
+                  "confidence": { "type": "string", "enum": ["confirmed", "inferred", "unknown"] }
+                },
+                "required": ["is_primary", "confidence"]
+              }
+            },
+            "reviewers": {
+              "type": ["array", "null"],
+              "items": {
+                "type": "object",
+                "properties": {
+                  "name": { "type": "string" },
+                  "role": { "type": ["string", "null"] },
+                  "review_status": { "type": "string", "enum": ["approved", "requested_changes", "pending", "unknown"] }
+                }
+              },
+              "description": "Level 2+ only. Who reviewed this document and their disposition."
+            },
+            "section_structure": {
+              "type": "array",
+              "description": "The heading hierarchy extracted from the document. Faraday honors this as the primary topic segmentation.",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "heading": { "type": "string" },
+                  "level": { "type": "integer", "minimum": 1 },
+                  "chunk_range": {
+                    "type": "object",
+                    "properties": { "start": { "type": "string" }, "end": { "type": "string" } },
+                    "required": ["start", "end"]
+                  }
+                },
+                "required": ["heading", "level", "chunk_range"]
+              }
+            },
+            "represents": {
+              "type": "string",
+              "enum": ["individual_view", "team_position", "organizational_position", "unknown"],
+              "description": "Whether this document represents one person's opinion or an organizational stance. An approved ADR is organizational_position. A draft design doc is individual_view."
+            }
+          },
+          "required": ["document_type", "document_status", "represents"]
+        }
+      },
+      "required": ["type", "title", "processed_by"]
+    },
+
+    "participants": {
+      "type": "object",
+      "description": "Participant information. At Level 1, Shannon infers what she can. At Level 2+, confirmed roster is provided.",
+      "properties": {
+        "roster": {
           "type": "array",
           "items": {
             "type": "object",
             "properties": {
-              "id": { "type": "string" },
-              "name": { "type": "string" },
-              "role": {
+              "id": {
                 "type": "string",
-                "description": "Contextual role if known (architect, PM, dev lead, stakeholder)."
+                "description": "Stable identifier. For attributed transcripts: speaker label from source. For unattributed: 'group-{n}' or 'unknown-{n}'."
+              },
+              "name": {
+                "type": ["string", "null"],
+                "description": "Null if unknown (group_unattributed sources)."
+              },
+              "role": {
+                "type": ["string", "null"],
+                "description": "Organizational role. e.g., 'Principal Architect', 'Dev Lead', 'PM'. Null if unknown."
+              },
+              "perspective": {
+                "type": ["string", "null"],
+                "description": "The viewpoint this participant typically represents. e.g., 'security', 'performance', 'delivery', 'business'. Null if unknown."
+              },
+              "authority_level": {
+                "type": ["string", "null"],
+                "enum": ["decision_maker", "domain_expert", "informed_contributor", "observer", null],
+                "description": "Level of authority on the topics under discussion. Null if unknown."
+              },
+              "confidence": {
+                "type": "string",
+                "enum": ["confirmed", "inferred", "unknown"],
+                "description": "confirmed: metadata was provided up front. inferred: Shannon determined this from behavioral signals in the content. unknown: could not determine."
               }
             },
-            "required": ["id", "name"]
+            "required": ["id", "confidence"]
+          }
+        },
+        "unattributed_group_note": {
+          "type": ["string", "null"],
+          "description": "When attribution_quality is 'group_unattributed', describes the situation. e.g., 'Teams meeting with 6 participants in Room 3, no speaker diarization. All statements attributed to group-1.'"
+        }
+      }
+    },
+
+    "organizational_context": {
+      "type": ["object", "null"],
+      "description": "Level 3 only. Provided when available.",
+      "properties": {
+        "team_name": { "type": "string" },
+        "org_unit": { "type": "string" },
+        "authority_structure": {
+          "type": "array",
+          "description": "Who has decision authority over what. Optional even at Level 3.",
+          "items": {
+            "type": "object",
+            "properties": {
+              "participant_id": { "type": "string" },
+              "authority_domain": {
+                "type": "string",
+                "description": "What topic area this person has authority over. e.g., 'API design', 'security posture', 'budget'."
+              }
+            },
+            "required": ["participant_id", "authority_domain"]
+          }
+        },
+        "related_sessions": {
+          "type": "array",
+          "description": "Prior session IDs that provide context for this input.",
+          "items": { "type": "string", "format": "uuid" }
+        }
+      }
+    },
+
+    "channel_metrics": {
+      "type": ["object", "null"],
+      "description": "Information-theoretic metrics produced by Shannon for conversational inputs. Null for document inputs (Faraday does not produce these — documents have known structure and don't need channel characterization).",
+      "properties": {
+        "signal_ratio": {
+          "type": "number", "minimum": 0, "maximum": 1,
+          "description": "Proportion of input classified as substantive signal (vs noise/filler). 0.0 = pure noise. 1.0 = pure signal. A typical architecture meeting is 0.4-0.7."
+        },
+        "information_density": {
+          "type": "number", "minimum": 0, "maximum": 1,
+          "description": "Average information content per signal chunk. High-density inputs introduce many novel concepts per chunk. Low-density inputs repeat the same points. Normalized 0-1."
+        },
+        "redundancy_index": {
+          "type": "number", "minimum": 0, "maximum": 1,
+          "description": "Proportion of signal content that restates something already said. 0.0 = no redundancy. 1.0 = entirely repetitive. Moderate redundancy (0.2-0.4) is positive — it signals consensus."
+        },
+        "channel_quality": {
+          "type": "object",
+          "description": "Assessment of the input channel's characteristics.",
+          "properties": {
+            "overall": {
+              "type": "number", "minimum": 0, "maximum": 1,
+              "description": "Composite channel quality. 1.0 = perfect attribution, clear transcription, clean temporal ordering."
+            },
+            "attribution_completeness": {
+              "type": "number", "minimum": 0, "maximum": 1,
+              "description": "What proportion of chunks have identified speakers. 0.0 = fully unattributed group. 1.0 = every chunk has a named speaker."
+            },
+            "transcription_clarity": {
+              "type": "number", "minimum": 0, "maximum": 1,
+              "description": "Estimated quality of the transcription. 1.0 = clean text. Lower values indicate garbled segments, missing words, or obvious errors."
+            },
+            "temporal_integrity": {
+              "type": "number", "minimum": 0, "maximum": 1,
+              "description": "Whether the conversation is in order with consistent timestamps. 1.0 = clean temporal sequence."
+            }
+          },
+          "required": ["overall"]
+        },
+        "noise_classification": {
+          "type": "object",
+          "description": "Breakdown of what was classified as noise and discarded.",
+          "properties": {
+            "filler_percentage": { "type": "number", "minimum": 0, "maximum": 1 },
+            "off_topic_percentage": { "type": "number", "minimum": 0, "maximum": 1 },
+            "logistics_percentage": { "type": "number", "minimum": 0, "maximum": 1 },
+            "transcription_artifact_percentage": { "type": "number", "minimum": 0, "maximum": 1 }
           }
         }
       },
-      "required": ["type", "title"]
+      "required": ["signal_ratio", "information_density", "redundancy_index", "channel_quality"]
     },
 
     "chunks": {
       "type": "array",
-      "description": "The input segmented into semantic chunks. Each chunk is a coherent unit of meaning.",
       "items": {
         "type": "object",
         "properties": {
-          "chunk_id": {
-            "type": "string",
-            "pattern": "^CHK-\\d{4}$",
-            "description": "Sequential chunk identifier."
-          },
-          "sequence": {
-            "type": "integer",
-            "minimum": 0,
-            "description": "Ordering index within the source."
-          },
+          "chunk_id": { "type": "string", "pattern": "^CHK-\\d{4}$" },
+          "sequence": { "type": "integer", "minimum": 0 },
           "speaker_id": {
             "type": ["string", "null"],
-            "description": "Participant ID if attributable. Null for documents."
+            "description": "For conversations: references a participant roster entry. For documents: author ID. For unattributed groups: 'group-{n}'. Null when not applicable."
           },
-          "timestamp_start": {
-            "type": ["string", "null"],
-            "format": "date-time",
-            "description": "When this chunk begins in the source timeline."
-          },
-          "timestamp_end": {
-            "type": ["string", "null"],
-            "format": "date-time"
-          },
-          "content": {
+          "speaker_confidence": {
             "type": "string",
-            "description": "The normalized text of this chunk."
+            "enum": ["confirmed", "inferred", "unattributed", "document_author"],
+            "description": "confirmed: transcript explicitly names speaker. inferred: matched from behavioral signals. unattributed: group source. document_author: single/primary author of the document."
           },
+          "timestamp_start": { "type": ["string", "null"], "format": "date-time" },
+          "timestamp_end": { "type": ["string", "null"], "format": "date-time" },
+          "content": { "type": "string" },
           "content_type": {
             "type": "string",
-            "enum": ["statement", "question", "decision", "action_item", "aside", "reference", "diagram_description"],
-            "description": "Rosalind's classification of the chunk's communicative intent."
+            "enum": [
+              "statement", "question", "decision", "action_item", "aside", "reference", "diagram_description",
+              "definition", "assertion", "rationale", "requirement", "constraint_statement",
+              "alternative_analysis", "example", "procedure", "table_data"
+            ],
+            "description": "Conversational types (Shannon): statement, question, decision, action_item, aside, reference, diagram_description. Document types (Faraday): definition, assertion, rationale, requirement, constraint_statement, alternative_analysis, example, procedure, table_data. Both normalizers may use any type — the split reflects typical usage."
           },
-          "topic_segments": {
-            "type": "array",
-            "items": { "type": "string" },
-            "description": "Topic labels assigned by Rosalind during segmentation."
+          "inferred_authority": {
+            "type": ["string", "null"],
+            "enum": ["definitive", "authoritative", "contributing", "questioning", "speculative", null],
+            "description": "Shannon's inference about how authoritatively this chunk was delivered, based on linguistic signals. definitive: 'We will use X.' authoritative: 'The right approach is X.' contributing: 'What about X?' questioning: 'Should we consider X?' speculative: 'Maybe X could work.' Null if cannot determine."
+          },
+          "inferred_perspective": {
+            "type": ["string", "null"],
+            "description": "Shannon/Faraday's inference about which viewpoint this chunk represents. e.g., speaker says 'from a security standpoint...' → 'security'. Null if no perspective signal detected."
+          },
+          "entropy_score": {
+            "type": ["number", "null"],
+            "minimum": 0, "maximum": 1,
+            "description": "Shannon only (null for Faraday). Per-chunk information content. High entropy (0.8-1.0): novel concept, unexpected position, decision that resolves ambiguity. Medium (0.4-0.7): elaboration, supporting evidence, clarifying question. Low (0.0-0.3): restating known information, agreement without new content, confirmatory."
+          },
+          "redundancy_of": {
+            "type": ["string", "null"],
+            "pattern": "^CHK-\\d{4}$",
+            "description": "Shannon only. If this chunk substantially restates content from an earlier chunk, references that chunk ID. Null if this chunk introduces novel content. Redundant chunks are not discarded — they signal consensus and increase evidence confidence."
+          },
+          "topic_segments": { "type": "array", "items": { "type": "string" } },
+          "section_context": {
+            "type": ["object", "null"],
+            "description": "Present for document chunks (Faraday). The document section this chunk belongs to. Null for conversational chunks.",
+            "properties": {
+              "heading": { "type": "string" },
+              "heading_level": { "type": "integer", "minimum": 1 },
+              "heading_path": {
+                "type": "array",
+                "items": { "type": "string" },
+                "description": "Full heading ancestry. e.g., ['Architecture Overview', 'API Layer', 'Authentication']. The content_type is often determined by this path."
+              }
+            },
+            "required": ["heading", "heading_level", "heading_path"]
           },
           "references": {
             "type": "array",
-            "description": "Explicit references to external artifacts mentioned in this chunk.",
             "items": {
               "type": "object",
               "properties": {
-                "type": {
-                  "type": "string",
-                  "enum": ["document", "system", "decision", "person", "standard", "requirement"]
-                },
+                "type": { "type": "string", "enum": ["document", "system", "decision", "person", "standard", "requirement"] },
                 "label": { "type": "string" },
                 "uri": { "type": ["string", "null"], "format": "uri" }
               },
@@ -107,35 +338,30 @@
             }
           }
         },
-        "required": ["chunk_id", "sequence", "content", "content_type"]
+        "required": ["chunk_id", "sequence", "content", "content_type", "speaker_confidence"]
       }
     },
 
     "topic_map": {
       "type": "array",
-      "description": "Summary of topics detected and their chunk ranges.",
       "items": {
         "type": "object",
         "properties": {
           "topic": { "type": "string" },
           "chunk_range": {
             "type": "object",
-            "properties": {
-              "start": { "type": "string" },
-              "end": { "type": "string" }
-            },
+            "properties": { "start": { "type": "string" }, "end": { "type": "string" } },
             "required": ["start", "end"]
           },
           "salience": {
-            "type": "number",
-            "minimum": 0,
-            "maximum": 1,
-            "description": "How prominent this topic is in the overall input."
+            "type": "number", "minimum": 0, "maximum": 1,
+            "description": "Salience is influenced by purpose: topics aligned with the stated purpose get higher salience."
           }
         },
         "required": ["topic", "chunk_range", "salience"]
       }
     }
   },
-  "required": ["source", "chunks"]
+
+  "required": ["enrichment_level", "purpose", "source", "chunks"]
 }

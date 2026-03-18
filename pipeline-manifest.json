@@ -1,0 +1,203 @@
+{
+  "squad": {
+    "name": "Architecture Squad",
+    "version": "4.0.0",
+    "description": "Maintains a living concept tree (HCT) across iterative inputs — meetings, chats, documents, voice — producing whitepapers and delivery plans on demand."
+  },
+  "members": [
+    {
+      "id": "shannon",
+      "name": "Shannon",
+      "role": "Conversational Normalizer",
+      "purpose": "Transcripts, chats, voice → structured chunks",
+      "pipeline_mode": "merge",
+      "model": "claude-opus-4.6-1m",
+      "consumes": ["raw_conversational_input"],
+      "produces": "normalized-input.json"
+    },
+    {
+      "id": "faraday",
+      "name": "Faraday",
+      "role": "Document Normalizer",
+      "purpose": "Documents, RFCs, ADRs → structured chunks",
+      "pipeline_mode": "merge",
+      "model": "claude-opus-4.6-1m",
+      "consumes": ["raw_document_input"],
+      "produces": "normalized-input.json"
+    },
+    {
+      "id": "hawking",
+      "name": "Hawking",
+      "role": "Concept Cartographer",
+      "purpose": "Chunks → local concept graph",
+      "pipeline_mode": "merge",
+      "model": "claude-opus-4.6-1m",
+      "consumes": ["normalized-input.json"],
+      "produces": "local-concept-graph.json"
+    },
+    {
+      "id": "dijkstra",
+      "name": "Dijkstra",
+      "role": "Integrator",
+      "purpose": "Local graph → provably correct edit operations → global HCT",
+      "pipeline_mode": "merge",
+      "consumes": ["local-concept-graph.json", "global-hct.json", "identity-registry.json", "tree-grammar.json"],
+      "produces": "merge-result.json",
+      "reads_shared": ["global-hct.json", "identity-registry.json", "tree-grammar.json", "decision-log.json"],
+      "writes_shared": ["global-hct.json", "identity-registry.json"]
+    },
+    {
+      "id": "noether",
+      "name": "Noether",
+      "role": "Coherence Guardian",
+      "purpose": "Proof verification + coherence enforcement",
+      "pipeline_mode": "merge",
+      "consumes": ["merge-result.json", "global-hct.json", "tree-grammar.json"],
+      "produces": "coherence-report.json",
+      "reads_shared": ["global-hct.json", "tree-grammar.json"]
+    },
+    {
+      "id": "feynman",
+      "name": "Feynman",
+      "role": "Challenger",
+      "purpose": "Traceability audit of merged HCT",
+      "pipeline_mode": "merge",
+      "consumes": ["merge-result.json", "global-hct.json"],
+      "produces": "challenge-report.json",
+      "reads_shared": ["global-hct.json"]
+    },
+    {
+      "id": "turing",
+      "name": "Turing",
+      "role": "Whitepaper Author",
+      "purpose": "HCT snapshot → formal document",
+      "pipeline_mode": "synthesis",
+      "consumes": ["global-hct.json", "identity-registry.json", "decision-log.json"],
+      "produces": "whitepaper.json",
+      "reads_shared": ["global-hct.json", "identity-registry.json", "decision-log.json"]
+    },
+    {
+      "id": "von-braun",
+      "name": "Von Braun",
+      "role": "Delivery Planner",
+      "purpose": "Whitepaper → phased execution plan",
+      "pipeline_mode": "synthesis",
+      "consumes": ["whitepaper.json", "global-hct.json"],
+      "produces": "delivery-plan.json",
+      "reads_shared": ["global-hct.json"]
+    },
+    {
+      "id": "scribe",
+      "name": "Scribe",
+      "role": "Decision Logger",
+      "purpose": "All stages → decision log",
+      "pipeline_mode": "always_on",
+      "consumes": ["all_artifacts"],
+      "produces": "decision-log.json",
+      "reads_shared": ["decision-log.json"],
+      "writes_shared": ["decision-log.json"]
+    }
+  ],
+  "merge_pipeline": {
+    "trigger": "new_input_arrives",
+    "chunking_mode": "fine",
+    "stages": [
+      {
+        "stage_id": "normalization_r1",
+        "name": "Normalization — Round 1",
+        "member_id": "shannon",
+        "input_from": [],
+        "output_to": ["normalization_r2"]
+      },
+      {
+        "stage_id": "normalization_r2",
+        "name": "Normalization — Round 2 (Revision)",
+        "member_id": "shannon",
+        "input_from": ["normalization_r1"],
+        "output_to": ["extraction_r1"]
+      },
+      {
+        "stage_id": "extraction_r1",
+        "name": "Concept Extraction — Round 1",
+        "member_id": "hawking",
+        "input_from": ["normalization_r2"],
+        "output_to": ["extraction_r2"]
+      },
+      {
+        "stage_id": "extraction_r2",
+        "name": "Concept Extraction — Round 2 (Revision)",
+        "member_id": "hawking",
+        "input_from": ["extraction_r1"],
+        "output_to": ["identity_resolution"]
+      },
+      {
+        "stage_id": "identity_resolution",
+        "name": "Identity Resolution & Merge",
+        "member_id": "dijkstra",
+        "input_from": ["extraction_r2"],
+        "output_to": ["proof_verification"]
+      },
+      {
+        "stage_id": "proof_verification",
+        "name": "Proof Verification & Coherence",
+        "member_id": "noether",
+        "input_from": ["identity_resolution"],
+        "output_to": ["traceability_audit"]
+      },
+      {
+        "stage_id": "traceability_audit",
+        "name": "Traceability Audit",
+        "member_id": "feynman",
+        "input_from": ["proof_verification"],
+        "output_to": ["hct_commit"]
+      },
+      {
+        "stage_id": "hct_commit",
+        "name": "HCT Commit",
+        "member_id": "dijkstra",
+        "input_from": ["traceability_audit"],
+        "output_to": []
+      }
+    ],
+    "loops": [
+      {
+        "loop_id": "noether_dijkstra_loop",
+        "stages": ["proof_verification", "identity_resolution"],
+        "max_iterations": 3,
+        "convergence_condition": "Noether verdict is 'approved' — all proofs verified, coherence non-decreasing"
+      },
+      {
+        "loop_id": "feynman_dijkstra_loop",
+        "stages": ["traceability_audit", "identity_resolution"],
+        "max_iterations": 3,
+        "convergence_condition": "Feynman verdict is 'approved' — all traceability challenges resolved"
+      }
+    ],
+    "always_on": ["scribe"]
+  },
+  "synthesis_pipeline": {
+    "trigger": "human_request",
+    "stages": [
+      {
+        "stage_id": "whitepaper_generation",
+        "name": "Whitepaper Generation",
+        "member_id": "turing",
+        "input_from": ["global_hct_snapshot"],
+        "output_to": ["delivery_planning"]
+      },
+      {
+        "stage_id": "delivery_planning",
+        "name": "Delivery Planning",
+        "member_id": "von-braun",
+        "input_from": ["whitepaper_generation"],
+        "output_to": []
+      }
+    ]
+  },
+  "shared_state": {
+    "global_hct": "global-hct.json",
+    "identity_registry": "identity-registry.json",
+    "tree_grammar": "tree-grammar.json",
+    "decision_log": "decision-log.json"
+  }
+}
